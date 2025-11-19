@@ -1,0 +1,185 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"HIREKATTIGENAHALLI"	14	101	1	"GENERAL"	4	"Lingayat"	101	"Rented"	3	3	3	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	102	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	103	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	104	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	105	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	106	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Rented"	3	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	107	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	108	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	110	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	111	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	112	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	113	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	115	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	116	1	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Rented"	3	3	3	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	117	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	118	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	119	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Domestic help/cook/casual"	15
+"HIREKATTIGENAHALLI"	14	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	4	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	121	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	123	0	"OBC"	3	"Kuruba"	404	"Rented"	3	3	2	1	"OTHERS, SPECIFY"	-333
+"HIREKATTIGENAHALLI"	14	124	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	125	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"HIREKATTIGENAHALLI"	14	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	127	0	"SCHEDULED TRIBE"	2	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	128	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	129	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	130	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	131	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	132	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	133	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	3	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	134	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	3	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	135	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	136	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	137	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	138	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	139	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	1	"Dairy/cattle rearing"	5
+"HIREKATTIGENAHALLI"	14	140	0	"OBC"	3	"Ganiga/Ganigaru"	411	"OTHERS, SPECIFY"	-333	1	1	3	"Pensioner"	17
+"HIREKATTIGENAHALLI"	14	141	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Dairy/cattle rearing"	5
+"HIREKATTIGENAHALLI"	14	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	145	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	146	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	5	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	147	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	148	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	4	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	149	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	151	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Private services"	9
+"HIREKATTIGENAHALLI"	14	152	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	154	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	156	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	157	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	159	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	174	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	4	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	184	1	"SCHEDULED CASTE"	1	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	185	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	187	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	2	"Housewife"	16
+"HIREKATTIGENAHALLI"	14	188	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	191	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	197	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	198	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	199	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	200	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	201	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	202	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	203	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	204	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	205	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	206	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	207	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	208	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Private services"	9
+"HIREKATTIGENAHALLI"	14	209	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	210	1	"SCHEDULED CASTE"	1	"Brahmin"	102	"Owned"	1	3	4	1	"Housewife"	16
+"HIREKATTIGENAHALLI"	14	211	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	212	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	1	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	213	1		-666		-666		-666	-666	-666	-666		-666
+"HIREKATTIGENAHALLI"	14	214	1		-666		-666		-666	-666	-666	-666		-666
+"HIREKATTIGENAHALLI"	14	215	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	219	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	4	2	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	223	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Private services"	9
+"HIREKATTIGENAHALLI"	14	224	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	225	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	226	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"HIREKATTIGENAHALLI"	14	227	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	228	1	"GENERAL"	4	"Shetty/Setty/Chetty"	410	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	229	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	230	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	231	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	232	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	3	4	1	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	233	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	234	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	235	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	236	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	237	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	238	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	239	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Private services"	9
+"HIREKATTIGENAHALLI"	14	240	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	242	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	243	1	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	244	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	245	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	2	"Dairy/cattle rearing"	5
+"HIREKATTIGENAHALLI"	14	246	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	2	"Dairy/cattle rearing"	5
+"HIREKATTIGENAHALLI"	14	247	1	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	248	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	250	0	"Do Not Know"	-999		-666	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	251	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	252	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	253	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	254	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	255	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Pensioner"	17
+"HIREKATTIGENAHALLI"	14	256	1	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	257	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	1	1	"Pensioner"	17
+"HIREKATTIGENAHALLI"	14	258	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"HIREKATTIGENAHALLI"	14	259	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	260	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	261	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	2	1	"Dairy/cattle rearing"	5
+"HIREKATTIGENAHALLI"	14	262	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	263	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	264	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	4	3	1	"Sericulture owner"	6
+"HIREKATTIGENAHALLI"	14	265	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	6	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	266	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	267	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	268	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	269	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	272	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	273	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	274	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Small business (shop, etc.)"	1
+"HIREKATTIGENAHALLI"	14	275	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	276	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	277	1	"OBC"	3	"Beda/Budga Jangam"	211	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	278	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Industrialist"	11
+"HIREKATTIGENAHALLI"	14	279	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	280	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	3	2	1	"Farm labourer"	3
+"HIREKATTIGENAHALLI"	14	281	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HIREKATTIGENAHALLI"	14	282	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	283	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	1	2	"Farm land-owner"	2
+"HIREKATTIGENAHALLI"	14	284	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	3	2	"Farm land-owner"	2

@@ -1,0 +1,146 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KARMANAHALLI"	6	101	1	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	102	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	103	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	104	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	105	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	106	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	107	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	108	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	109	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	110	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Industrialist"	11
+"KARMANAHALLI"	6	111	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	112	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	113	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	114	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	115	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	116	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	117	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	118	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	3	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	119	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	120	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	121	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	122	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	123	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KARMANAHALLI"	6	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm land-owner"	2
+"KARMANAHALLI"	6	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"KARMANAHALLI"	6	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KARMANAHALLI"	6	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KARMANAHALLI"	6	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Industrialist"	11
+"KARMANAHALLI"	6	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"KARMANAHALLI"	6	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"KARMANAHALLI"	6	136	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KARMANAHALLI"	6	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"KARMANAHALLI"	6	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	140	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	141	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	142	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	144	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"KARMANAHALLI"	6	145	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	146	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	147	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KARMANAHALLI"	6	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	153	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"KARMANAHALLI"	6	156	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KARMANAHALLI"	6	157	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	159	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"KARMANAHALLI"	6	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"OTHERS, SPECIFY"	-333
+"KARMANAHALLI"	6	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	8	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Industry/factory worker(brick making etc)"	10
+"KARMANAHALLI"	6	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Industry/factory worker(brick making etc)"	10
+"KARMANAHALLI"	6	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Industrialist"	11
+"KARMANAHALLI"	6	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"KARMANAHALLI"	6	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KARMANAHALLI"	6	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KARMANAHALLI"	6	170	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	171	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"KARMANAHALLI"	6	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	2	"Farm labourer"	3
+"KARMANAHALLI"	6	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"KARMANAHALLI"	6	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KARMANAHALLI"	6	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Pensioner"	17
+"KARMANAHALLI"	6	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm labourer"	3
+"KARMANAHALLI"	6	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"KARMANAHALLI"	6	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Domestic help/cook/casual"	15
+"KARMANAHALLI"	6	184	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"KARMANAHALLI"	6	185	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Domestic help/cook/casual"	15
+"KARMANAHALLI"	6	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Farm labourer"	3
+"KARMANAHALLI"	6	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Refuse To Say"	-888	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	191	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"KARMANAHALLI"	6	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	193	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Domestic help/cook/casual"	15
+"KARMANAHALLI"	6	195	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	196	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm labourer"	3
+"KARMANAHALLI"	6	197	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	198	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	200	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	201	1	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	202	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Industry/factory worker(brick making etc)"	10
+"KARMANAHALLI"	6	208	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Dairy/cattle rearing"	5
+"KARMANAHALLI"	6	209	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	2	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	210	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	211	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	212	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	213	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	1	2	1	"Pensioner"	17
+"KARMANAHALLI"	6	214	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	4	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	215	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	1	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	216	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	3	3	2	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	217	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	218	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	219	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	3	1	"OTHERS, SPECIFY"	-333
+"KARMANAHALLI"	6	220	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	221	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm labourer"	3
+"KARMANAHALLI"	6	222	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	1	2	1	"Pensioner"	17
+"KARMANAHALLI"	6	223	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	1	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	224	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	225	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	3	2	"Farm labourer"	3
+"KARMANAHALLI"	6	226	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	227	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	4	1	1	"Farm labourer"	3
+"KARMANAHALLI"	6	228	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	4	1	2	"Farm labourer"	3
+"KARMANAHALLI"	6	229	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KARMANAHALLI"	6	230	0	"SCHEDULED CASTE"	1	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	231	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	4	4	2	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	232	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm labourer"	3
+"KARMANAHALLI"	6	233	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KARMANAHALLI"	6	234	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	235	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	236	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KARMANAHALLI"	6	237	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KARMANAHALLI"	6	238	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	239	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	240	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	241	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	242	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	243	1	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	10	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	244	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	245	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KARMANAHALLI"	6	246	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2

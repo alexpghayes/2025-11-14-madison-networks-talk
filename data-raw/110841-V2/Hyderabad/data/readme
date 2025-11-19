@@ -1,0 +1,38 @@
+This folder contains three datasets:
+
+1.) ARD_all.csv contains collected ARD responses and network features for surveyed individuals in Hyderabad treatment and control neighborhoods. This data set is a part of:
+
+Banerjee, A., E. Breza, E. Duflo, and C. Kinnan. 2019d. “Can microfinance unlock a povertytrap for some entrepreneurs?: Dataset.” Working Paper.
+
+Brief variable descriptions:
+stratum: strata (matched pairs) used for randomization	
+degree: number of network links
+shared_degree: fraction of links that are supported (have a common friend)
+slumid: unique neighborhood identifier
+slumname: neighborhood name
+N: number of households
+assignment: binary indicator for treatment
+respondentid: unique household identifier
+has_trait_twins: binary indicator for whether household has twins
+ARD_trait_twins: number of network links with twins
+has_trait_govtempl: binary indicator for whether household has permanent government employee
+ARD_trait_govtempl: number of network links with a permanent government employee
+has_trait_5kids: binary indicator for household having more than 5 children
+ARD_trait_5kids: number of network links with more than 5 children
+has_trait_10thstd: binary indicator for household having a member who has passed the 10th standard
+ARD_trait_10thstd: number of network links with a member who has passed the 10th standard
+has_trait_sick: binary indicator for whether any household member has fallen sick with typhoid, malaria or cholera in the past six months
+ARD_trait_sick: number of network links falling sick with typhoid, malaria or cholera in the past six months
+has_trait_arrest: binary indicator for any household member ever arrested by the police
+ARD_trait_arrest: number of network links with member ever arrested by the police
+has_trait_abroad: binary indicator for any household member working abroad
+ARD_trait_abroad: number of network links with member working abroad
+has_trait_wremarry: binary indicator for any household member remarrying
+ARD_trait_wremarry: number of network links that have remarried
+has_trait_polygamy: binary indicator for household practicing polygamy
+ARD_trait_polygamy: number of network links practicing polygamy
+
+
+2.) SlumSize_Census.dta contains the total population size in each neighborhood. 
+
+3.) resp_pos11.csv contains random initial latent positions for running Algorithm 1.

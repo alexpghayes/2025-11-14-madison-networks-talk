@@ -1,0 +1,158 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"NADUPALLI"	44	101	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	103	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"NADUPALLI"	44	104	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	105	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	3	1	"Sericulture owner"	6
+"NADUPALLI"	44	106	0	"OBC"	3	"Kuruba"	404	"Rented"	3	3	4	1	"Industry/factory worker(brick making etc)"	10
+"NADUPALLI"	44	107	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"NADUPALLI"	44	108	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	109	1	"OBC"	3	"Kuruba"	404	"Owned"	1	3	6	1	"Farm land-owner"	2
+"NADUPALLI"	44	110	0	"SCHEDULED CASTE"	1	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm labourer"	3
+"NADUPALLI"	44	111	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	3	1	"OTHERS, SPECIFY"	-333
+"NADUPALLI"	44	112	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	113	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	114	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	4	1	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	115	1	"OBC"	3	"Kuruba"	404	"Owned"	1	4	2	1	"Farming(tenancy)"	4
+"NADUPALLI"	44	116	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	117	1	"OBC"	3	"Kuruba"	404	"Owned"	1	5	5	1	"Farm land-owner"	2
+"NADUPALLI"	44	118	1	"OBC"	3	"Kuruba"	404	"Owned"	1	5	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	119	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"NADUPALLI"	44	120	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	121	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	122	1		-666		-666		-666	-666	-666	-666		-666
+"NADUPALLI"	44	123	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Private services"	9
+"NADUPALLI"	44	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Given by government"	5	2	2	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"NADUPALLI"	44	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Street vendor/hawker"	13
+"NADUPALLI"	44	129	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"NADUPALLI"	44	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"NADUPALLI"	44	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Domestic help/cook/casual"	15
+"NADUPALLI"	44	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Domestic help/cook/casual"	15
+"NADUPALLI"	44	133	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NADUPALLI"	44	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"NADUPALLI"	44	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"NADUPALLI"	44	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Private services"	9
+"NADUPALLI"	44	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	2	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	1	1	"Private services"	9
+"NADUPALLI"	44	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Farm labourer"	3
+"NADUPALLI"	44	142	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"NADUPALLI"	44	143	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NADUPALLI"	44	144	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"NADUPALLI"	44	145	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Domestic help/cook/casual"	15
+"NADUPALLI"	44	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Farming(tenancy)"	4
+"NADUPALLI"	44	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Small business (shop, etc.)"	1
+"NADUPALLI"	44	149	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	4	2	"Farm land-owner"	2
+"NADUPALLI"	44	150	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farming(tenancy)"	4
+"NADUPALLI"	44	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"NADUPALLI"	44	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"NADUPALLI"	44	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	156	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	157	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	159	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"NADUPALLI"	44	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NADUPALLI"	44	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"NADUPALLI"	44	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Industrialist"	11
+"NADUPALLI"	44	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"NADUPALLI"	44	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NADUPALLI"	44	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Farm labourer"	3
+"NADUPALLI"	44	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"NADUPALLI"	44	168	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"NADUPALLI"	44	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"NADUPALLI"	44	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NADUPALLI"	44	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NADUPALLI"	44	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NADUPALLI"	44	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NADUPALLI"	44	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"NADUPALLI"	44	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Industry/factory worker(brick making etc)"	10
+"NADUPALLI"	44	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"NADUPALLI"	44	177	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	178	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	179	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	180	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NADUPALLI"	44	182	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	183	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	184	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"NADUPALLI"	44	185	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	186	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Street vendor/hawker"	13
+"NADUPALLI"	44	187	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	188	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	2	"Farm land-owner"	2
+"NADUPALLI"	44	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Private services"	9
+"NADUPALLI"	44	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	191	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	2	"Farm labourer"	3
+"NADUPALLI"	44	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Sericulture owner"	6
+"NADUPALLI"	44	193	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	2	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	194	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"NADUPALLI"	44	196	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	6	1	"Private services"	9
+"NADUPALLI"	44	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	198	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	199	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"NADUPALLI"	44	200	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	5	4	1	"Industry/factory worker(brick making etc)"	10
+"NADUPALLI"	44	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	5	4	1	"Small business (shop, etc.)"	1
+"NADUPALLI"	44	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Private services"	9
+"NADUPALLI"	44	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"NADUPALLI"	44	205	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"NADUPALLI"	44	206	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm land-owner"	2
+"NADUPALLI"	44	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"NADUPALLI"	44	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"NADUPALLI"	44	212	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	213	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"NADUPALLI"	44	214	0	"GENERAL"	4	"Kuruba"	404	"Rented"	3	2	1	2	"Farm labourer"	3
+"NADUPALLI"	44	215	0	"OBC"	3	"Beda/Budga Jangam"	211	"Rented"	3	2	3	1	"Domestic help/cook/casual"	15
+"NADUPALLI"	44	216	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"Industrialist"	11
+"NADUPALLI"	44	217	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Housewife"	16
+"NADUPALLI"	44	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	219	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"NADUPALLI"	44	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	222	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"NADUPALLI"	44	223	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	224	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NADUPALLI"	44	225	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Sericulture owner"	6
+"NADUPALLI"	44	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	227	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"NADUPALLI"	44	229	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	2	3	2	"Masonry/construction worker"	12
+"NADUPALLI"	44	230	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"NADUPALLI"	44	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	232	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"NADUPALLI"	44	234	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	236	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Pensioner"	17
+"NADUPALLI"	44	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NADUPALLI"	44	238	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NADUPALLI"	44	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Private services"	9
+"NADUPALLI"	44	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NADUPALLI"	44	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"NADUPALLI"	44	242	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	6	1	"Private services"	9
+"NADUPALLI"	44	243	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	3	2	"Private services"	9
+"NADUPALLI"	44	244	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	4	2	1	"Farm labourer"	3
+"NADUPALLI"	44	247	1	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"NADUPALLI"	44	248	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"NADUPALLI"	44	249	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Farming(tenancy)"	4
+"NADUPALLI"	44	250	1	"OBC"	3	"Kuruba"	404	"Owned"	1	4	2	1	"Small business (shop, etc.)"	1
+"NADUPALLI"	44	251	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	252	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"NADUPALLI"	44	253	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"NADUPALLI"	44	254	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"NADUPALLI"	44	255	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	256	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NADUPALLI"	44	257	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"NADUPALLI"	44	258	1		-666		-666		-666	-666	-666	-666		-666
+"NADUPALLI"	44	259	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Private services"	9

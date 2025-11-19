@@ -1,0 +1,8 @@
+par(mar=rep(5,4))
+x=seq(0.25,1,0.05)
+y=1576-c(279,288,296,305,314,322,331,340,348,357,366,374,383,392,400,409)
+plot(x,y,xlab='ARD sampling rate',ylab='Cost savings (in dollars) per village',type='l',col='blue',cex.lab=1.5,cex.axis=1.5)
+par(new = T)
+plot(x, y/1576*100, pch=16, axes=F, xlab=NA, ylab=NA, cex=1.2,type='l',col='blue')
+axis(side = 4,cex.lab=1.5,cex.axis=1.5)
+mtext(side = 4, line = 3, 'Cost savings (in percentage) per village',cex=1.5)

@@ -1,0 +1,150 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"MARAHALLI"	7	101	0	"RELIGIOUS MINORITY"	5	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Farm labourer"	3
+"MARAHALLI"	7	102	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	3	"Farm labourer"	3
+"MARAHALLI"	7	103	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MARAHALLI"	7	104	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Industrialist"	11
+"MARAHALLI"	7	105	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	2	"Pensioner"	17
+"MARAHALLI"	7	106	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	107	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	108	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	2	1	"Pensioner"	17
+"MARAHALLI"	7	109	0	"OTHERS, SPECIFY"	-333	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MARAHALLI"	7	110	0	"RELIGIOUS MINORITY"	5	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm labourer"	3
+"MARAHALLI"	7	111	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	112	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	113	1		-666		-666		-666	-666	-666	-666		-666
+"MARAHALLI"	7	114	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	115	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Rented"	3	5	2	1	"Industrialist"	11
+"MARAHALLI"	7	116	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Private services"	9
+"MARAHALLI"	7	117	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	118	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	119	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	120	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	121	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Private services"	9
+"MARAHALLI"	7	122	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	6	1	"Farm labourer"	3
+"MARAHALLI"	7	123	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	1	1	"Private services"	9
+"MARAHALLI"	7	124	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	2	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	125	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"MARAHALLI"	7	126	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	127	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	128	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	129	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	130	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	131	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Private services"	9
+"MARAHALLI"	7	132	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	8	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	133	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	134	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Pensioner"	17
+"MARAHALLI"	7	135	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"MARAHALLI"	7	136	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"MARAHALLI"	7	137	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	138	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	2	"Farm labourer"	3
+"MARAHALLI"	7	139	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Private services"	9
+"MARAHALLI"	7	140	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	141	1	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MARAHALLI"	7	142	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	2	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	143	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	144	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Farm labourer"	3
+"MARAHALLI"	7	145	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	1	1	"Domestic help/cook/casual"	15
+"MARAHALLI"	7	146	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	2	1	"Pensioner"	17
+"MARAHALLI"	7	147	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	1	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	148	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	2	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	149	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	150	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm land-owner"	2
+"MARAHALLI"	7	151	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm labourer"	3
+"MARAHALLI"	7	152	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Private services"	9
+"MARAHALLI"	7	153	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	4	1	"Industrialist"	11
+"MARAHALLI"	7	154	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Pensioner"	17
+"MARAHALLI"	7	155	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"MARAHALLI"	7	156	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	157	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Industrialist"	11
+"MARAHALLI"	7	158	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	159	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Farm labourer"	3
+"MARAHALLI"	7	160	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"MARAHALLI"	7	161	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	4	1	"Private services"	9
+"MARAHALLI"	7	162	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	2	2	1	"Farm labourer"	3
+"MARAHALLI"	7	163	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	164	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	165	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Private services"	9
+"MARAHALLI"	7	166	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MARAHALLI"	7	167	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"MARAHALLI"	7	168	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Farm labourer"	3
+"MARAHALLI"	7	169	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	170	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MARAHALLI"	7	171	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Private services"	9
+"MARAHALLI"	7	172	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	173	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Farm labourer"	3
+"MARAHALLI"	7	174	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	175	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"MARAHALLI"	7	176	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"MARAHALLI"	7	177	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Pensioner"	17
+"MARAHALLI"	7	178	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Pensioner"	17
+"MARAHALLI"	7	179	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	180	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm labourer"	3
+"MARAHALLI"	7	181	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	1	3	1	"Industrialist"	11
+"MARAHALLI"	7	182	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	2	1	"Farming(tenancy)"	4
+"MARAHALLI"	7	183	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"MARAHALLI"	7	184	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	2	"Farm labourer"	3
+"MARAHALLI"	7	185	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"MARAHALLI"	7	186	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"MARAHALLI"	7	187	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	188	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Industrialist"	11
+"MARAHALLI"	7	189	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	190	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Pensioner"	17
+"MARAHALLI"	7	191	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	192	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	193	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	194	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	2	1	"Farm land-owner"	2
+"MARAHALLI"	7	195	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	196	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm land-owner"	2
+"MARAHALLI"	7	197	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	2	"Farm land-owner"	2
+"MARAHALLI"	7	198	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	1	2	"Farm labourer"	3
+"MARAHALLI"	7	199	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	200	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MARAHALLI"	7	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm land-owner"	2
+"MARAHALLI"	7	202	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	203	0	"RELIGIOUS MINORITY"	5	"Christian (Other Than SC Converts)"	502	"Owned"	1	2	2	2	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	204	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Pensioner"	17
+"MARAHALLI"	7	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"MARAHALLI"	7	206	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MARAHALLI"	7	208	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"MARAHALLI"	7	209	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	1	3	"Masonry/construction worker"	12
+"MARAHALLI"	7	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Pensioner"	17
+"MARAHALLI"	7	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"OTHERS, SPECIFY"	-333
+"MARAHALLI"	7	213	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	7	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	215	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	218	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Pensioner"	17
+"MARAHALLI"	7	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MARAHALLI"	7	221	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"MARAHALLI"	7	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MARAHALLI"	7	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm land-owner"	2
+"MARAHALLI"	7	225	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MARAHALLI"	7	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"MARAHALLI"	7	229	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	2	1	"Pensioner"	17
+"MARAHALLI"	7	230	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	231	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Private services"	9
+"MARAHALLI"	7	232	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	2	"Farm labourer"	3
+"MARAHALLI"	7	233	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	2	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	234	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Rented"	3	1	2	1	"Farm labourer"	3
+"MARAHALLI"	7	235	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	1	2	1	"Farm labourer"	3
+"MARAHALLI"	7	236	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	2	"Farm labourer"	3
+"MARAHALLI"	7	237	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Pensioner"	17
+"MARAHALLI"	7	238	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Rented"	3	3	3	1	"Farm labourer"	3
+"MARAHALLI"	7	239	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	240	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"MARAHALLI"	7	241	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	2	1	"Industrialist"	11
+"MARAHALLI"	7	242	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	243	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"MARAHALLI"	7	244	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MARAHALLI"	7	245	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Rented"	3	3	3	1	"Farm labourer"	3
+"MARAHALLI"	7	246	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"MARAHALLI"	7	247	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	2	"Farm labourer"	3
+"MARAHALLI"	7	248	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	2	"Farm labourer"	3
+"MARAHALLI"	7	249	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	1	1	"Government services (teacher, etc.)"	8

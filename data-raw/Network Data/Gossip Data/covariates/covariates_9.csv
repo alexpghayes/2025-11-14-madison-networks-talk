@@ -1,0 +1,149 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"YALVAHALLI"	9	101	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	102	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	103	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	104	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	105	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm land-owner"	2
+"YALVAHALLI"	9	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	107	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	108	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	109	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	112	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	113	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"YALVAHALLI"	9	114	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	115	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	5	1	"Farm land-owner"	2
+"YALVAHALLI"	9	116	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	117	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	118	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	3	2	"Farm land-owner"	2
+"YALVAHALLI"	9	119	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	120	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	2	"Farm labourer"	3
+"YALVAHALLI"	9	121	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Farm labourer"	3
+"YALVAHALLI"	9	122	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	123	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	124	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	125	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	126	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	127	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	1	2	"Farm labourer"	3
+"YALVAHALLI"	9	128	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	129	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	130	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	131	0	"GENERAL"	4	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	132	0	"GENERAL"	4	"Nayaka"	309	"Owned"	1	4	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	133	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	134	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"YALVAHALLI"	9	135	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	5	1	"Farm land-owner"	2
+"YALVAHALLI"	9	136	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	137	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Pensioner"	17
+"YALVAHALLI"	9	139	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	140	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	1	1	"Pensioner"	17
+"YALVAHALLI"	9	141	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	1	2	"Farm labourer"	3
+"YALVAHALLI"	9	142	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	143	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	144	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	145	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	2	"Small business (shop, etc.)"	1
+"YALVAHALLI"	9	146	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	147	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	4	4	1	"Farm labourer"	3
+"YALVAHALLI"	9	148	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	149	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	150	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"YALVAHALLI"	9	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	152	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	153	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	154	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"YALVAHALLI"	9	155	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	1	1	"Farm land-owner"	2
+"YALVAHALLI"	9	156	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	2	"Industrialist"	11
+"YALVAHALLI"	9	157	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	2	"Masonry/construction worker"	12
+"YALVAHALLI"	9	158	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	159	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"YALVAHALLI"	9	160	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	2	"Masonry/construction worker"	12
+"YALVAHALLI"	9	161	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	2	"Private services"	9
+"YALVAHALLI"	9	162	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	163	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"YALVAHALLI"	9	164	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	165	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	5	1	"Private services"	9
+"YALVAHALLI"	9	166	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	1	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	167	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"YALVAHALLI"	9	169	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	170	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	171	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Masonry/construction worker"	12
+"YALVAHALLI"	9	173	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	174	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	1	"Domestic help/cook/casual"	15
+"YALVAHALLI"	9	175	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	176	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	177	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	2	"Small business (shop, etc.)"	1
+"YALVAHALLI"	9	178	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"OTHERS, SPECIFY"	-333
+"YALVAHALLI"	9	179	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	1	"Housewife"	16
+"YALVAHALLI"	9	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Government services (teacher, etc.)"	8
+"YALVAHALLI"	9	183	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	2	"Farm labourer"	3
+"YALVAHALLI"	9	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	185	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	186	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	187	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	188	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	189	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	190	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	191	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	192	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	193	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	194	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	8	1	"Farm land-owner"	2
+"YALVAHALLI"	9	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	196	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	197	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"YALVAHALLI"	9	198	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	199	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm labourer"	3
+"YALVAHALLI"	9	202	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Private services"	9
+"YALVAHALLI"	9	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	205	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	206	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm labourer"	3
+"YALVAHALLI"	9	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"YALVAHALLI"	9	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"YALVAHALLI"	9	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALVAHALLI"	9	212	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	213	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	214	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	215	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	2	"Farm labourer"	3
+"YALVAHALLI"	9	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	219	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"YALVAHALLI"	9	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"YALVAHALLI"	9	222	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	223	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	224	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	225	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	2	"Farm labourer"	3
+"YALVAHALLI"	9	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	227	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALVAHALLI"	9	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	229	1	"OBC"	3	"Kuruba"	404	"Owned"	1	2	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	230	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"YALVAHALLI"	9	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"YALVAHALLI"	9	232	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"YALVAHALLI"	9	233	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	2	3	"Farm land-owner"	2
+"YALVAHALLI"	9	234	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	235	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	236	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	4	2	"Farm labourer"	3
+"YALVAHALLI"	9	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALVAHALLI"	9	238	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	2	"Farm labourer"	3
+"YALVAHALLI"	9	239	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	1	2	"Farm labourer"	3
+"YALVAHALLI"	9	240	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	2	"Farm land-owner"	2
+"YALVAHALLI"	9	241	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	242	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	243	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALVAHALLI"	9	244	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	245	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALVAHALLI"	9	246	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	1	"Farm land-owner"	2
+"YALVAHALLI"	9	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	2	"Farm labourer"	3
+"YALVAHALLI"	9	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3

@@ -1,0 +1,180 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"JUNJANAHALLI"	15	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	103	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	104	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	105	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"JUNJANAHALLI"	15	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	108	0	"Do Not Know"	-999		-666	"Owned"	1	3	1	3	"Pensioner"	17
+"JUNJANAHALLI"	15	109	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	110	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	112	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"JUNJANAHALLI"	15	115	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	116	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	117	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	118	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"JUNJANAHALLI"	15	119	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	120	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	121	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	124	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	127	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	129	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Pensioner"	17
+"JUNJANAHALLI"	15	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	132	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"JUNJANAHALLI"	15	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"JUNJANAHALLI"	15	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	135	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"JUNJANAHALLI"	15	136	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	137	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	138	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	139	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	140	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	141	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"JUNJANAHALLI"	15	142	0	"RELIGIOUS MINORITY"	5	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	143	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	144	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	145	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	146	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	147	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	1	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	148	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	2	"Pensioner"	17
+"JUNJANAHALLI"	15	149	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	150	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	151	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"JUNJANAHALLI"	15	152	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	153	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	154	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	155	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	156	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	157	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"JUNJANAHALLI"	15	158	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	159	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	160	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Pensioner"	17
+"JUNJANAHALLI"	15	161	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Pensioner"	17
+"JUNJANAHALLI"	15	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	163	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"JUNJANAHALLI"	15	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"JUNJANAHALLI"	15	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	166	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	5	1	"Private services"	9
+"JUNJANAHALLI"	15	167	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	168	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	169	1	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	170	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	171	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"JUNJANAHALLI"	15	172	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"JUNJANAHALLI"	15	173	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Small business (shop, etc.)"	1
+"JUNJANAHALLI"	15	174	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	175	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	176	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"JUNJANAHALLI"	15	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Industrialist"	11
+"JUNJANAHALLI"	15	178	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	179	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	180	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	181	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Dairy/cattle rearing"	5
+"JUNJANAHALLI"	15	182	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	184	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	185	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	186	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	188	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	3	"Industrialist"	11
+"JUNJANAHALLI"	15	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Industrialist"	11
+"JUNJANAHALLI"	15	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Industrialist"	11
+"JUNJANAHALLI"	15	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	192	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Private services"	9
+"JUNJANAHALLI"	15	193	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Private services"	9
+"JUNJANAHALLI"	15	194	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	200	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Private services"	9
+"JUNJANAHALLI"	15	201	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Industrialist"	11
+"JUNJANAHALLI"	15	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	209	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	211	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	212	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	213	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"JUNJANAHALLI"	15	214	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	215	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	216	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	219	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	220	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	221	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	222	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	223	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	224	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	225	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	226	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	227	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	228	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	229	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	230	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	233	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	234	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	235	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	236	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"JUNJANAHALLI"	15	237	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	238	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	239	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	240	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Industrialist"	11
+"JUNJANAHALLI"	15	242	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"JUNJANAHALLI"	15	245	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"JUNJANAHALLI"	15	246	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	247	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	248	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	249	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	250	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	251	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	252	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Industrialist"	11
+"JUNJANAHALLI"	15	253	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	254	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	255	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	256	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	257	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	5	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	258	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	259	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	260	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	2	"Industry/factory worker(brick making etc)"	10
+"JUNJANAHALLI"	15	261	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	262	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	263	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	264	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	265	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Industrialist"	11
+"JUNJANAHALLI"	15	266	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"JUNJANAHALLI"	15	267	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	268	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	269	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	272	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	273	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Farm labourer"	3
+"JUNJANAHALLI"	15	274	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	275	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	276	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"JUNJANAHALLI"	15	277	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	278	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"JUNJANAHALLI"	15	280	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3

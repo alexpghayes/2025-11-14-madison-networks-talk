@@ -1,0 +1,171 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KODICHERUVU"	67	101	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KODICHERUVU"	67	102	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	103	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"KODICHERUVU"	67	104	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	105	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	106	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	107	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	108	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	109	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	110	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	1	"Pensioner"	17
+"KODICHERUVU"	67	111	1	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	112	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"KODICHERUVU"	67	113	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"KODICHERUVU"	67	114	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Pensioner"	17
+"KODICHERUVU"	67	115	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	116	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	117	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	118	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	119	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	120	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	121	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	122	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	6	1	"Pensioner"	17
+"KODICHERUVU"	67	123	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	124	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	125	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	126	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"KODICHERUVU"	67	127	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	128	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	129	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	130	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	131	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	132	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	-333	2	1	"Pensioner"	17
+"KODICHERUVU"	67	133	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Dairy/cattle rearing"	5
+"KODICHERUVU"	67	134	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	135	0	"SCHEDULED CASTE"	1	"Naik/Lambani/Banjara"	205	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	136	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	137	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	138	1	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"KODICHERUVU"	67	139	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	140	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	1	"Private services"	9
+"KODICHERUVU"	67	141	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	2	"Farm labourer"	3
+"KODICHERUVU"	67	142	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	2	"Pensioner"	17
+"KODICHERUVU"	67	143	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Private services"	9
+"KODICHERUVU"	67	144	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	145	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Industry/factory worker(brick making etc)"	10
+"KODICHERUVU"	67	146	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	147	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODICHERUVU"	67	148	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	149	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KODICHERUVU"	67	150	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Pensioner"	17
+"KODICHERUVU"	67	151	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Pensioner"	17
+"KODICHERUVU"	67	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	154	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	155	1	"OBC"	3	"Kumbara"	409	"Owned"	1	5	8	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	156	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	3	1	"Pensioner"	17
+"KODICHERUVU"	67	157	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODICHERUVU"	67	158	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	159	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	160	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Private services"	9
+"KODICHERUVU"	67	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	162	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	163	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	164	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	165	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	166	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Pensioner"	17
+"KODICHERUVU"	67	167	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Pensioner"	17
+"KODICHERUVU"	67	168	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	169	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	170	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	3	"Farm land-owner"	2
+"KODICHERUVU"	67	171	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	3	"Farm labourer"	3
+"KODICHERUVU"	67	173	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	174	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KODICHERUVU"	67	175	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	176	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KODICHERUVU"	67	178	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	179	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODICHERUVU"	67	180	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Masonry/construction worker"	12
+"KODICHERUVU"	67	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KODICHERUVU"	67	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Pensioner"	17
+"KODICHERUVU"	67	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	3	1	"Private services"	9
+"KODICHERUVU"	67	186	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"KODICHERUVU"	67	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	3	"Farm labourer"	3
+"KODICHERUVU"	67	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	191	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	200	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	201	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	203	1	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	6	1	"Private services"	9
+"KODICHERUVU"	67	204	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"KODICHERUVU"	67	205	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"KODICHERUVU"	67	206	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	207	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	208	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KODICHERUVU"	67	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	211	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	212	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"KODICHERUVU"	67	213	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KODICHERUVU"	67	214	0	"OBC"	3	"Yerava"	306	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	215	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	216	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"KODICHERUVU"	67	217	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KODICHERUVU"	67	220	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	222	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	2	"Farm labourer"	3
+"KODICHERUVU"	67	223	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	224	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	225	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KODICHERUVU"	67	227	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KODICHERUVU"	67	233	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	234	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KODICHERUVU"	67	235	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm land-owner"	2
+"KODICHERUVU"	67	242	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	243	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	245	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	246	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	248	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODICHERUVU"	67	249	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"KODICHERUVU"	67	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"KODICHERUVU"	67	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	253	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KODICHERUVU"	67	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm land-owner"	2
+"KODICHERUVU"	67	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Pensioner"	17
+"KODICHERUVU"	67	257	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Farm labourer"	3
+"KODICHERUVU"	67	262	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Farm labourer"	3
+"KODICHERUVU"	67	263	0	"OBC"	3	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"KODICHERUVU"	67	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	266	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODICHERUVU"	67	268	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KODICHERUVU"	67	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODICHERUVU"	67	270	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODICHERUVU"	67	271	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"KODICHERUVU"	67	272	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	2	"Small business (shop, etc.)"	1
+"KODICHERUVU"	67	273	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2

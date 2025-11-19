@@ -1,0 +1,156 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"AJJAPALLI"	28	101	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"OTHERS, SPECIFY"	-333	2	1	1	"Private services"	9
+"AJJAPALLI"	28	102	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"OTHERS, SPECIFY"	-333	2	1	1	"Private services"	9
+"AJJAPALLI"	28	103	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	1	2	"Industry/factory worker(brick making etc)"	10
+"AJJAPALLI"	28	104	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Industrialist"	11
+"AJJAPALLI"	28	105	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	4	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	106	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	2	2	"Small business (shop, etc.)"	1
+"AJJAPALLI"	28	107	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	108	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	109	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"AJJAPALLI"	28	110	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Housewife"	16
+"AJJAPALLI"	28	111	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"AJJAPALLI"	28	112	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"AJJAPALLI"	28	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"AJJAPALLI"	28	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	115	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	116	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"AJJAPALLI"	28	117	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"AJJAPALLI"	28	118	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"AJJAPALLI"	28	119	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Farm labourer"	3
+"AJJAPALLI"	28	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	121	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	122	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	123	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm labourer"	3
+"AJJAPALLI"	28	124	0	"RELIGIOUS MINORITY"	5	"Naik/Lambani/Banjara"	205	"Owned"	1	5	4	1	"Domestic help/cook/casual"	15
+"AJJAPALLI"	28	125	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	126	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"AJJAPALLI"	28	129	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	130	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Industrialist"	11
+"AJJAPALLI"	28	131	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"AJJAPALLI"	28	132	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Private services"	9
+"AJJAPALLI"	28	133	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"AJJAPALLI"	28	134	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"AJJAPALLI"	28	135	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"AJJAPALLI"	28	136	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm labourer"	3
+"AJJAPALLI"	28	137	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Pensioner"	17
+"AJJAPALLI"	28	138	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Pensioner"	17
+"AJJAPALLI"	28	139	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"AJJAPALLI"	28	140	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Private services"	9
+"AJJAPALLI"	28	141	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	5	1	"Farm land-owner"	2
+"AJJAPALLI"	28	142	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	143	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	2	2	1	"Farm land-owner"	2
+"AJJAPALLI"	28	144	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	2	1	1	"Farm labourer"	3
+"AJJAPALLI"	28	145	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	4	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	146	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Small business (shop, etc.)"	1
+"AJJAPALLI"	28	147	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	148	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	1	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	149	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	5	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	150	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	151	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"AJJAPALLI"	28	152	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	153	0	"GENERAL"	4	"Kumbara"	409	"Owned"	1	1	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	154	0	"OBC"	3	"Kumbara"	409	"Owned"	1	1	2	1	"Industrialist"	11
+"AJJAPALLI"	28	155	0	"OBC"	3	"Kumbara"	409	"Owned"	1	1	1	1	"Farm labourer"	3
+"AJJAPALLI"	28	156	0	"OBC"	3	"Kumbara"	409	"Rented"	3	3	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	157	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	1	1	1	"Farm labourer"	3
+"AJJAPALLI"	28	158	0	"OBC"	3	"Idiga/Ediga"	406	"Leased"	4	1	2	2	"Farm labourer"	3
+"AJJAPALLI"	28	159	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	2	1	"Farm land-owner"	2
+"AJJAPALLI"	28	160	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	2	1	"Private services"	9
+"AJJAPALLI"	28	161	0	"OBC"	3	"Kumbara"	409	"Rented"	3	2	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	162	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	163	0	"GENERAL"	4	"Kuruba"	404	"Rented"	3	2	2	1	"OTHERS, SPECIFY"	-333
+"AJJAPALLI"	28	164	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	6	1	"OTHERS, SPECIFY"	-333
+"AJJAPALLI"	28	165	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	166	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	167	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Pensioner"	17
+"AJJAPALLI"	28	168	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Farm land-owner"	2
+"AJJAPALLI"	28	169	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	5	1	"Private services"	9
+"AJJAPALLI"	28	170	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	171	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	172	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"AJJAPALLI"	28	173	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	6	1	"Farm land-owner"	2
+"AJJAPALLI"	28	174	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Industrialist"	11
+"AJJAPALLI"	28	175	0	"GENERAL"	4	"Kuruba"	404	"OTHERS, SPECIFY"	-333	4	2	1	"Dairy/cattle rearing"	5
+"AJJAPALLI"	28	176	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	177	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"AJJAPALLI"	28	179	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	3	"Industry/factory worker(brick making etc)"	10
+"AJJAPALLI"	28	180	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	1	2	1	"Private services"	9
+"AJJAPALLI"	28	181	0	"OBC"	3	"Agasa/Madivala"	408	"Rented"	3	1	2	1	"Private services"	9
+"AJJAPALLI"	28	182	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	183	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Small business (shop, etc.)"	1
+"AJJAPALLI"	28	184	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"AJJAPALLI"	28	185	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"AJJAPALLI"	28	186	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	187	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	2	1	"Farm land-owner"	2
+"AJJAPALLI"	28	188	1	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Industry/factory worker(brick making etc)"	10
+"AJJAPALLI"	28	190	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Small business (shop, etc.)"	1
+"AJJAPALLI"	28	191	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	5	1	"Farm land-owner"	2
+"AJJAPALLI"	28	192	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	193	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"AJJAPALLI"	28	194	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"AJJAPALLI"	28	195	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"AJJAPALLI"	28	196	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	197	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	3	2	"Farm labourer"	3
+"AJJAPALLI"	28	198	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	199	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Private services"	9
+"AJJAPALLI"	28	200	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	201	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	202	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"AJJAPALLI"	28	203	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"AJJAPALLI"	28	204	0	"OBC"	3	"Kumbara"	409	"Owned"	1	1	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	205	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"AJJAPALLI"	28	207	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"AJJAPALLI"	28	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	3	"OTHERS, SPECIFY"	-333
+"AJJAPALLI"	28	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Farm labourer"	3
+"AJJAPALLI"	28	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	4	2	"Farm labourer"	3
+"AJJAPALLI"	28	213	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"AJJAPALLI"	28	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"AJJAPALLI"	28	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"AJJAPALLI"	28	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"AJJAPALLI"	28	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"AJJAPALLI"	28	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"AJJAPALLI"	28	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm land-owner"	2
+"AJJAPALLI"	28	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Domestic help/cook/casual"	15
+"AJJAPALLI"	28	222	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	1	2	2	"Farm land-owner"	2
+"AJJAPALLI"	28	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm labourer"	3
+"AJJAPALLI"	28	225	0	"SCHEDULED CASTE"	1	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	226	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	227	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	228	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	229	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	230	0	"OBC"	3	"Jenu/Kadu Kuruba"	301	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	231	0	"OBC"	3	"Jenu/Kadu Kuruba"	301	"Owned"	1	3	4	1	"Farm labourer"	3
+"AJJAPALLI"	28	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Industry/factory worker(brick making etc)"	10
+"AJJAPALLI"	28	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	3	"Farm labourer"	3
+"AJJAPALLI"	28	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm land-owner"	2
+"AJJAPALLI"	28	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm labourer"	3
+"AJJAPALLI"	28	236	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	237	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	238	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	239	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	240	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Rented"	3	4	1	1	"Industrialist"	11
+"AJJAPALLI"	28	241	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	2	"Small business (shop, etc.)"	1
+"AJJAPALLI"	28	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"AJJAPALLI"	28	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	6	1	"Industrialist"	11
+"AJJAPALLI"	28	244	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	4	1	"Industrialist"	11
+"AJJAPALLI"	28	245	1		-666		-666		-666	-666	-666	-666		-666
+"AJJAPALLI"	28	246	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"AJJAPALLI"	28	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Given by government"	5	1	2	2	"Domestic help/cook/casual"	15
+"AJJAPALLI"	28	248	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	6	1	"Farm labourer"	3
+"AJJAPALLI"	28	249	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	5	1	"Farm land-owner"	2
+"AJJAPALLI"	28	250	0	"OBC"	3	"Kuruba"	404	"Rented"	3	3	1	2	"Housewife"	16
+"AJJAPALLI"	28	251	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	8	1	"Private services"	9
+"AJJAPALLI"	28	252	0	"SCHEDULED TRIBE"	2	"Kuruba"	404	"Owned"	1	5	4	1	"Farm land-owner"	2
+"AJJAPALLI"	28	253	0	"SCHEDULED TRIBE"	2	"Kuruba"	404	"Owned"	1	5	3	1	"Farm labourer"	3
+"AJJAPALLI"	28	254	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"AJJAPALLI"	28	255	0	"SCHEDULED TRIBE"	2	"Kuruba"	404	"Owned"	1	5	2	2	"Farm labourer"	3
+"AJJAPALLI"	28	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8

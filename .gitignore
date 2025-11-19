@@ -1,0 +1,17 @@
+_targets
+
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.pdf
+
+*.RData
+!*znets.RData
+!*zdata.RData
+!*hh.features.new.RData
+!slides/slides.pdf

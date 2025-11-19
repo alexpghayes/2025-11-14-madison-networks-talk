@@ -1,0 +1,178 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"MOPURAHALLI"	54	101	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	102	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	103	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	1	1	"Farm labourer"	3
+"MOPURAHALLI"	54	104	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	105	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"MOPURAHALLI"	54	106	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	107	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	108	0	"SCHEDULED CASTE"	1	"Idiga/Ediga"	406	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	109	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	110	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	2	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	111	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	3	3	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	112	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	1	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	113	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	114	1	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	115	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	116	1	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	117	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Rented"	3	3	1	3	"Farm labourer"	3
+"MOPURAHALLI"	54	118	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	3	2	3	"Farm labourer"	3
+"MOPURAHALLI"	54	119	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	120	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	5	6	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	121	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"MOPURAHALLI"	54	122	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	123	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	124	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	2	"Domestic help/cook/casual"	15
+"MOPURAHALLI"	54	125	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	126	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	127	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	2	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	128	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	129	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	6	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	131	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	132	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	133	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	134	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"MOPURAHALLI"	54	135	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	136	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	5	2	"Industrialist"	11
+"MOPURAHALLI"	54	137	0	"OBC"	3	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	3	3	2	"Pensioner"	17
+"MOPURAHALLI"	54	138	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	139	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	140	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"MOPURAHALLI"	54	141	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	142	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	143	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	144	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"MOPURAHALLI"	54	145	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	146	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	147	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	148	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	1	"Farm labourer"	3
+"MOPURAHALLI"	54	149	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	150	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Industrialist"	11
+"MOPURAHALLI"	54	152	0	"OBC"	3	"Kumbara"	409	"Owned"	1	1	1	2	"Farm labourer"	3
+"MOPURAHALLI"	54	153	0	"OBC"	3	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Farm labourer"	3
+"MOPURAHALLI"	54	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"MOPURAHALLI"	54	155	0	"SCHEDULED CASTE"	1	"Idiga/Ediga"	406	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	156	1	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Small business (shop, etc.)"	1
+"MOPURAHALLI"	54	157	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	2	"Farm labourer"	3
+"MOPURAHALLI"	54	158	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Small business (shop, etc.)"	1
+"MOPURAHALLI"	54	159	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	3	"Farm labourer"	3
+"MOPURAHALLI"	54	160	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	161	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	162	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	163	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	164	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	3	3	1	"Masonry/construction worker"	12
+"MOPURAHALLI"	54	165	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	166	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	167	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	168	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	169	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	4	4	2	"Farm labourer"	3
+"MOPURAHALLI"	54	170	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	171	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"MOPURAHALLI"	54	172	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	173	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	174	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	175	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	177	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	178	1		-666		-666		-666	-666	-666	-666		-666
+"MOPURAHALLI"	54	179	1		-666		-666		-666	-666	-666	-666		-666
+"MOPURAHALLI"	54	180	1		-666		-666		-666	-666	-666	-666		-666
+"MOPURAHALLI"	54	181	1		-666		-666		-666	-666	-666	-666		-666
+"MOPURAHALLI"	54	182	1		-666		-666		-666	-666	-666	-666		-666
+"MOPURAHALLI"	54	183	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"MOPURAHALLI"	54	184	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	185	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	2	"Industrialist"	11
+"MOPURAHALLI"	54	188	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	189	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"MOPURAHALLI"	54	190	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	191	0	"OBC"	3	"Kumbara"	409	"Owned"	1	4	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	192	0	"SCHEDULED CASTE"	1	"Idiga/Ediga"	406	"Owned"	1	1	2	2	"Farm land-owner"	2
+"MOPURAHALLI"	54	193	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	194	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	195	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"MOPURAHALLI"	54	196	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	197	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"MOPURAHALLI"	54	198	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industrialist"	11
+"MOPURAHALLI"	54	199	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	202	1	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	203	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	204	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	1	"Small business (shop, etc.)"	1
+"MOPURAHALLI"	54	205	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	206	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	207	1	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	208	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	209	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"MOPURAHALLI"	54	212	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	213	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	214	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Private services"	9
+"MOPURAHALLI"	54	215	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	3	"Farm labourer"	3
+"MOPURAHALLI"	54	216	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	2	"Farm labourer"	3
+"MOPURAHALLI"	54	217	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	218	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	219	0	"SCHEDULED TRIBE"	2	"Idiga/Ediga"	406	"Owned"	1	2	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Housewife"	16
+"MOPURAHALLI"	54	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	222	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	1	1	"Farm labourer"	3
+"MOPURAHALLI"	54	223	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	224	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	225	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	227	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	228	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	5	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	229	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	230	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	231	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	232	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	233	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	234	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	235	0	"SCHEDULED CASTE"	1	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	236	1	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	1	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	237	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	238	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	1	1	"Pensioner"	17
+"MOPURAHALLI"	54	239	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	240	0	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	241	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	242	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"MOPURAHALLI"	54	243	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Farm labourer"	3
+"MOPURAHALLI"	54	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"MOPURAHALLI"	54	245	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	-333	1	3	"Farm labourer"	3
+"MOPURAHALLI"	54	246	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	1	2	"Farm labourer"	3
+"MOPURAHALLI"	54	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	248	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	249	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	4	1	"Industrialist"	11
+"MOPURAHALLI"	54	250	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	2	1	"Private services"	9
+"MOPURAHALLI"	54	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"MOPURAHALLI"	54	252	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	1	1	2	"Farm labourer"	3
+"MOPURAHALLI"	54	253	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	254	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	255	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	256	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	257	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	258	0	"GENERAL"	4	"Idiga/Ediga"	406	"Owned"	1	2	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	259	0	"SCHEDULED CASTE"	1	"Idiga/Ediga"	406	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOPURAHALLI"	54	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	262	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"MOPURAHALLI"	54	263	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	265	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	7	1	"Industrialist"	11
+"MOPURAHALLI"	54	266	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Small business (shop, etc.)"	1
+"MOPURAHALLI"	54	267	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	2	"Farm labourer"	3
+"MOPURAHALLI"	54	268	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	269	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	4	1	"Farm labourer"	3
+"MOPURAHALLI"	54	270	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOPURAHALLI"	54	271	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	272	1	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOPURAHALLI"	54	273	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	274	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	275	1	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	276	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOPURAHALLI"	54	277	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	278	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	4	2	1	"Farm labourer"	3
+"MOPURAHALLI"	54	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2

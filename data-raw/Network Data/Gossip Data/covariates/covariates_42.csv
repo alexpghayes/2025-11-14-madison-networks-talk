@@ -1,0 +1,305 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"MUDHUVADI"	42	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	1	1	"Farm land-owner"	2
+"MUDHUVADI"	42	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"MUDHUVADI"	42	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	105	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	109	0	"SCHEDULED CASTE"	1	"Naik/Lambani/Banjara"	205	"Given by government"	5	2	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	110	0	"SCHEDULED TRIBE"	2	"Beda/Budga Jangam"	211	"Owned"	1	2	1	3	"Farm labourer"	3
+"MUDHUVADI"	42	111	0	"SCHEDULED TRIBE"	2	"Beda/Budga Jangam"	211	"Given by government"	5	3	2	2	"Farm labourer"	3
+"MUDHUVADI"	42	112	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	5	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	113	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Farm land-owner"	2
+"MUDHUVADI"	42	114	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	115	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	116	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farming(tenancy)"	4
+"MUDHUVADI"	42	117	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	118	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Industrialist"	11
+"MUDHUVADI"	42	119	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Private services"	9
+"MUDHUVADI"	42	120	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	121	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	122	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"MUDHUVADI"	42	123	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"MUDHUVADI"	42	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"MUDHUVADI"	42	127	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	128	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	129	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	4	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	130	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	2	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	134	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"MUDHUVADI"	42	142	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"MUDHUVADI"	42	143	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	3	"Farm labourer"	3
+"MUDHUVADI"	42	144	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	145	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVADI"	42	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	3	"Farm labourer"	3
+"MUDHUVADI"	42	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	2	"Farm labourer"	3
+"MUDHUVADI"	42	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Leased"	4	1	2	2	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	150	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	151	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	153	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	154	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"MUDHUVADI"	42	155	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	156	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	157	0	"SCHEDULED CASTE"	1	"Kuruba"	404	"Owned"	1	5	4	2	"Masonry/construction worker"	12
+"MUDHUVADI"	42	158	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	5	1	"Dairy/cattle rearing"	5
+"MUDHUVADI"	42	159	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	160	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Pensioner"	17
+"MUDHUVADI"	42	162	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Street vendor/hawker"	13
+"MUDHUVADI"	42	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	165	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	166	1		-666		-666		-666	-666	-666	-666		-666
+"MUDHUVADI"	42	167	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	5	6	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Dairy/cattle rearing"	5
+"MUDHUVADI"	42	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	178	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	1	1	"OTHERS, SPECIFY"	-333
+"MUDHUVADI"	42	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	2	"Masonry/construction worker"	12
+"MUDHUVADI"	42	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	2	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	182	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	184	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"MUDHUVADI"	42	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"MUDHUVADI"	42	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Pensioner"	17
+"MUDHUVADI"	42	187	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	188	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	1	3	"Farm labourer"	3
+"MUDHUVADI"	42	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	193	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	194	1	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	4	1	"Industrialist"	11
+"MUDHUVADI"	42	195	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	196	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	197	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	198	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	199	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	200	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Pensioner"	17
+"MUDHUVADI"	42	201	0	"SCHEDULED TRIBE"	2	"Kuruba"	404	"Owned"	1	3	5	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	202	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	203	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"MUDHUVADI"	42	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Pensioner"	17
+"MUDHUVADI"	42	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	211	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	212	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	3	2	"Farm labourer"	3
+"MUDHUVADI"	42	213	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	2	2	2	"Industry/factory worker(brick making etc)"	10
+"MUDHUVADI"	42	214	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	3	3	"Masonry/construction worker"	12
+"MUDHUVADI"	42	215	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	2	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	216	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	2	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	217	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"OTHERS, SPECIFY"	-333
+"MUDHUVADI"	42	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	219	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Pensioner"	17
+"MUDHUVADI"	42	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	223	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Industrialist"	11
+"MUDHUVADI"	42	224	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	225	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	226	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"MUDHUVADI"	42	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Private services"	9
+"MUDHUVADI"	42	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	229	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"MUDHUVADI"	42	230	1	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	2	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	231	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	-333	2	1	"Private services"	9
+"MUDHUVADI"	42	232	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm labourer"	3
+"MUDHUVADI"	42	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	234	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	235	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	237	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	238	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	239	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	240	1	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	241	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	242	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	243	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	244	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	245	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	246	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"MUDHUVADI"	42	247	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	-333	2	3	"Farm labourer"	3
+"MUDHUVADI"	42	248	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	249	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVADI"	42	250	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	251	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	252	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Industrialist"	11
+"MUDHUVADI"	42	253	1		-666		-666		-666	-666	-666	-666		-666
+"MUDHUVADI"	42	254	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	255	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	257	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	258	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	259	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	260	0	"OBC"	3	"Naik/Lambani/Banjara"	205	"Rented"	3	1	3	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	261	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	262	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	263	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	1	2	"Farm labourer"	3
+"MUDHUVADI"	42	264	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	2	2	"Farm land-owner"	2
+"MUDHUVADI"	42	265	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	266	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	267	0	"RELIGIOUS MINORITY"	5	"Agasa/Madivala"	408	"Rented"	3	3	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	268	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	269	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	271	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	272	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	3	"Farm labourer"	3
+"MUDHUVADI"	42	274	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	275	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Private services"	9
+"MUDHUVADI"	42	276	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	277	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	278	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	279	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"MUDHUVADI"	42	280	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	281	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Rented"	3	3	1	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	282	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	2	1	1	"Industrialist"	11
+"MUDHUVADI"	42	283	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	284	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	285	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	1	3	"Farm labourer"	3
+"MUDHUVADI"	42	286	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Artist"	14
+"MUDHUVADI"	42	287	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	288	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	289	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	290	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	5	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	291	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	292	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	293	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	294	1	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	295	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	5	2	1	"Industrialist"	11
+"MUDHUVADI"	42	296	0	"OBC"	3	"Kuruba"	404	"Rented"	3	5	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	297	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	298	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	299	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	300	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	-333	1	2	"Farm labourer"	3
+"MUDHUVADI"	42	301	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	-333	1	2	"Farm labourer"	3
+"MUDHUVADI"	42	302	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Street vendor/hawker"	13
+"MUDHUVADI"	42	303	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	304	0	"RELIGIOUS MINORITY"	5	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"MUDHUVADI"	42	305	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	9	1	"Farm land-owner"	2
+"MUDHUVADI"	42	306	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	307	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	308	1	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	5	1	"Industrialist"	11
+"MUDHUVADI"	42	309	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Artist"	14
+"MUDHUVADI"	42	310	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	311	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	312	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	313	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	314	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	315	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	316	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	4	1	"Industrialist"	11
+"MUDHUVADI"	42	317	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	318	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	319	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	320	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	321	1	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"MUDHUVADI"	42	322	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	323	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	324	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Pensioner"	17
+"MUDHUVADI"	42	325	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	326	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Industrialist"	11
+"MUDHUVADI"	42	327	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	328	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	329	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	330	1	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	331	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	332	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	333	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	334	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	3	"Farm labourer"	3
+"MUDHUVADI"	42	335	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	2	"Masonry/construction worker"	12
+"MUDHUVADI"	42	336	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	337	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	338	1	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	6	1	"Industrialist"	11
+"MUDHUVADI"	42	339	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	8	1	"Farm land-owner"	2
+"MUDHUVADI"	42	340	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"MUDHUVADI"	42	341	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Industrialist"	11
+"MUDHUVADI"	42	342	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	343	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Industrialist"	11
+"MUDHUVADI"	42	344	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	345	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"MUDHUVADI"	42	346	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Industrialist"	11
+"MUDHUVADI"	42	347	0	"SCHEDULED CASTE"	1	"Beda/Budga Jangam"	211	"Rented"	3	2	1	3	"Farm land-owner"	2
+"MUDHUVADI"	42	348	0	"SCHEDULED CASTE"	1	"Beda/Budga Jangam"	211	"Owned"	1	1	1	3	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	349	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	2	"Farm labourer"	3
+"MUDHUVADI"	42	350	0	"SCHEDULED CASTE"	1	"Beda/Budga Jangam"	211	"Owned"	1	5	3	2	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	351	0	"SCHEDULED TRIBE"	2	"Beda/Budga Jangam"	211	"Owned"	1	3	2	3	"Industrialist"	11
+"MUDHUVADI"	42	352	0	"SCHEDULED TRIBE"	2	"Beda/Budga Jangam"	211	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	353	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	2	"Farm labourer"	3
+"MUDHUVADI"	42	354	1	"GENERAL"	4	"Brahmin"	102	"Rented"	3	5	4	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	355	1	"GENERAL"	4	"Brahmin"	102	"Rented"	3	5	4	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	356	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	357	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	358	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	359	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	360	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	361	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Private services"	9
+"MUDHUVADI"	42	362	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Private services"	9
+"MUDHUVADI"	42	363	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"MUDHUVADI"	42	364	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Farm land-owner"	2
+"MUDHUVADI"	42	365	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"MUDHUVADI"	42	366	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	5	1	"Industry/factory worker(brick making etc)"	10
+"MUDHUVADI"	42	367	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	368	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	369	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	370	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	371	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	372	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"MUDHUVADI"	42	373	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	374	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"MUDHUVADI"	42	375	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Private services"	9
+"MUDHUVADI"	42	376	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVADI"	42	377	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"MUDHUVADI"	42	378	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Industrialist"	11
+"MUDHUVADI"	42	379	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Masonry/construction worker"	12
+"MUDHUVADI"	42	380	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVADI"	42	381	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Rented"	3	3	3	1	"Industrialist"	11
+"MUDHUVADI"	42	382	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	383	0	"GENERAL"	4	"Naik/Lambani/Banjara"	205	"Given by government"	5	4	1	3	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	384	0	"OBC"	3	"Naik/Lambani/Banjara"	205	"Given by government"	5	2	1	3	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	385	0	"GENERAL"	4	"Naik/Lambani/Banjara"	205	"Owned"	1	5	3	2	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	386	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	387	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"MUDHUVADI"	42	388	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	389	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	390	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	391	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	392	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVADI"	42	393	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Industrialist"	11
+"MUDHUVADI"	42	394	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Industrialist"	11
+"MUDHUVADI"	42	395	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	396	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	1	"Private services"	9
+"MUDHUVADI"	42	397	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	398	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	5	1	"Domestic help/cook/casual"	15
+"MUDHUVADI"	42	399	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	400	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Farm land-owner"	2
+"MUDHUVADI"	42	401	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	402	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"MUDHUVADI"	42	403	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVADI"	42	404	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVADI"	42	405	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVADI"	42	406	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	407	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVADI"	42	408	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3

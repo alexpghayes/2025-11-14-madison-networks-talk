@@ -1,0 +1,5 @@
+urban_sample_cluster.R performs the MCMC sampling to get posterior distributions of the model parameters
+
+
+lmc8_diffuseprior_urban.R  Is the code for the MCMC sampler, called in the above function.
+

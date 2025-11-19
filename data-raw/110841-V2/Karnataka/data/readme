@@ -1,0 +1,71 @@
+The first two datasets come from:
+Breza, Emily, and Arun G. Chandrasekhar. 2019b. “Social Networks, Reputation and Commitment: Evidence from a Savings Monitors Experiment: Dataset.” Econometrica.
+
+These files provide information collected in conjunction with the original savings experiment as well as the centralities of the saver and the monitor.  
+
+1.) centrality.RData contains the centrality measures for each individual in all graphs..
+
+
+2.) data_logsavings.csv contains data on the total log savings of savers and centrality of both savers and monitors.
+
+Variable descriptions:
+village: unique village identifier
+saverhhid: unique identifier of saver 
+monitorhhid: unique identifier of monitor
+saving_goal: savings goal of the saver
+SE_logsavingbal_saver: log total savings of the saver at enplane
+ecen_saver_norm: eigenvector centrality of the saver (in standard deviations)
+ecen_monitor_norm: eigenvector centrality of the monitor (in standard deviations)
+
+
+3.) data_responsible.csv contains data on individual's beliefs about the savers in the savings monitors experiment.  These responses are from a separate set of households that did not participate as either a saver or a monitor in the original experiment
+
+Variable descriptions:
+Responsible: As in Breza and Chandrasekhar (2019), this is constructed as 1(Saver reachedgoal)*1(Respondent indicates saver is good or very good at meeting goals) + (1-1(Saver reached goal))*1(Respondent indicates saver is mediocre, bad or very bad at meeting goals).
+
+4.) savingssub.csv contains much of the information from data set 1.) plus a large set of saver-level control variables described in the table notes.
+
+
+
+The remaining data files come from the network data used in the Savings Monitors analysis, originally collected by:
+Banerjee, Abhijit, Arun G Chandrasekhar, Esther Duflo, and Matthew O Jackson. (2019)“Using Gossips to Spread Information: Theory and Evidence from Two Randomized ControlledTrials: Dataset.” The Review of Economic Studies.
+
+These datasets are all necessary for estimating the ARD predictions of the relevant network statistics.
+
+5.) key_new.mat contains a mapping between network index and household survey id in each village.
+
+6.) true_graph_statistics.RData contains the relevant network statistics from the true social networks data in each of the Karnataka network villages.   
+
+7.) distance.all_2.RData contains the distance between each pair of households in feature space. The pre-processing file to get this is distance_processing.R in this folder. The datasets used during pre-processing are the following, which are part of the Banerjee et al (2019) dataset: 
+
+
+Finally, the last 2 datasets contain the ARD data used for the analysis.  
+8.) datachar.csv: contains information on whether each household possesses each ARD trait.
+9.) constructARD.csv: contains information on the ARD counts.
+
+The variable structure of the two files is very similar.  
+
+Identifiers:
+village.id: Unique village identifer
+hh.ind: Household identifier (within village)
+calc_hh_id: Unique household identifier
+calc_gender: gender of respondent
+
+In data set 8.), all variables beginning with "s2_" denote binary indicators for whether the household possesses the trait.  In data set 8.), all variables beginning with "s2_" contain ARD link counts:  The following suffixes indicate the following:
+twin_birth: woman in household has given birth to twins
+kas: household member government employee
+child_blw18: 
+10th: household member passed 10th standard
+hh_ug: 	household member completed a college degree
+hh_4whelr: household has a four-wheeled vehicle
+hh_tractor: household has a tractor
+hh_vhcle: household member had a motorbike/automobile/bus/truck accident in the last one year
+hh_disease: household member has been sick with malaria, typhoid, chikunguniya in past 6 months
+greatr_1wife_hh: polygamous household
+hh_widow: household has a widow
+hh_leader: household has a community leader
+
+10. qTRUE.RData and mcent.RData contain the true "q" statistics for the savings monitor experiments and the centrality of the monitor using the full graph.
+
+
+

@@ -1,0 +1,156 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KALAHASTHIPURA"	38	101	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	102	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	103	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	104	0	"GENERAL"	4	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	105	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	106	0	"OBC"	3	"Brahmin"	102	"Rented"	3	5	2	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	107	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	109	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Rented"	3	5	2	1	"Private services"	9
+"KALAHASTHIPURA"	38	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	5	2	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	111	0	"GENERAL"	4	"Christian (Other Than SC Converts)"	502	"Rented"	3	5	2	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	112	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KALAHASTHIPURA"	38	114	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	2	1	"Private services"	9
+"KALAHASTHIPURA"	38	115	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	116	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	117	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farming(tenancy)"	4
+"KALAHASTHIPURA"	38	118	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	119	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	120	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	121	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	1	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	122	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	1	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	123	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	4	1	"Private services"	9
+"KALAHASTHIPURA"	38	124	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	5	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	6	2	"Dairy/cattle rearing"	5
+"KALAHASTHIPURA"	38	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Housewife"	16
+"KALAHASTHIPURA"	38	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	131	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	1	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	132	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	1	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Industry/factory worker(brick making etc)"	10
+"KALAHASTHIPURA"	38	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Sericulture labourer"	7
+"KALAHASTHIPURA"	38	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Government services (teacher, etc.)"	8
+"KALAHASTHIPURA"	38	139	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"KALAHASTHIPURA"	38	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"KALAHASTHIPURA"	38	142	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	2	1	2	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	143	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	2	1	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	144	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	145	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Private services"	9
+"KALAHASTHIPURA"	38	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	148	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	1	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	150	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	3	1	"Private services"	9
+"KALAHASTHIPURA"	38	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Industry/factory worker(brick making etc)"	10
+"KALAHASTHIPURA"	38	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	2	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	156	1	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KALAHASTHIPURA"	38	157	1	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	6	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	159	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	162	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	5	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	164	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	2	2	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	168	0	"OBC"	3	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	171	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	176	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"OTHERS, SPECIFY"	-333
+"KALAHASTHIPURA"	38	178	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	179	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	180	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	181	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	182	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Pensioner"	17
+"KALAHASTHIPURA"	38	183	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	3	2	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	184	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	4	3	1	"Sericulture owner"	6
+"KALAHASTHIPURA"	38	185	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"KALAHASTHIPURA"	38	187	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Small business (shop, etc.)"	1
+"KALAHASTHIPURA"	38	188	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	189	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KALAHASTHIPURA"	38	191	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"KALAHASTHIPURA"	38	192	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"KALAHASTHIPURA"	38	193	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	194	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Private services"	9
+"KALAHASTHIPURA"	38	196	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	197	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	198	1	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Industrialist"	11
+"KALAHASTHIPURA"	38	199	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"KALAHASTHIPURA"	38	200	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	4	1	"Pensioner"	17
+"KALAHASTHIPURA"	38	201	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	7	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	202	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	203	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Private services"	9
+"KALAHASTHIPURA"	38	204	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	205	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	206	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	207	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	3	"Farm labourer"	3
+"KALAHASTHIPURA"	38	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	211	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	212	0	"GENERAL"	4	"Jenu/Kadu Kuruba"	301	"Owned"	1	4	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	213	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	5	2	1	"Dairy/cattle rearing"	5
+"KALAHASTHIPURA"	38	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"KALAHASTHIPURA"	38	217	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Government services (teacher, etc.)"	8
+"KALAHASTHIPURA"	38	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Private services"	9
+"KALAHASTHIPURA"	38	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	222	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	223	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	224	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KALAHASTHIPURA"	38	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	227	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	229	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	230	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	232	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	233	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"KALAHASTHIPURA"	38	234	0	"OBC"	3	"Jenu/Kadu Kuruba"	301	"Owned"	1	3	3	1	"Private services"	9
+"KALAHASTHIPURA"	38	236	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Pensioner"	17
+"KALAHASTHIPURA"	38	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Private services"	9
+"KALAHASTHIPURA"	38	238	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	239	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Private services"	9
+"KALAHASTHIPURA"	38	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	241	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	2	3	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	242	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	243	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	5	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	244	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Rented"	3	3	1	1	"Industry/factory worker(brick making etc)"	10
+"KALAHASTHIPURA"	38	245	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm labourer"	3
+"KALAHASTHIPURA"	38	246	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"KALAHASTHIPURA"	38	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	2	"Industrialist"	11
+"KALAHASTHIPURA"	38	248	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Rented"	3	2	2	1	"Industry/factory worker(brick making etc)"	10
+"KALAHASTHIPURA"	38	249	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	250	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	251	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	252	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	253	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	254	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	7	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	255	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Farm land-owner"	2
+"KALAHASTHIPURA"	38	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	5	4	1	"Small business (shop, etc.)"	1
+"KALAHASTHIPURA"	38	258	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2

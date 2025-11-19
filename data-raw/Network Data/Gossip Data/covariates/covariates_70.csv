@@ -1,0 +1,158 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"NELAVANKI"	70	101	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NELAVANKI"	70	102	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NELAVANKI"	70	103	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NELAVANKI"	70	104	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	105	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"NELAVANKI"	70	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NELAVANKI"	70	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"NELAVANKI"	70	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NELAVANKI"	70	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"NELAVANKI"	70	112	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Industrialist"	11
+"NELAVANKI"	70	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	114	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"NELAVANKI"	70	115	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	116	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"NELAVANKI"	70	117	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NELAVANKI"	70	118	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm labourer"	3
+"NELAVANKI"	70	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NELAVANKI"	70	121	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"NELAVANKI"	70	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NELAVANKI"	70	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"NELAVANKI"	70	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"NELAVANKI"	70	130	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Pensioner"	17
+"NELAVANKI"	70	131	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"NELAVANKI"	70	132	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Private services"	9
+"NELAVANKI"	70	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NELAVANKI"	70	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"NELAVANKI"	70	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"NELAVANKI"	70	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"NELAVANKI"	70	137	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"NELAVANKI"	70	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NELAVANKI"	70	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	140	1	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Pensioner"	17
+"NELAVANKI"	70	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"NELAVANKI"	70	142	1	"GENERAL"	4	"Nayaka"	309	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NELAVANKI"	70	143	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"NELAVANKI"	70	144	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	3	"Farm labourer"	3
+"NELAVANKI"	70	145	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	146	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	147	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	148	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	149	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"NELAVANKI"	70	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"NELAVANKI"	70	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"NELAVANKI"	70	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"NELAVANKI"	70	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NELAVANKI"	70	155	1	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"NELAVANKI"	70	156	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	2	"Private services"	9
+"NELAVANKI"	70	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"NELAVANKI"	70	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NELAVANKI"	70	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	161	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	162	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Rented"	3	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	163	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	164	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Farm labourer"	3
+"NELAVANKI"	70	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Industrialist"	11
+"NELAVANKI"	70	167	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NELAVANKI"	70	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"NELAVANKI"	70	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	3	"Farm labourer"	3
+"NELAVANKI"	70	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"NELAVANKI"	70	171	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	3	"Farm labourer"	3
+"NELAVANKI"	70	172	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	173	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Private services"	9
+"NELAVANKI"	70	174	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"NELAVANKI"	70	175	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"NELAVANKI"	70	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"NELAVANKI"	70	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"NELAVANKI"	70	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Masonry/construction worker"	12
+"NELAVANKI"	70	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"NELAVANKI"	70	181	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	1	2	"Pensioner"	17
+"NELAVANKI"	70	182	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	3	"Private services"	9
+"NELAVANKI"	70	183	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"NELAVANKI"	70	184	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"NELAVANKI"	70	185	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	1	3	"Farm labourer"	3
+"NELAVANKI"	70	186	0	"GENERAL"	4	"Adi Dravida"	202	"Owned"	1	2	1	2	"Farm labourer"	3
+"NELAVANKI"	70	187	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	190	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Masonry/construction worker"	12
+"NELAVANKI"	70	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"NELAVANKI"	70	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	195	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"NELAVANKI"	70	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	197	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	198	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	199	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"NELAVANKI"	70	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NELAVANKI"	70	202	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"NELAVANKI"	70	205	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"NELAVANKI"	70	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	3	"Farm labourer"	3
+"NELAVANKI"	70	207	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"NELAVANKI"	70	208	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm land-owner"	2
+"NELAVANKI"	70	209	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NELAVANKI"	70	210	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NELAVANKI"	70	211	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Rented"	3	3	3	2	"Farm land-owner"	2
+"NELAVANKI"	70	212	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	1	3	"Farm labourer"	3
+"NELAVANKI"	70	213	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	2	"Pensioner"	17
+"NELAVANKI"	70	214	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NELAVANKI"	70	215	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	216	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	217	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Industrialist"	11
+"NELAVANKI"	70	218	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	1	1	"Farm labourer"	3
+"NELAVANKI"	70	219	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NELAVANKI"	70	220	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	221	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"NELAVANKI"	70	222	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"NELAVANKI"	70	223	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Private services"	9
+"NELAVANKI"	70	224	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NELAVANKI"	70	225	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NELAVANKI"	70	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"NELAVANKI"	70	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	3	"Farm labourer"	3
+"NELAVANKI"	70	228	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	2	"Farm land-owner"	2
+"NELAVANKI"	70	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"NELAVANKI"	70	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"NELAVANKI"	70	231	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Industrialist"	11
+"NELAVANKI"	70	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"NELAVANKI"	70	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"NELAVANKI"	70	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"NELAVANKI"	70	235	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	2	"Farm labourer"	3
+"NELAVANKI"	70	236	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"NELAVANKI"	70	237	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	2	"Farm labourer"	3
+"NELAVANKI"	70	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"NELAVANKI"	70	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	240	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"NELAVANKI"	70	241	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"NELAVANKI"	70	242	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"NELAVANKI"	70	243	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	3	"Farm labourer"	3
+"NELAVANKI"	70	244	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	2	"Farm labourer"	3
+"NELAVANKI"	70	245	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	3	"Farm labourer"	3
+"NELAVANKI"	70	246	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	5	1	"Farm labourer"	3
+"NELAVANKI"	70	247	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"NELAVANKI"	70	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NELAVANKI"	70	249	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"NELAVANKI"	70	250	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"NELAVANKI"	70	251	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NELAVANKI"	70	252	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"NELAVANKI"	70	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	2	"Farm labourer"	3
+"NELAVANKI"	70	254	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NELAVANKI"	70	255	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NELAVANKI"	70	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NELAVANKI"	70	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3

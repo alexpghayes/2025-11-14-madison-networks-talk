@@ -1,0 +1,199 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"DIMBAlA"	65	101	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIMBAlA"	65	102	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"DIMBAlA"	65	103	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"DIMBAlA"	65	104	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIMBAlA"	65	105	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Pensioner"	17
+"DIMBAlA"	65	106	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"DIMBAlA"	65	107	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	108	1	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIMBAlA"	65	109	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"DIMBAlA"	65	110	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"DIMBAlA"	65	111	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"DIMBAlA"	65	112	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"DIMBAlA"	65	113	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"DIMBAlA"	65	114	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	4	2	"Farm land-owner"	2
+"DIMBAlA"	65	115	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	2	3	1	"Farm labourer"	3
+"DIMBAlA"	65	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	117	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Dairy/cattle rearing"	5
+"DIMBAlA"	65	118	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	120	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"DIMBAlA"	65	121	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	122	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DIMBAlA"	65	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	124	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	4	1	"Farm labourer"	3
+"DIMBAlA"	65	125	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	126	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"DIMBAlA"	65	127	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	1	"Pensioner"	17
+"DIMBAlA"	65	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Pensioner"	17
+"DIMBAlA"	65	130	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	131	0	"SCHEDULED TRIBE"	2	"Ganiga/Ganigaru"	411	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIMBAlA"	65	133	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIMBAlA"	65	134	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm land-owner"	2
+"DIMBAlA"	65	135	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	136	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	1	2	1	"Farm labourer"	3
+"DIMBAlA"	65	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"DIMBAlA"	65	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	139	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"DIMBAlA"	65	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	143	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Dairy/cattle rearing"	5
+"DIMBAlA"	65	144	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	145	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	146	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"DIMBAlA"	65	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm labourer"	3
+"DIMBAlA"	65	148	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	149	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	150	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	151	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	153	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	154	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	155	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Housewife"	16
+"DIMBAlA"	65	156	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"DIMBAlA"	65	157	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	158	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	162	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm labourer"	3
+"DIMBAlA"	65	163	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm labourer"	3
+"DIMBAlA"	65	164	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	165	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	166	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	167	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	169	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"DIMBAlA"	65	170	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	8	1	"Farm land-owner"	2
+"DIMBAlA"	65	171	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"DIMBAlA"	65	173	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	174	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	175	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	176	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"DIMBAlA"	65	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"DIMBAlA"	65	178	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	179	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	180	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"DIMBAlA"	65	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	182	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	183	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	184	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	185	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"DIMBAlA"	65	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	188	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"DIMBAlA"	65	189	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	190	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	191	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"DIMBAlA"	65	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	193	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	194	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	196	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	198	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"DIMBAlA"	65	199	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	200	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	202	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"DIMBAlA"	65	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	206	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	208	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	211	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	212	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	213	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIMBAlA"	65	214	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"DIMBAlA"	65	215	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"DIMBAlA"	65	216	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	217	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	218	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"DIMBAlA"	65	219	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	220	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"DIMBAlA"	65	221	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	222	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"DIMBAlA"	65	223	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	224	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	225	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	227	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	231	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIMBAlA"	65	232	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	233	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	234	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIMBAlA"	65	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"DIMBAlA"	65	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIMBAlA"	65	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIMBAlA"	65	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"DIMBAlA"	65	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"DIMBAlA"	65	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIMBAlA"	65	245	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Farm labourer"	3
+"DIMBAlA"	65	246	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIMBAlA"	65	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"DIMBAlA"	65	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	3	"Farm labourer"	3
+"DIMBAlA"	65	249	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	8	1	"Farm land-owner"	2
+"DIMBAlA"	65	250	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	251	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	252	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	253	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	254	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	255	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	257	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"DIMBAlA"	65	258	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	259	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"DIMBAlA"	65	260	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"DIMBAlA"	65	261	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	262	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	263	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	264	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	265	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"DIMBAlA"	65	266	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	267	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	268	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	269	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	270	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Private services"	9
+"DIMBAlA"	65	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	272	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	273	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	274	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	275	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	276	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"DIMBAlA"	65	277	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"DIMBAlA"	65	278	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIMBAlA"	65	280	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	281	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	282	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	283	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"DIMBAlA"	65	284	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"DIMBAlA"	65	285	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	286	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	287	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	289	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBAlA"	65	290	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	291	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	8	1	"Government services (teacher, etc.)"	8
+"DIMBAlA"	65	292	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBAlA"	65	293	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBAlA"	65	294	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"DIMBAlA"	65	295	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIMBAlA"	65	296	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	1	"Farm land-owner"	2
+"DIMBAlA"	65	297	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"DIMBAlA"	65	298	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3

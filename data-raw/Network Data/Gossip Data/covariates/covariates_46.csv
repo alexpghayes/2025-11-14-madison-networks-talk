@@ -1,0 +1,151 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"SHAHAPUR"	46	101	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"Farm land-owner"	2
+"SHAHAPUR"	46	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	2	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	103	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHAHAPUR"	46	104	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"SHAHAPUR"	46	105	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	1	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Sericulture owner"	6
+"SHAHAPUR"	46	108	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHAHAPUR"	46	109	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHAHAPUR"	46	110	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	3	4	1	"Private services"	9
+"SHAHAPUR"	46	111	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	112	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	113	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Private services"	9
+"SHAHAPUR"	46	114	0	"OBC"	3	"Kumbara"	409	"Owned"	1	5	4	2	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	115	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	116	0	"OBC"	3	"Kumbara"	409	"Owned"	1	5	3	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	117	0	"OBC"	3	"Kumbara"	409	"Owned"	1	1	3	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	118	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	119	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	120	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHAHAPUR"	46	121	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SHAHAPUR"	46	122	1		-666		-666		-666	-666	-666	-666		-666
+"SHAHAPUR"	46	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	126	0	"GENERAL"	4	"Shetty/Setty/Chetty"	410	"Rented"	3	4	2	1	"Private services"	9
+"SHAHAPUR"	46	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	128	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	129	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	130	1		-666		-666		-666	-666	-666	-666		-666
+"SHAHAPUR"	46	131	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Pensioner"	17
+"SHAHAPUR"	46	132	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	133	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm land-owner"	2
+"SHAHAPUR"	46	134	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	135	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHAHAPUR"	46	136	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Pensioner"	17
+"SHAHAPUR"	46	137	1	"OBC"	3	"Brahmin"	102	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	138	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	139	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	140	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	141	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	143	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	144	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Industrialist"	11
+"SHAHAPUR"	46	145	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	2	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	146	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	2	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	147	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	148	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	149	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHAHAPUR"	46	150	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	151	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	152	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	153	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	154	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	1	"Pensioner"	17
+"SHAHAPUR"	46	155	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	156	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	157	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	158	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	3	2	"Farm labourer"	3
+"SHAHAPUR"	46	159	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	160	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	4	2	"Farm labourer"	3
+"SHAHAPUR"	46	161	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	2	"Farm labourer"	3
+"SHAHAPUR"	46	162	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	4	2	"Farm labourer"	3
+"SHAHAPUR"	46	163	0	"OBC"	3	"Adi Dravida"	202	"Owned"	1	5	3	2	"Farm labourer"	3
+"SHAHAPUR"	46	164	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	2	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	165	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"SHAHAPUR"	46	166	1	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	6	2	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	167	1	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	-999	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	168	0	"SCHEDULED CASTE"	1	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"SHAHAPUR"	46	169	1	"SCHEDULED CASTE"	1	"Ganiga/Ganigaru"	411	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	170	1	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	2	2	2	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	171	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	1	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	172	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	173	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHAHAPUR"	46	174	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	4	3	1	"Industrialist"	11
+"SHAHAPUR"	46	175	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	4	2	1	"Industrialist"	11
+"SHAHAPUR"	46	176	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	4	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	177	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Pensioner"	17
+"SHAHAPUR"	46	178	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	179	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	180	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	181	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Industrialist"	11
+"SHAHAPUR"	46	182	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	183	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	184	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	185	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	6	1	"Industrialist"	11
+"SHAHAPUR"	46	186	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	2	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	189	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	1	3	"Farm labourer"	3
+"SHAHAPUR"	46	190	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	191	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	192	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	2	3	1	"Industrialist"	11
+"SHAHAPUR"	46	193	0	"RELIGIOUS MINORITY"	5	"Christian (Other Than SC Converts)"	502	"Owned"	1	3	3	1	"Industrialist"	11
+"SHAHAPUR"	46	194	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Private services"	9
+"SHAHAPUR"	46	195	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	196	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	197	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Industrialist"	11
+"SHAHAPUR"	46	198	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	2	"Farm labourer"	3
+"SHAHAPUR"	46	199	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Pensioner"	17
+"SHAHAPUR"	46	200	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHAHAPUR"	46	201	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Private services"	9
+"SHAHAPUR"	46	202	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	203	0	"SCHEDULED CASTE"	1	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"SHAHAPUR"	46	204	0	"SCHEDULED CASTE"	1	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	2	"Pensioner"	17
+"SHAHAPUR"	46	205	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	5	2	"Private services"	9
+"SHAHAPUR"	46	206	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	5	2	"Farm labourer"	3
+"SHAHAPUR"	46	207	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	2	2	1	"Private services"	9
+"SHAHAPUR"	46	208	1	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	209	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	210	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	211	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	4	1	1	"Pensioner"	17
+"SHAHAPUR"	46	212	1	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	213	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Farm labourer"	3
+"SHAHAPUR"	46	214	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"OTHERS, SPECIFY"	-333
+"SHAHAPUR"	46	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"SHAHAPUR"	46	217	1	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	2	2	"Small business (shop, etc.)"	1
+"SHAHAPUR"	46	218	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	1	3	"Private services"	9
+"SHAHAPUR"	46	219	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"SHAHAPUR"	46	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHAHAPUR"	46	221	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	222	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	1	1	"Farm labourer"	3
+"SHAHAPUR"	46	223	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	224	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SHAHAPUR"	46	225	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHAHAPUR"	46	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	2	3	1	"Private services"	9
+"SHAHAPUR"	46	227	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	229	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	230	0	"OBC"	3	"Brahmin"	102	"Rented"	3	1	2	1	"Domestic help/cook/casual"	15
+"SHAHAPUR"	46	231	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SHAHAPUR"	46	232	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	2	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	234	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHAHAPUR"	46	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Pensioner"	17
+"SHAHAPUR"	46	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Dairy/cattle rearing"	5
+"SHAHAPUR"	46	238	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Industrialist"	11
+"SHAHAPUR"	46	239	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"SHAHAPUR"	46	241	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	242	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	243	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	244	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	245	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	246	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	3	1	"Farm labourer"	3
+"SHAHAPUR"	46	247	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	248	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	249	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"SHAHAPUR"	46	250	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHAHAPUR"	46	251	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3

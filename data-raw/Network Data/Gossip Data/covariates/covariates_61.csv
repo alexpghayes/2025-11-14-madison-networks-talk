@@ -1,0 +1,334 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"UTHANUR"	61	101	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Farm labourer"	3
+"UTHANUR"	61	102	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"UTHANUR"	61	103	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	104	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	105	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"UTHANUR"	61	106	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	107	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	108	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"UTHANUR"	61	109	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	110	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	111	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"UTHANUR"	61	112	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"UTHANUR"	61	113	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	114	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm labourer"	3
+"UTHANUR"	61	115	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	2	1	2	"Pensioner"	17
+"UTHANUR"	61	116	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	117	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	118	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"UTHANUR"	61	119	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	1	"Pensioner"	17
+"UTHANUR"	61	120	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	121	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	122	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	123	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	124	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farming(tenancy)"	4
+"UTHANUR"	61	125	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	126	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	128	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Pensioner"	17
+"UTHANUR"	61	129	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"UTHANUR"	61	130	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	131	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Private services"	9
+"UTHANUR"	61	132	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	134	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Pensioner"	17
+"UTHANUR"	61	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"UTHANUR"	61	136	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	137	0	"SCHEDULED CASTE"	1	"Sholigaru"	305	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"UTHANUR"	61	138	0	"SCHEDULED CASTE"	1	"Idiga/Ediga"	406	"Owned"	1	3	4	2	"Farm labourer"	3
+"UTHANUR"	61	139	0	"SCHEDULED CASTE"	1	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	140	1	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	141	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	142	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Industrialist"	11
+"UTHANUR"	61	143	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	2	1	"Private services"	9
+"UTHANUR"	61	144	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	145	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Industrialist"	11
+"UTHANUR"	61	146	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	5	4	1	"Industrialist"	11
+"UTHANUR"	61	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	156	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	3	"Farm labourer"	3
+"UTHANUR"	61	157	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	158	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Small business (shop, etc.)"	1
+"UTHANUR"	61	159	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	161	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	168	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"UTHANUR"	61	169	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	170	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Industrialist"	11
+"UTHANUR"	61	171	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	173	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	174	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	175	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	176	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Pensioner"	17
+"UTHANUR"	61	177	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	178	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	2	"Farm labourer"	3
+"UTHANUR"	61	179	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"UTHANUR"	61	180	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm labourer"	3
+"UTHANUR"	61	181	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	182	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	183	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	186	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"UTHANUR"	61	188	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"UTHANUR"	61	189	1	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	1	"Industrialist"	11
+"UTHANUR"	61	190	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	191	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	192	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	193	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	194	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	195	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	196	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	199	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	200	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"UTHANUR"	61	201	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"UTHANUR"	61	202	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"UTHANUR"	61	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	204	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"UTHANUR"	61	205	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	206	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"UTHANUR"	61	207	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	5	1	"Farm labourer"	3
+"UTHANUR"	61	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	209	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	210	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	211	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Industrialist"	11
+"UTHANUR"	61	212	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	5	1	"Masonry/construction worker"	12
+"UTHANUR"	61	213	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"UTHANUR"	61	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	215	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"UTHANUR"	61	217	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Industrialist"	11
+"UTHANUR"	61	218	1	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	219	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"UTHANUR"	61	220	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	221	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	222	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	223	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	224	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"UTHANUR"	61	225	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	226	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	227	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"UTHANUR"	61	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	229	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	230	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	3	1	"Industrialist"	11
+"UTHANUR"	61	232	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	234	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	236	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Rented"	3	3	5	1	"Farm labourer"	3
+"UTHANUR"	61	237	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	238	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	239	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	240	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	241	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"UTHANUR"	61	242	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	243	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"UTHANUR"	61	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	245	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Industrialist"	11
+"UTHANUR"	61	246	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Industrialist"	11
+"UTHANUR"	61	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	248	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm land-owner"	2
+"UTHANUR"	61	250	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	251	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"UTHANUR"	61	252	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Pensioner"	17
+"UTHANUR"	61	253	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	255	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	5	4	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	256	1		-666		-666		-666	-666	-666	-666		-666
+"UTHANUR"	61	257	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	258	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	2	"Private services"	9
+"UTHANUR"	61	260	1	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	261	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	262	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Rented"	3	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	263	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	264	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Pensioner"	17
+"UTHANUR"	61	266	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	5	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	267	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	268	1		-666		-666		-666	-666	-666	-666		-666
+"UTHANUR"	61	269	0	"OBC"	3	"Agasa/Madivala"	408	"Rented"	3	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	270	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Rented"	3	3	1	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	271	0	"GENERAL"	4	"Agasa/Madivala"	408	"Rented"	3	3	2	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	272	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	2	"Farm land-owner"	2
+"UTHANUR"	61	273	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	274	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	275	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	276	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	277	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"UTHANUR"	61	278	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"UTHANUR"	61	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"UTHANUR"	61	280	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	281	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Pensioner"	17
+"UTHANUR"	61	282	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"UTHANUR"	61	283	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"UTHANUR"	61	284	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"UTHANUR"	61	285	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"UTHANUR"	61	286	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	287	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	289	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	290	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	291	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Industrialist"	11
+"UTHANUR"	61	292	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	293	0	"OBC"	3	"Kumbara"	409	"Owned"	1	2	2	1	"Farming(tenancy)"	4
+"UTHANUR"	61	294	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	5	1	"Farm labourer"	3
+"UTHANUR"	61	295	0	"SCHEDULED CASTE"	1	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Private services"	9
+"UTHANUR"	61	296	1		-666		-666		-666	-666	-666	-666		-666
+"UTHANUR"	61	297	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"UTHANUR"	61	298	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"UTHANUR"	61	299	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	300	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	301	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	4	-888	"Farm land-owner"	2
+"UTHANUR"	61	302	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	5	1	"Farm land-owner"	2
+"UTHANUR"	61	304	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"UTHANUR"	61	305	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	306	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	4	2	"Farm land-owner"	2
+"UTHANUR"	61	307	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	308	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Refuse To Say"	-888
+"UTHANUR"	61	309	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	310	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"UTHANUR"	61	311	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	312	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	313	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	314	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	5	2	"Private services"	9
+"UTHANUR"	61	315	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	316	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"UTHANUR"	61	317	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	3	3	1	"Industrialist"	11
+"UTHANUR"	61	318	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Private services"	9
+"UTHANUR"	61	319	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	320	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	321	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	322	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"UTHANUR"	61	323	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	324	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	325	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm labourer"	3
+"UTHANUR"	61	326	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	4	2	"Farm labourer"	3
+"UTHANUR"	61	327	1	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	328	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	329	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	330	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"UTHANUR"	61	331	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	2	1	"Farm labourer"	3
+"UTHANUR"	61	332	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	333	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	334	1	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	5	1	"Industrialist"	11
+"UTHANUR"	61	335	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	336	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	337	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	4	1	"Industrialist"	11
+"UTHANUR"	61	338	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Industrialist"	11
+"UTHANUR"	61	339	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	4	1	"Industrialist"	11
+"UTHANUR"	61	340	0	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	1	2	1	"Pensioner"	17
+"UTHANUR"	61	341	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	343	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Industrialist"	11
+"UTHANUR"	61	344	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	2	"Farm labourer"	3
+"UTHANUR"	61	345	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	346	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	347	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	348	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	349	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Pensioner"	17
+"UTHANUR"	61	350	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	351	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	352	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	353	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	354	1	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	355	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Pensioner"	17
+"UTHANUR"	61	356	0	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	357	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Industrialist"	11
+"UTHANUR"	61	358	0	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	359	0	"RELIGIOUS MINORITY"	5	"Gange Matastaru"	412	"Owned"	1	3	2	2	"Industrialist"	11
+"UTHANUR"	61	360	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Industrialist"	11
+"UTHANUR"	61	361	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Pensioner"	17
+"UTHANUR"	61	362	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	4	1	"Private services"	9
+"UTHANUR"	61	363	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	364	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	365	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"UTHANUR"	61	366	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	367	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm labourer"	3
+"UTHANUR"	61	368	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	369	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	371	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	372	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	374	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	375	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	376	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	377	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	378	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	379	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	380	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	381	0	"RELIGIOUS MINORITY"	5	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	382	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	2	3	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	383	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	384	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"UTHANUR"	61	385	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Private services"	9
+"UTHANUR"	61	386	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	387	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Private services"	9
+"UTHANUR"	61	388	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	389	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	390	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	391	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	392	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	393	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	394	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	395	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	396	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	13	1	"Farm land-owner"	2
+"UTHANUR"	61	397	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	398	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	399	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	2	"Farm land-owner"	2
+"UTHANUR"	61	400	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	401	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	402	1	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	403	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"UTHANUR"	61	404	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	405	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	3	"Farm labourer"	3
+"UTHANUR"	61	406	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	407	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	2	3	1	"Farm land-owner"	2
+"UTHANUR"	61	408	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	409	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	410	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Private services"	9
+"UTHANUR"	61	411	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	412	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	413	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"UTHANUR"	61	414	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	415	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	416	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Industrialist"	11
+"UTHANUR"	61	417	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	418	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	419	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	420	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	421	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"UTHANUR"	61	422	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	423	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Industrialist"	11
+"UTHANUR"	61	424	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"UTHANUR"	61	425	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"UTHANUR"	61	426	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	427	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Pensioner"	17
+"UTHANUR"	61	428	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"UTHANUR"	61	429	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"UTHANUR"	61	430	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"UTHANUR"	61	431	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"UTHANUR"	61	432	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	433	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	434	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"UTHANUR"	61	435	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	436	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"UTHANUR"	61	437	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	438	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Pensioner"	17
+"UTHANUR"	61	439	1		-666		-666		-666	-666	-666	-666		-666
+"UTHANUR"	61	440	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"UTHANUR"	61	441	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"UTHANUR"	61	442	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"UTHANUR"	61	443	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"UTHANUR"	61	444	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"UTHANUR"	61	445	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"UTHANUR"	61	446	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"UTHANUR"	61	447	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Pensioner"	17
+"UTHANUR"	61	448	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2

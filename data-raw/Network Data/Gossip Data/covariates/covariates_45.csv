@@ -1,0 +1,145 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"PURAHALLI"	45	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Sericulture owner"	6
+"PURAHALLI"	45	102	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm labourer"	3
+"PURAHALLI"	45	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"PURAHALLI"	45	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"PURAHALLI"	45	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Dairy/cattle rearing"	5
+"PURAHALLI"	45	106	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	107	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	108	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	109	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"PURAHALLI"	45	110	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"PURAHALLI"	45	112	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	114	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"PURAHALLI"	45	115	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"PURAHALLI"	45	117	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	118	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm land-owner"	2
+"PURAHALLI"	45	121	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	122	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"PURAHALLI"	45	123	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"PURAHALLI"	45	124	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	125	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"PURAHALLI"	45	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	128	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Dairy/cattle rearing"	5
+"PURAHALLI"	45	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	132	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	133	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"PURAHALLI"	45	134	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	135	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Sericulture labourer"	7
+"PURAHALLI"	45	137	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"PURAHALLI"	45	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Sericulture owner"	6
+"PURAHALLI"	45	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"PURAHALLI"	45	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"PURAHALLI"	45	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Dairy/cattle rearing"	5
+"PURAHALLI"	45	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"PURAHALLI"	45	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	145	1		-666		-666		-666	-666	-666	-666		-666
+"PURAHALLI"	45	146	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	148	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	149	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	150	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	5	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	151	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	152	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	153	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	154	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Sericulture owner"	6
+"PURAHALLI"	45	155	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Sericulture owner"	6
+"PURAHALLI"	45	156	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Pensioner"	17
+"PURAHALLI"	45	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Industry/factory worker(brick making etc)"	10
+"PURAHALLI"	45	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"PURAHALLI"	45	159	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	160	1		-666		-666		-666	-666	-666	-666		-666
+"PURAHALLI"	45	161	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Farm land-owner"	2
+"PURAHALLI"	45	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	164	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	165	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"PURAHALLI"	45	166	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	2	"Farm labourer"	3
+"PURAHALLI"	45	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Sericulture labourer"	7
+"PURAHALLI"	45	168	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	169	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	3	2	"Farm labourer"	3
+"PURAHALLI"	45	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"OTHERS, SPECIFY"	-333
+"PURAHALLI"	45	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"PURAHALLI"	45	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"PURAHALLI"	45	177	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"PURAHALLI"	45	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"PURAHALLI"	45	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"PURAHALLI"	45	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"PURAHALLI"	45	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"PURAHALLI"	45	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Private services"	9
+"PURAHALLI"	45	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"PURAHALLI"	45	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"PURAHALLI"	45	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"PURAHALLI"	45	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"PURAHALLI"	45	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"PURAHALLI"	45	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"PURAHALLI"	45	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"PURAHALLI"	45	191	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Rented"	3	4	2	2	"Farm labourer"	3
+"PURAHALLI"	45	192	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	3	2	"Masonry/construction worker"	12
+"PURAHALLI"	45	193	0	"RELIGIOUS MINORITY"	5	"Koraga"	302	"Owned"	1	4	2	1	"Pensioner"	17
+"PURAHALLI"	45	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Street vendor/hawker"	13
+"PURAHALLI"	45	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Private services"	9
+"PURAHALLI"	45	197	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Street vendor/hawker"	13
+"PURAHALLI"	45	198	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	2	1	"Farm labourer"	3
+"PURAHALLI"	45	199	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	2	"Farm labourer"	3
+"PURAHALLI"	45	200	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"PURAHALLI"	45	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Pensioner"	17
+"PURAHALLI"	45	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"PURAHALLI"	45	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm land-owner"	2
+"PURAHALLI"	45	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"PURAHALLI"	45	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Government services (teacher, etc.)"	8
+"PURAHALLI"	45	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"PURAHALLI"	45	207	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"PURAHALLI"	45	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Pensioner"	17
+"PURAHALLI"	45	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"PURAHALLI"	45	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"PURAHALLI"	45	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"PURAHALLI"	45	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"PURAHALLI"	45	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	220	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	2	"Farm labourer"	3
+"PURAHALLI"	45	221	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	1	2	"Industry/factory worker(brick making etc)"	10
+"PURAHALLI"	45	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"PURAHALLI"	45	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"PURAHALLI"	45	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"PURAHALLI"	45	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"PURAHALLI"	45	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Farm labourer"	3
+"PURAHALLI"	45	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"PURAHALLI"	45	228	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Industry/factory worker(brick making etc)"	10
+"PURAHALLI"	45	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Industry/factory worker(brick making etc)"	10
+"PURAHALLI"	45	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"PURAHALLI"	45	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"PURAHALLI"	45	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Sericulture labourer"	7
+"PURAHALLI"	45	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"PURAHALLI"	45	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Sericulture labourer"	7
+"PURAHALLI"	45	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"PURAHALLI"	45	237	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"PURAHALLI"	45	239	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"PURAHALLI"	45	240	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"PURAHALLI"	45	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Sericulture owner"	6
+"PURAHALLI"	45	242	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Sericulture owner"	6
+"PURAHALLI"	45	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Private services"	9
+"PURAHALLI"	45	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"PURAHALLI"	45	245	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"PURAHALLI"	45	246	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	3	2	2	"Farm labourer"	3

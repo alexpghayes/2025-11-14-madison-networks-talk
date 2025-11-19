@@ -1,0 +1,3 @@
+Prerequisite: run Karnataka/I/example.R to get output_2.RData.
+
+Run simulate_statistics_allvillages.R and then run_regressions_allvillages.R to reproduce Table 1 & 2.

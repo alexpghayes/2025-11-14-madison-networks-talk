@@ -1,0 +1,378 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"MUDHUVATHI"	43	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"MUDHUVATHI"	43	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	105	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	106	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	108	1	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	109	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	110	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	111	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"MUDHUVATHI"	43	112	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	113	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	115	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Private services"	9
+"MUDHUVATHI"	43	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	117	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	118	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	119	1	"OBC"	3	"Kumbara"	409	"Owned"	1	5	5	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	120	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	121	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	123	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	124	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	1	1	"Pensioner"	17
+"MUDHUVATHI"	43	125	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	126	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	5	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	127	0	"GENERAL"	4	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	128	0	"GENERAL"	4	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	129	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Industrialist"	11
+"MUDHUVATHI"	43	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	132	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	3	"Farm labourer"	3
+"MUDHUVATHI"	43	137	1	"OBC"	3	"Koraga"	302	"Owned"	1	5	4	1	"Street vendor/hawker"	13
+"MUDHUVATHI"	43	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	141	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	142	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	1	1	3	"Farm labourer"	3
+"MUDHUVATHI"	43	143	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	3	"Farm labourer"	3
+"MUDHUVATHI"	43	144	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"MUDHUVATHI"	43	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	2	"Farm land-owner"	2
+"MUDHUVATHI"	43	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	149	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	3	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	155	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	156	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	2	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	1	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Housewife"	16
+"MUDHUVATHI"	43	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"MUDHUVATHI"	43	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	3	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	2	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Dairy/cattle rearing"	5
+"MUDHUVATHI"	43	170	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Private services"	9
+"MUDHUVATHI"	43	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Given by government"	5	1	2	2	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	2	3	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	182	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned, but shared"	2	3	5	2	"Farm labourer"	3
+"MUDHUVATHI"	43	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	185	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned, but shared"	2	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned, but shared"	2	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Industry/factory worker(brick making etc)"	10
+"MUDHUVATHI"	43	190	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"MUDHUVATHI"	43	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Housewife"	16
+"MUDHUVATHI"	43	196	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	197	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	6	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Private services"	9
+"MUDHUVATHI"	43	200	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"Private services"	9
+"MUDHUVATHI"	43	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	212	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Dairy/cattle rearing"	5
+"MUDHUVATHI"	43	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	217	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	219	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	2	"Farm labourer"	3
+"MUDHUVATHI"	43	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	2	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	231	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	3	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	1	"Dairy/cattle rearing"	5
+"MUDHUVATHI"	43	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	237	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Street vendor/hawker"	13
+"MUDHUVATHI"	43	238	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	239	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	3	"Dairy/cattle rearing"	5
+"MUDHUVATHI"	43	241	1	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	242	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	243	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	-333	1	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	245	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	246	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	1	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"MUDHUVATHI"	43	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Pensioner"	17
+"MUDHUVATHI"	43	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"MUDHUVATHI"	43	261	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	262	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	-333	1	3	"Farm labourer"	3
+"MUDHUVATHI"	43	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	266	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	268	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	270	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	271	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	272	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Private services"	9
+"MUDHUVATHI"	43	273	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Pensioner"	17
+"MUDHUVATHI"	43	274	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	275	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	276	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Artist"	14
+"MUDHUVATHI"	43	277	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"MUDHUVATHI"	43	278	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	279	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Private services"	9
+"MUDHUVATHI"	43	280	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	281	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"MUDHUVATHI"	43	282	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	1	"Pensioner"	17
+"MUDHUVATHI"	43	283	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	284	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	285	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	286	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	287	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	1	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	288	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	289	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	290	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	291	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	292	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned, but shared"	2	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	293	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Pensioner"	17
+"MUDHUVATHI"	43	294	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	295	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	296	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	297	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	298	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	299	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	300	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	301	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	302	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	303	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	304	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	305	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	306	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"MUDHUVATHI"	43	307	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	308	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	309	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	310	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned, but shared"	2	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	311	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	312	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	313	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	314	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	315	0	"GENERAL"	4	"Paraiyan/Paraya"	208	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	316	0	"SCHEDULED CASTE"	1	"Paraiyan/Paraya"	208	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	317	0	"SCHEDULED CASTE"	1	"Beda/Budga Jangam"	211	"Rented"	3	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	318	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	319	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	5	2	1	"Artist"	14
+"MUDHUVATHI"	43	320	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	321	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	322	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	323	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	324	1	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	325	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	326	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	1	2	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	327	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	5	3	2	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	328	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	329	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	330	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	331	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	332	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	333	0	"GENERAL"	4	"Kammara"	304	"Owned"	1	1	1	2	"Farm labourer"	3
+"MUDHUVATHI"	43	334	0	"GENERAL"	4	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	335	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	2	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	336	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	337	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	1	"Industrialist"	11
+"MUDHUVATHI"	43	338	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Rented"	3	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	339	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	340	1	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	1	1	"Industrialist"	11
+"MUDHUVATHI"	43	341	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	342	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	343	0	"GENERAL"	4	"Naik/Lambani/Banjara"	205	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	345	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	346	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	3	"Industrialist"	11
+"MUDHUVATHI"	43	347	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	348	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	349	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	350	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"MUDHUVATHI"	43	351	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	352	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	353	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	355	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Pensioner"	17
+"MUDHUVATHI"	43	356	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Rented"	3	4	3	1	"Private services"	9
+"MUDHUVATHI"	43	357	1	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	6	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	358	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	359	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	360	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	2	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	361	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	362	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	2	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	363	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	2	3	"Farm labourer"	3
+"MUDHUVATHI"	43	364	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	365	1	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	366	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	367	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	368	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	369	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	370	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	371	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	1	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	372	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	1	1	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	373	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Rented"	3	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	374	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	375	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	376	1	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	1	1	"Industrialist"	11
+"MUDHUVATHI"	43	377	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	378	0	"OBC"	3	"Brahmin"	102	"Owned"	1	1	2	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	379	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	380	0	"OBC"	3	"Brahmin"	102	"Owned"	1	4	4	1	"Industrialist"	11
+"MUDHUVATHI"	43	381	0	"OBC"	3	"Brahmin"	102	"Owned"	1	5	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	382	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	383	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	384	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	385	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	8	1	"Government services (teacher, etc.)"	8
+"MUDHUVATHI"	43	386	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	387	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	388	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	389	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	390	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	391	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	392	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	393	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	394	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	395	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	396	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	5	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	397	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"MUDHUVATHI"	43	398	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	399	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Private services"	9
+"MUDHUVATHI"	43	400	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	401	1	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	2	1	"Industrialist"	11
+"MUDHUVATHI"	43	402	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	1	1	"Artist"	14
+"MUDHUVATHI"	43	403	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	1	1	"Pensioner"	17
+"MUDHUVATHI"	43	404	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"MUDHUVATHI"	43	405	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	406	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	407	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	408	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	2	1	"Street vendor/hawker"	13
+"MUDHUVATHI"	43	409	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	410	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	411	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	412	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	413	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	414	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	415	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	1	2	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	416	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	2	"Farm labourer"	3
+"MUDHUVATHI"	43	417	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	418	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	419	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	5	1	"Farm labourer"	3
+"MUDHUVATHI"	43	420	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	421	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	422	1	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	423	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	424	0	"RELIGIOUS MINORITY"	5	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	425	0	"RELIGIOUS MINORITY"	5	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	426	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	427	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	1	3	"Pensioner"	17
+"MUDHUVATHI"	43	428	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	429	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	430	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	432	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	433	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	1	"Industrialist"	11
+"MUDHUVATHI"	43	434	0	"RELIGIOUS MINORITY"	5	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	435	0	"RELIGIOUS MINORITY"	5	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	436	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	2	"Farm labourer"	3
+"MUDHUVATHI"	43	437	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	438	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	439	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	440	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	441	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	442	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	443	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	444	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	445	0	"GENERAL"	4	"Koraga"	302	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	446	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	3	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	447	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	448	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	2	"Farm land-owner"	2
+"MUDHUVATHI"	43	449	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Rented"	3	4	2	2	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	450	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	451	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	452	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	453	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Masonry/construction worker"	12
+"MUDHUVATHI"	43	454	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	455	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	2	"Farm land-owner"	2
+"MUDHUVATHI"	43	456	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	2	"Industrialist"	11
+"MUDHUVATHI"	43	457	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	458	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	1	3	2	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	459	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	1	3	2	"Industry/factory worker(brick making etc)"	10
+"MUDHUVATHI"	43	460	0	"OBC"	3	"Lingayat"	101	"Owned"	1	-333	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	461	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	462	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	463	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm labourer"	3
+"MUDHUVATHI"	43	464	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	465	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	466	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	468	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	469	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	470	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"MUDHUVATHI"	43	471	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	472	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	473	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	5	1	1	"Industry/factory worker(brick making etc)"	10
+"MUDHUVATHI"	43	474	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	2	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	475	0	"OBC"	3	"Brahmin"	102	"Owned"	1	1	1	1	"Domestic help/cook/casual"	15
+"MUDHUVATHI"	43	476	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	5	4	1	"Farm labourer"	3
+"MUDHUVATHI"	43	477	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	5	1	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	478	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	4	1	1	"Small business (shop, etc.)"	1
+"MUDHUVATHI"	43	479	0	"SCHEDULED CASTE"	1	"Lingayat"	101	"Owned"	1	5	2	1	"Industrialist"	11
+"MUDHUVATHI"	43	480	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	5	4	1	"Private services"	9
+"MUDHUVATHI"	43	481	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	482	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MUDHUVATHI"	43	483	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	484	1		-666		-666		-666	-666	-666	-666		-666
+"MUDHUVATHI"	43	485	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"MUDHUVATHI"	43	486	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"MUDHUVATHI"	43	487	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	1	1	3	"Farm land-owner"	2
+"MUDHUVATHI"	43	488	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	2	"Farm labourer"	3
+"MUDHUVATHI"	43	489	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	2	"Farm labourer"	3
+"MUDHUVATHI"	43	490	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	2	"Farm land-owner"	2

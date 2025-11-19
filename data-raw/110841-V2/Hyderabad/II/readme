@@ -1,0 +1,6 @@
+
+20190315_simulate_graphs_from_params_hyderabad_v2.R takes the output from the Hyderabad/I directory and samples graphs to compute network statistics. This file is written for a computing cluster with Slurm management.  Intermediate files are available to avoid this step.
+
+hbad.sbatch is the cluster job script
+
+regression.R runs the regression to replicate Table 3 in the paper.

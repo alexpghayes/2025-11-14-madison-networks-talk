@@ -1,0 +1,146 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"NANDANAHOSAHALLI"	20	101	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	102	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	2	3	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	103	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	1	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	104	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	105	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	106	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	107	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	108	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	109	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Rented"	3	5	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	110	0	"SCHEDULED TRIBE"	2	"Beda/Budga Jangam"	211	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"NANDANAHOSAHALLI"	20	111	0	"SCHEDULED TRIBE"	2	"Beda/Budga Jangam"	211	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	112	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Rented"	3	3	1	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	113	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	114	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	115	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"NANDANAHOSAHALLI"	20	116	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Rented"	3	1	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	117	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"NANDANAHOSAHALLI"	20	118	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	119	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	120	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Pensioner"	17
+"NANDANAHOSAHALLI"	20	121	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	122	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	2	"Domestic help/cook/casual"	15
+"NANDANAHOSAHALLI"	20	123	1	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"NANDANAHOSAHALLI"	20	124	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	1	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	125	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	126	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	127	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	128	0	"SCHEDULED TRIBE"	2	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	129	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	130	1	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	131	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	132	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	133	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	134	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	135	1	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	1	1	"Small business (shop, etc.)"	1
+"NANDANAHOSAHALLI"	20	136	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	137	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	1	3	1	"Industry/factory worker(brick making etc)"	10
+"NANDANAHOSAHALLI"	20	138	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	1	3	1	"Industry/factory worker(brick making etc)"	10
+"NANDANAHOSAHALLI"	20	139	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	2	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	141	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	142	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	143	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	144	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	145	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	146	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	147	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	4	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	148	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	149	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	150	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	151	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NANDANAHOSAHALLI"	20	152	1	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	153	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	154	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	155	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	156	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	157	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	4	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	159	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"NANDANAHOSAHALLI"	20	160	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	161	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	162	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	163	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	164	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	165	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NANDANAHOSAHALLI"	20	166	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	167	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	168	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	169	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	1	1	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	170	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	171	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"NANDANAHOSAHALLI"	20	172	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	173	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	174	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	176	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	177	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Pensioner"	17
+"NANDANAHOSAHALLI"	20	178	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	180	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	181	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	182	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	184	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	187	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	188	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	189	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	191	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	192	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	193	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Industrialist"	11
+"NANDANAHOSAHALLI"	20	194	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Pensioner"	17
+"NANDANAHOSAHALLI"	20	196	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"NANDANAHOSAHALLI"	20	197	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	198	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	199	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	202	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"NANDANAHOSAHALLI"	20	203	1	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	204	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"NANDANAHOSAHALLI"	20	205	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	206	1	"GENERAL"	4	"Kumbara"	409	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	207	1	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	209	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	3	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	231	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	232	0	"SCHEDULED TRIBE"	2	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	233	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Industrialist"	11
+"NANDANAHOSAHALLI"	20	234	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	237	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NANDANAHOSAHALLI"	20	238	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	239	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	240	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	241	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	242	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NANDANAHOSAHALLI"	20	243	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NANDANAHOSAHALLI"	20	244	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	245	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm labourer"	3
+"NANDANAHOSAHALLI"	20	246	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3

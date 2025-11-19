@@ -1,0 +1,167 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"HANUMANAHALLI"	51	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"HANUMANAHALLI"	51	102	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"HANUMANAHALLI"	51	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"HANUMANAHALLI"	51	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"HANUMANAHALLI"	51	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	109	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	110	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Pensioner"	17
+"HANUMANAHALLI"	51	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"HANUMANAHALLI"	51	112	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	6	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	115	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	116	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	117	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	118	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	119	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"HANUMANAHALLI"	51	120	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	121	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"HANUMANAHALLI"	51	122	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	123	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	2	"Housewife"	16
+"HANUMANAHALLI"	51	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"HANUMANAHALLI"	51	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Industrialist"	11
+"HANUMANAHALLI"	51	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	132	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	133	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	134	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"HANUMANAHALLI"	51	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"HANUMANAHALLI"	51	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	142	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	143	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	144	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	145	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Industry/factory worker(brick making etc)"	10
+"HANUMANAHALLI"	51	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"HANUMANAHALLI"	51	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Pensioner"	17
+"HANUMANAHALLI"	51	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"HANUMANAHALLI"	51	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	153	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"HANUMANAHALLI"	51	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	156	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	5	3	1	"Private services"	9
+"HANUMANAHALLI"	51	157	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Industrialist"	11
+"HANUMANAHALLI"	51	159	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	161	0	"GENERAL"	4	"Christian (SC Converts)"	414	"Owned"	1	2	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Pensioner"	17
+"HANUMANAHALLI"	51	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	168	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"HANUMANAHALLI"	51	169	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	170	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	5	1	"Industrialist"	11
+"HANUMANAHALLI"	51	171	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Industrialist"	11
+"HANUMANAHALLI"	51	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"HANUMANAHALLI"	51	175	0	"GENERAL"	4	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Private services"	9
+"HANUMANAHALLI"	51	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	182	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Private services"	9
+"HANUMANAHALLI"	51	183	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	184	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	185	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	188	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"HANUMANAHALLI"	51	190	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Artist"	14
+"HANUMANAHALLI"	51	191	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	2	"Private services"	9
+"HANUMANAHALLI"	51	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	193	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	194	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	196	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Dairy/cattle rearing"	5
+"HANUMANAHALLI"	51	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	198	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	199	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Dairy/cattle rearing"	5
+"HANUMANAHALLI"	51	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"HANUMANAHALLI"	51	202	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	204	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	205	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"HANUMANAHALLI"	51	206	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"HANUMANAHALLI"	51	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	212	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"HANUMANAHALLI"	51	213	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	219	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	220	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	7	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	221	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	7	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	222	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	223	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"OTHERS, SPECIFY"	-333
+"HANUMANAHALLI"	51	224	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"HANUMANAHALLI"	51	225	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"HANUMANAHALLI"	51	227	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	229	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	230	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Small business (shop, etc.)"	1
+"HANUMANAHALLI"	51	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"HANUMANAHALLI"	51	232	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"HANUMANAHALLI"	51	234	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"HANUMANAHALLI"	51	236	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"HANUMANAHALLI"	51	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	238	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	239	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	241	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	242	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	2	"Private services"	9
+"HANUMANAHALLI"	51	243	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Private services"	9
+"HANUMANAHALLI"	51	244	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"HANUMANAHALLI"	51	245	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Private services"	9
+"HANUMANAHALLI"	51	246	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	247	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Pensioner"	17
+"HANUMANAHALLI"	51	248	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	249	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	250	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	251	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	254	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	255	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	3	"Farm labourer"	3
+"HANUMANAHALLI"	51	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HANUMANAHALLI"	51	257	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HANUMANAHALLI"	51	258	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	259	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Industrialist"	11
+"HANUMANAHALLI"	51	260	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"HANUMANAHALLI"	51	261	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	262	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	263	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	264	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	265	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HANUMANAHALLI"	51	266	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HANUMANAHALLI"	51	267	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"HANUMANAHALLI"	51	268	1	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1

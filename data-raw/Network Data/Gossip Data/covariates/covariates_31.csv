@@ -1,0 +1,219 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"CHALDIGANAHALLI"	31	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	102	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	103	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	111	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	112	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	2	"Sericulture owner"	6
+"CHALDIGANAHALLI"	31	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	115	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	9	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	117	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	118	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	119	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	120	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	121	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	122	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	123	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Private services"	9
+"CHALDIGANAHALLI"	31	124	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	125	1	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	126	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	127	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	2	3	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	132	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	133	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	134	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	135	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	2	1	"Housewife"	16
+"CHALDIGANAHALLI"	31	136	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	137	1	"OBC"	3	"Lingayat"	101	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"CHALDIGANAHALLI"	31	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	142	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	145	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	146	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	147	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	-333	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	150	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	151	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	152	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	153	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	154	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Small business (shop, etc.)"	1
+"CHALDIGANAHALLI"	31	155	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	156	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	157	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	158	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Given by government"	5	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	159	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	2	2	"OTHERS, SPECIFY"	-333
+"CHALDIGANAHALLI"	31	160	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	161	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Housewife"	16
+"CHALDIGANAHALLI"	31	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	166	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	167	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	4	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Sericulture owner"	6
+"CHALDIGANAHALLI"	31	169	0	"GENERAL"	4	"Nayaka"	309	"Owned"	1	1	1	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	170	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	4	2	1	"Private services"	9
+"CHALDIGANAHALLI"	31	171	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	172	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	5	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	173	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	174	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	175	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	3	"Private services"	9
+"CHALDIGANAHALLI"	31	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	177	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	178	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	179	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	180	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	182	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	4	2	"Private services"	9
+"CHALDIGANAHALLI"	31	183	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	184	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	185	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	187	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	2	3	"Industry/factory worker(brick making etc)"	10
+"CHALDIGANAHALLI"	31	188	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	189	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	2	"Private services"	9
+"CHALDIGANAHALLI"	31	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Given by government"	5	3	2	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	193	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	194	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	2	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	2	"Sericulture labourer"	7
+"CHALDIGANAHALLI"	31	196	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	197	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	198	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	199	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	202	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	7	2	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	203	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	205	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"CHALDIGANAHALLI"	31	206	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	5	2	1	"Masonry/construction worker"	12
+"CHALDIGANAHALLI"	31	207	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"CHALDIGANAHALLI"	31	208	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"CHALDIGANAHALLI"	31	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	212	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	214	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	217	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	218	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	221	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	222	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	2	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	223	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	225	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"OTHERS, SPECIFY"	-333	2	2	2	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	227	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	228	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	229	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	230	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	-333	1	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	231	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	-333	1	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	232	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	233	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	2	"Government services (teacher, etc.)"	8
+"CHALDIGANAHALLI"	31	234	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"CHALDIGANAHALLI"	31	235	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	3	"Pensioner"	17
+"CHALDIGANAHALLI"	31	236	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	3	"OTHERS, SPECIFY"	-333
+"CHALDIGANAHALLI"	31	237	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	238	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	240	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	241	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"OTHERS, SPECIFY"	-333
+"CHALDIGANAHALLI"	31	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	243	1	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	5	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	244	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	3	1	"Pensioner"	17
+"CHALDIGANAHALLI"	31	245	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Industrialist"	11
+"CHALDIGANAHALLI"	31	246	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	1	1	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	247	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Do Not Know"	-999	3	2	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	250	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	1	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Given by government"	5	3	2	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	252	1	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	1	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	254	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	255	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	256	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	257	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	1	1	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	258	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Artist"	14
+"CHALDIGANAHALLI"	31	259	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	260	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	261	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	262	1		-666		-666		-666	-666	-666	-666		-666
+"CHALDIGANAHALLI"	31	263	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	264	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"CHALDIGANAHALLI"	31	265	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"CHALDIGANAHALLI"	31	266	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"CHALDIGANAHALLI"	31	267	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"CHALDIGANAHALLI"	31	268	1	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"CHALDIGANAHALLI"	31	269	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	271	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	272	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Private services"	9
+"CHALDIGANAHALLI"	31	273	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	274	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	275	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	276	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	277	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	278	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	279	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Domestic help/cook/casual"	15
+"CHALDIGANAHALLI"	31	280	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	281	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Private services"	9
+"CHALDIGANAHALLI"	31	282	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farming(tenancy)"	4
+"CHALDIGANAHALLI"	31	283	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"CHALDIGANAHALLI"	31	284	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	285	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	286	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	287	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	288	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	289	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Given by government"	5	5	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	290	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	291	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	292	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	293	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	294	0	"GENERAL"	4	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	295	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	296	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	297	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	298	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"CHALDIGANAHALLI"	31	299	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	300	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	301	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	302	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	303	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	304	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	305	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	306	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	307	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	308	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	309	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	310	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	311	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	312	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	313	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	3	1	"Private services"	9
+"CHALDIGANAHALLI"	31	314	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	1	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	315	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	316	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Pensioner"	17
+"CHALDIGANAHALLI"	31	317	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	1	3	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	318	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"CHALDIGANAHALLI"	31	319	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHALDIGANAHALLI"	31	320	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Given by government"	5	4	3	3	"Farm labourer"	3

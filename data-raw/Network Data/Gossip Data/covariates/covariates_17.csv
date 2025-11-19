@@ -1,0 +1,233 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KODIGAL"	17	101	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"KODIGAL"	17	102	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	103	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	104	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	105	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	23	2	"Farm labourer"	3
+"KODIGAL"	17	106	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	7	1	"Small business (shop, etc.)"	1
+"KODIGAL"	17	107	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"KODIGAL"	17	108	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	109	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	110	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	111	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	112	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Pensioner"	17
+"KODIGAL"	17	113	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	114	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"KODIGAL"	17	115	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	116	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Industrialist"	11
+"KODIGAL"	17	117	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	118	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Pensioner"	17
+"KODIGAL"	17	119	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	120	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	121	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	122	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	123	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	125	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	7	1	"Farm labourer"	3
+"KODIGAL"	17	126	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	3	"Farm labourer"	3
+"KODIGAL"	17	127	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	3	"Farm labourer"	3
+"KODIGAL"	17	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"KODIGAL"	17	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Pensioner"	17
+"KODIGAL"	17	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Pensioner"	17
+"KODIGAL"	17	137	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	4	2	"Farm labourer"	3
+"KODIGAL"	17	138	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Industrialist"	11
+"KODIGAL"	17	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	142	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	143	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	144	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	145	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"KODIGAL"	17	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Pensioner"	17
+"KODIGAL"	17	147	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	149	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	153	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"KODIGAL"	17	156	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	157	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	158	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	159	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Pensioner"	17
+"KODIGAL"	17	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	164	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	165	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"KODIGAL"	17	166	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KODIGAL"	17	167	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	2	"Farm land-owner"	2
+"KODIGAL"	17	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	169	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	170	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	171	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KODIGAL"	17	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	173	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KODIGAL"	17	174	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Private services"	9
+"KODIGAL"	17	175	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KODIGAL"	17	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"KODIGAL"	17	178	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	179	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	2	"Farm labourer"	3
+"KODIGAL"	17	180	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	181	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KODIGAL"	17	182	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	183	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KODIGAL"	17	184	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	185	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	188	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Industrialist"	11
+"KODIGAL"	17	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	190	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	191	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	192	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	193	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	194	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"KODIGAL"	17	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	196	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	198	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	199	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Pensioner"	17
+"KODIGAL"	17	200	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	3	"Pensioner"	17
+"KODIGAL"	17	201	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	3	"Pensioner"	17
+"KODIGAL"	17	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"KODIGAL"	17	203	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	204	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	205	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"KODIGAL"	17	206	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	207	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	208	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	1	2	"Pensioner"	17
+"KODIGAL"	17	209	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	210	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	3	"Farm labourer"	3
+"KODIGAL"	17	211	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	212	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	213	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	214	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	215	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	216	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	217	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	218	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	219	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	220	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	221	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"KODIGAL"	17	222	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	225	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	2	"Farm labourer"	3
+"KODIGAL"	17	226	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"KODIGAL"	17	227	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"KODIGAL"	17	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	229	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"KODIGAL"	17	230	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	231	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	232	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	234	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	235	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	237	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	6	1	"Private services"	9
+"KODIGAL"	17	238	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	239	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	240	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	242	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	243	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	245	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"KODIGAL"	17	246	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	248	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	249	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	250	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"KODIGAL"	17	251	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	252	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	253	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	254	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	4	1	"Pensioner"	17
+"KODIGAL"	17	255	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	2	3	1	"Farm land-owner"	2
+"KODIGAL"	17	256	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	257	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	259	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned, but shared"	2	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	260	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned, but shared"	2	3	260	2	"Farm labourer"	3
+"KODIGAL"	17	261	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODIGAL"	17	262	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	263	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	264	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODIGAL"	17	265	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	266	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	267	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	268	0	"RELIGIOUS MINORITY"	5	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	269	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	270	0	"SCHEDULED TRIBE"	2	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	272	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	273	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	274	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Pensioner"	17
+"KODIGAL"	17	275	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Pensioner"	17
+"KODIGAL"	17	276	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Pensioner"	17
+"KODIGAL"	17	277	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"KODIGAL"	17	278	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	279	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"KODIGAL"	17	280	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	281	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	282	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODIGAL"	17	283	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	284	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"KODIGAL"	17	285	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	286	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	287	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KODIGAL"	17	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	289	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	290	0	"GENERAL"	4	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Pensioner"	17
+"KODIGAL"	17	291	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	292	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	293	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Small business (shop, etc.)"	1
+"KODIGAL"	17	294	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	295	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KODIGAL"	17	296	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	297	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KODIGAL"	17	298	0	"GENERAL"	4	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	299	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	300	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	301	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	302	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	303	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	304	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	305	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"KODIGAL"	17	306	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	307	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	308	1	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	309	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	310	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm land-owner"	2
+"KODIGAL"	17	311	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	312	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	313	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	315	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	316	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KODIGAL"	17	317	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KODIGAL"	17	318	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	319	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	320	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	321	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	322	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KODIGAL"	17	323	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"OTHERS, SPECIFY"	-333
+"KODIGAL"	17	324	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KODIGAL"	17	325	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	326	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KODIGAL"	17	327	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	328	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm land-owner"	2
+"KODIGAL"	17	329	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	9	1	"Government services (teacher, etc.)"	8
+"KODIGAL"	17	330	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KODIGAL"	17	331	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	332	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KODIGAL"	17	333	1	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2

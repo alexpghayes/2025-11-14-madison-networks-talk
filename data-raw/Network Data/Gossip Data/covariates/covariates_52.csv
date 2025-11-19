@@ -1,0 +1,300 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KADRIPURA"	52	101	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	4	2	1	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	102	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	3	1	"Private services"	9
+"KADRIPURA"	52	103	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	104	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	105	1	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"KADRIPURA"	52	106	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	3	"Industrialist"	11
+"KADRIPURA"	52	107	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"KADRIPURA"	52	108	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"KADRIPURA"	52	109	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	3	"Farm labourer"	3
+"KADRIPURA"	52	110	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	111	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	112	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	113	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	114	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	115	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"KADRIPURA"	52	116	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"KADRIPURA"	52	117	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	118	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	119	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	120	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	121	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	122	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Private services"	9
+"KADRIPURA"	52	123	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	124	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	125	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Industrialist"	11
+"KADRIPURA"	52	126	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	127	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	128	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	129	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"KADRIPURA"	52	130	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	131	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	132	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Industrialist"	11
+"KADRIPURA"	52	133	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	3	"Pensioner"	17
+"KADRIPURA"	52	134	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	135	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	136	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	137	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KADRIPURA"	52	138	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	139	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"KADRIPURA"	52	140	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	141	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	142	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"KADRIPURA"	52	143	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	144	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	145	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"KADRIPURA"	52	146	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	147	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	148	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	149	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	2	"Private services"	9
+"KADRIPURA"	52	150	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Private services"	9
+"KADRIPURA"	52	151	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	152	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Small business (shop, etc.)"	1
+"KADRIPURA"	52	153	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	154	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	1	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	155	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Leased"	4	3	1	1	"Industrialist"	11
+"KADRIPURA"	52	156	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Private services"	9
+"KADRIPURA"	52	157	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	158	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	159	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	160	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	161	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	162	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	163	0	"RELIGIOUS MINORITY"	5	"Chalavadi/Chalvadi/Channayya"	210	"OTHERS, SPECIFY"	-333	3	2	1	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	164	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	165	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	166	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Pensioner"	17
+"KADRIPURA"	52	167	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	168	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	169	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	170	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	171	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Private services"	9
+"KADRIPURA"	52	172	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	173	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Private services"	9
+"KADRIPURA"	52	174	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"KADRIPURA"	52	175	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"KADRIPURA"	52	176	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Private services"	9
+"KADRIPURA"	52	178	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Private services"	9
+"KADRIPURA"	52	179	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Pensioner"	17
+"KADRIPURA"	52	180	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Private services"	9
+"KADRIPURA"	52	181	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	182	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	1	1	"Private services"	9
+"KADRIPURA"	52	183	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	184	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Private services"	9
+"KADRIPURA"	52	185	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Industrialist"	11
+"KADRIPURA"	52	186	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	187	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	188	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KADRIPURA"	52	190	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	191	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"KADRIPURA"	52	192	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Industrialist"	11
+"KADRIPURA"	52	193	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KADRIPURA"	52	194	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KADRIPURA"	52	195	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	196	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"KADRIPURA"	52	197	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	198	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	199	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	200	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	201	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Pensioner"	17
+"KADRIPURA"	52	202	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	203	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	2	"Pensioner"	17
+"KADRIPURA"	52	204	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	205	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	206	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	207	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Rented"	3	3	2	1	"Private services"	9
+"KADRIPURA"	52	208	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	209	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	1	2	"Pensioner"	17
+"KADRIPURA"	52	210	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KADRIPURA"	52	211	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	212	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	213	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	214	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	5	1	"Farm labourer"	3
+"KADRIPURA"	52	216	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	217	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	3	"Farm labourer"	3
+"KADRIPURA"	52	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	3	1	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	219	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Pensioner"	17
+"KADRIPURA"	52	220	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	221	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	222	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Farm labourer"	3
+"KADRIPURA"	52	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"KADRIPURA"	52	224	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	225	1	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	6	1	"Farm land-owner"	2
+"KADRIPURA"	52	226	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KADRIPURA"	52	227	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	6	1	"Farm land-owner"	2
+"KADRIPURA"	52	228	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	229	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	230	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	231	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Private services"	9
+"KADRIPURA"	52	232	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	233	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	234	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"KADRIPURA"	52	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	245	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	246	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KADRIPURA"	52	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	250	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	5	1	"Farm labourer"	3
+"KADRIPURA"	52	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	256	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KADRIPURA"	52	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Farm labourer"	3
+"KADRIPURA"	52	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Private services"	9
+"KADRIPURA"	52	265	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	266	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Masonry/construction worker"	12
+"KADRIPURA"	52	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	268	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"KADRIPURA"	52	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KADRIPURA"	52	270	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Pensioner"	17
+"KADRIPURA"	52	271	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	272	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KADRIPURA"	52	273	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	274	1	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KADRIPURA"	52	275	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Private services"	9
+"KADRIPURA"	52	276	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	2	1	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	277	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	278	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	279	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	280	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	281	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	282	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	283	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	284	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	285	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Pensioner"	17
+"KADRIPURA"	52	286	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	287	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	288	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	289	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	290	0	"SCHEDULED CASTE"	1	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	291	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	1	2	"Farm labourer"	3
+"KADRIPURA"	52	292	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	293	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	294	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	295	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	296	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	297	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"KADRIPURA"	52	298	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	299	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	300	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	301	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	302	0	"SCHEDULED CASTE"	1	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KADRIPURA"	52	303	0	"SCHEDULED CASTE"	1	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	304	0	"SCHEDULED CASTE"	1	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KADRIPURA"	52	305	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Private services"	9
+"KADRIPURA"	52	306	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Private services"	9
+"KADRIPURA"	52	307	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Private services"	9
+"KADRIPURA"	52	308	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KADRIPURA"	52	309	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	310	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	311	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	312	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	313	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Private services"	9
+"KADRIPURA"	52	314	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	315	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	316	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	317	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	318	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Farm land-owner"	2
+"KADRIPURA"	52	319	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	3	"Farm land-owner"	2
+"KADRIPURA"	52	320	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	321	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	322	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	323	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	324	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	325	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	326	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	327	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	328	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KADRIPURA"	52	329	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	330	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	331	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	6	1	"Farm labourer"	3
+"KADRIPURA"	52	332	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	333	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	334	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	335	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	336	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned, but shared"	2	3	1	2	"Farm labourer"	3
+"KADRIPURA"	52	337	0	"OTHERS, SPECIFY"	-333	"Kammara"	304	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	338	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	339	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	340	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	341	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	342	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KADRIPURA"	52	344	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	345	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"KADRIPURA"	52	346	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	7	1	"Farm land-owner"	2
+"KADRIPURA"	52	347	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	6	1	"Farm land-owner"	2
+"KADRIPURA"	52	348	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"KADRIPURA"	52	349	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	350	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	351	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	352	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	353	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	354	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	355	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	356	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	357	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	358	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	359	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	360	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	361	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KADRIPURA"	52	362	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	2	"Farm labourer"	3
+"KADRIPURA"	52	363	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Industrialist"	11
+"KADRIPURA"	52	364	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	2	"Farm labourer"	3
+"KADRIPURA"	52	365	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	366	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	367	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	3	"Pensioner"	17
+"KADRIPURA"	52	368	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KADRIPURA"	52	369	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	370	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	371	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	372	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"KADRIPURA"	52	373	1	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	374	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"KADRIPURA"	52	375	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KADRIPURA"	52	376	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"KADRIPURA"	52	377	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"KADRIPURA"	52	378	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	7	1	"Farm land-owner"	2
+"KADRIPURA"	52	379	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	380	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KADRIPURA"	52	381	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KADRIPURA"	52	382	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KADRIPURA"	52	383	0	"OBC"	3	"Kammara"	304	"Owned"	1	3	2	1	"Industrialist"	11
+"KADRIPURA"	52	384	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	385	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	386	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	387	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	388	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	389	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	390	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	3	1	"Government services (teacher, etc.)"	8
+"KADRIPURA"	52	391	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	392	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"KADRIPURA"	52	393	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Rented"	3	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	394	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"KADRIPURA"	52	395	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	396	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	397	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KADRIPURA"	52	398	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	399	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"KADRIPURA"	52	400	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	1	1	"Farm labourer"	3
+"KADRIPURA"	52	401	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	402	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KADRIPURA"	52	403	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3

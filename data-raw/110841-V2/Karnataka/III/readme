@@ -1,0 +1,3 @@
+Prerequisite: run Karnataka/I/example.R to get out.list_Karnataka.RData.
+
+Run savings_monitors_latent_plot.R to produce 4 plots in Figure 3.

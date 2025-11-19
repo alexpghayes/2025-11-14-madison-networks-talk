@@ -1,0 +1,265 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"HODALI"	66	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	1	"OTHERS, SPECIFY"	-333
+"HODALI"	66	102	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"HODALI"	66	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"HODALI"	66	105	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"HODALI"	66	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"HODALI"	66	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"HODALI"	66	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	109	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	1	"Dairy/cattle rearing"	5
+"HODALI"	66	110	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HODALI"	66	111	0	"OBC"	3	"Nayaka"	309	"Rented"	3	4	2	3	"Private services"	9
+"HODALI"	66	112	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	1	1	"Industrialist"	11
+"HODALI"	66	113	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"HODALI"	66	114	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	115	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	4	2	1	"Farm labourer"	3
+"HODALI"	66	116	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	3	"Farm labourer"	3
+"HODALI"	66	117	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Farm labourer"	3
+"HODALI"	66	118	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"HODALI"	66	119	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Dairy/cattle rearing"	5
+"HODALI"	66	120	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	2	"Farm land-owner"	2
+"HODALI"	66	121	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	2	"Farm land-owner"	2
+"HODALI"	66	122	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"HODALI"	66	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm land-owner"	2
+"HODALI"	66	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"HODALI"	66	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"HODALI"	66	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"HODALI"	66	127	1	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"HODALI"	66	128	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"HODALI"	66	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"HODALI"	66	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm labourer"	3
+"HODALI"	66	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HODALI"	66	132	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"HODALI"	66	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	134	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	135	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"HODALI"	66	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	137	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	3	"Farm land-owner"	2
+"HODALI"	66	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"HODALI"	66	139	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	140	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"HODALI"	66	141	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"HODALI"	66	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	143	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	2	"Farm labourer"	3
+"HODALI"	66	144	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	145	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	146	0	"SCHEDULED TRIBE"	2	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	147	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	148	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	149	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"HODALI"	66	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"HODALI"	66	151	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	152	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	2	2	2	"Farm labourer"	3
+"HODALI"	66	153	1	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm land-owner"	2
+"HODALI"	66	154	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HODALI"	66	156	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"HODALI"	66	157	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"HODALI"	66	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HODALI"	66	159	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"HODALI"	66	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HODALI"	66	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"HODALI"	66	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"HODALI"	66	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Farm labourer"	3
+"HODALI"	66	164	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	2	"Farm labourer"	3
+"HODALI"	66	165	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	166	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HODALI"	66	170	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"HODALI"	66	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HODALI"	66	172	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	173	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Rented"	3	5	2	1	"Dairy/cattle rearing"	5
+"HODALI"	66	174	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	5	3	2	"Farm labourer"	3
+"HODALI"	66	175	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"HODALI"	66	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	177	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"HODALI"	66	178	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	3	2	"Farm labourer"	3
+"HODALI"	66	179	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	1	1	"Farm labourer"	3
+"HODALI"	66	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	181	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	1	3	"Farm labourer"	3
+"HODALI"	66	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Artist"	14
+"HODALI"	66	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Masonry/construction worker"	12
+"HODALI"	66	184	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	185	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HODALI"	66	186	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	4	4	1	"Farm land-owner"	2
+"HODALI"	66	187	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	2	1	"Farm land-owner"	2
+"HODALI"	66	188	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HODALI"	66	189	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	4	1	"Farm labourer"	3
+"HODALI"	66	190	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	2	2	1	"Farm labourer"	3
+"HODALI"	66	191	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	10	1	"Farm land-owner"	2
+"HODALI"	66	192	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	193	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	194	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	195	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HODALI"	66	196	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"HODALI"	66	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"HODALI"	66	200	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	201	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"HODALI"	66	202	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"HODALI"	66	203	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Small business (shop, etc.)"	1
+"HODALI"	66	204	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	4	1	"Farm labourer"	3
+"HODALI"	66	205	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm labourer"	3
+"HODALI"	66	206	1	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	207	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	209	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	211	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	5	4	1	"Farm labourer"	3
+"HODALI"	66	212	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	5	4	2	"Farm labourer"	3
+"HODALI"	66	213	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm labourer"	3
+"HODALI"	66	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Masonry/construction worker"	12
+"HODALI"	66	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	216	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	-999	"Pensioner"	17
+"HODALI"	66	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"HODALI"	66	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	219	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"HODALI"	66	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Housewife"	16
+"HODALI"	66	222	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	223	1	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	6	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	224	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	2	1	"Farm labourer"	3
+"HODALI"	66	225	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"HODALI"	66	226	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	4	2	1	"Farm labourer"	3
+"HODALI"	66	227	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HODALI"	66	228	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	230	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	231	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	232	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"HODALI"	66	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Government services (teacher, etc.)"	8
+"HODALI"	66	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Government services (teacher, etc.)"	8
+"HODALI"	66	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"HODALI"	66	238	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"HODALI"	66	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"HODALI"	66	240	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	5	1	"Farm land-owner"	2
+"HODALI"	66	241	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	5	3	"Farm labourer"	3
+"HODALI"	66	242	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	243	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	244	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HODALI"	66	245	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	246	1	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	247	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	2	1	"Pensioner"	17
+"HODALI"	66	248	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Industrialist"	11
+"HODALI"	66	249	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"HODALI"	66	250	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"HODALI"	66	251	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	252	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	253	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	3	"Farm labourer"	3
+"HODALI"	66	254	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	255	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	256	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HODALI"	66	257	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"Farm labourer"	3
+"HODALI"	66	258	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	259	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	1	1	"Farm labourer"	3
+"HODALI"	66	260	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	4	2	1	"Farm labourer"	3
+"HODALI"	66	261	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"HODALI"	66	262	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	263	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	264	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Pensioner"	17
+"HODALI"	66	265	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	266	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Industry/factory worker(brick making etc)"	10
+"HODALI"	66	267	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	268	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	269	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HODALI"	66	271	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	3	"Farm land-owner"	2
+"HODALI"	66	272	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	8	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	273	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	274	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	275	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HODALI"	66	276	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	277	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	278	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	279	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	280	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	281	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	282	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	283	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	285	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	4	1	"Farm labourer"	3
+"HODALI"	66	286	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	287	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"HODALI"	66	288	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	5	1	"Farm labourer"	3
+"HODALI"	66	289	1	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	290	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	1	1	"Pensioner"	17
+"HODALI"	66	291	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"HODALI"	66	292	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	293	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	294	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	2	1	"Farm labourer"	3
+"HODALI"	66	295	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HODALI"	66	296	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"HODALI"	66	297	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"HODALI"	66	298	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	299	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	300	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	301	1	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"HODALI"	66	302	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"HODALI"	66	303	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	2	1	"Farm labourer"	3
+"HODALI"	66	304	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	2	"Masonry/construction worker"	12
+"HODALI"	66	305	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"HODALI"	66	306	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	307	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Private services"	9
+"HODALI"	66	308	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	1	1	"Farm labourer"	3
+"HODALI"	66	309	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HODALI"	66	310	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	311	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	312	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Private services"	9
+"HODALI"	66	313	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Pensioner"	17
+"HODALI"	66	314	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Pensioner"	17
+"HODALI"	66	315	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	316	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Dairy/cattle rearing"	5
+"HODALI"	66	317	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HODALI"	66	318	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"HODALI"	66	319	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	320	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HODALI"	66	321	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HODALI"	66	322	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	323	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	324	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	325	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Private services"	9
+"HODALI"	66	326	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	327	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Pensioner"	17
+"HODALI"	66	328	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"HODALI"	66	329	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Pensioner"	17
+"HODALI"	66	330	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"HODALI"	66	331	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm labourer"	3
+"HODALI"	66	332	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Private services"	9
+"HODALI"	66	333	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	334	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	1	1	"OTHERS, SPECIFY"	-333
+"HODALI"	66	335	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	1	1	"Farm labourer"	3
+"HODALI"	66	336	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	337	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	338	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	339	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	340	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"HODALI"	66	341	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"HODALI"	66	342	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Industrialist"	11
+"HODALI"	66	343	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	344	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	345	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm labourer"	3
+"HODALI"	66	346	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	2	"Farm land-owner"	2
+"HODALI"	66	347	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"HODALI"	66	348	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	351	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	352	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"HODALI"	66	355	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	356	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HODALI"	66	357	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Dairy/cattle rearing"	5
+"HODALI"	66	358	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"HODALI"	66	360	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HODALI"	66	361	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HODALI"	66	362	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HODALI"	66	363	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Dairy/cattle rearing"	5
+"HODALI"	66	365	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm labourer"	3
+"HODALI"	66	366	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	1	"Small business (shop, etc.)"	1
+"HODALI"	66	367	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	5	3	2	"Government services (teacher, etc.)"	8
+"HODALI"	66	368	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HODALI"	66	369	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HODALI"	66	370	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HODALI"	66	371	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3

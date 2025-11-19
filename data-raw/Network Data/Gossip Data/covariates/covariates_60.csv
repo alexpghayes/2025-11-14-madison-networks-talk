@@ -1,0 +1,211 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"SETTIKAL"	60	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	102	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	103	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	1	"Farm labourer"	3
+"SETTIKAL"	60	104	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	105	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	106	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	107	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	1	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	108	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	1	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	109	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	1	3	"Farm land-owner"	2
+"SETTIKAL"	60	110	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	111	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	1	1	"Farm labourer"	3
+"SETTIKAL"	60	112	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	113	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	114	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	1	2	2	"Farm labourer"	3
+"SETTIKAL"	60	115	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	116	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	2	"Industrialist"	11
+"SETTIKAL"	60	117	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	118	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	2	"Farm land-owner"	2
+"SETTIKAL"	60	119	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	2	"Farm labourer"	3
+"SETTIKAL"	60	120	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	2	"Farm land-owner"	2
+"SETTIKAL"	60	121	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	2	"Farm land-owner"	2
+"SETTIKAL"	60	122	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	123	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	124	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	3	"Industry/factory worker(brick making etc)"	10
+"SETTIKAL"	60	125	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	1	1	"Pensioner"	17
+"SETTIKAL"	60	126	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	3	1	"Farm labourer"	3
+"SETTIKAL"	60	127	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	128	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"SETTIKAL"	60	129	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	1	2	"Farm land-owner"	2
+"SETTIKAL"	60	130	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	131	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	132	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm land-owner"	2
+"SETTIKAL"	60	137	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"SETTIKAL"	60	140	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	2	"Farm land-owner"	2
+"SETTIKAL"	60	141	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	142	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	1	3	"Pensioner"	17
+"SETTIKAL"	60	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Pensioner"	17
+"SETTIKAL"	60	144	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	145	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	146	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	148	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	149	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	2	2	"Domestic help/cook/casual"	15
+"SETTIKAL"	60	150	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	2	"Farm labourer"	3
+"SETTIKAL"	60	151	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm labourer"	3
+"SETTIKAL"	60	152	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	153	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	154	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	2	2	3	"Farm labourer"	3
+"SETTIKAL"	60	155	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	156	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"SETTIKAL"	60	157	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Pensioner"	17
+"SETTIKAL"	60	158	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"SETTIKAL"	60	159	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industrialist"	11
+"SETTIKAL"	60	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	3	"Farm land-owner"	2
+"SETTIKAL"	60	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	3	"Farm land-owner"	2
+"SETTIKAL"	60	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	3	"Farm labourer"	3
+"SETTIKAL"	60	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"SETTIKAL"	60	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm labourer"	3
+"SETTIKAL"	60	165	1	"OBC"	3	"Brahmin"	102	"Owned"	1	3	4	1	"Industrialist"	11
+"SETTIKAL"	60	166	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	167	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Pensioner"	17
+"SETTIKAL"	60	168	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	169	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	170	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	2	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	171	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	4	2	2	"Pensioner"	17
+"SETTIKAL"	60	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	2	"Farm labourer"	3
+"SETTIKAL"	60	173	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	174	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"SETTIKAL"	60	175	0	"OBC"	3	"Kumbara"	409	"Owned"	1	2	3	1	"Farm labourer"	3
+"SETTIKAL"	60	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	178	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"SETTIKAL"	60	179	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"SETTIKAL"	60	180	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	2	"Farm labourer"	3
+"SETTIKAL"	60	181	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	2	"Domestic help/cook/casual"	15
+"SETTIKAL"	60	182	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	2	"Domestic help/cook/casual"	15
+"SETTIKAL"	60	183	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	2	"Farm labourer"	3
+"SETTIKAL"	60	184	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	185	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	186	1	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"SETTIKAL"	60	188	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm land-owner"	2
+"SETTIKAL"	60	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm land-owner"	2
+"SETTIKAL"	60	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"SETTIKAL"	60	191	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"SETTIKAL"	60	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SETTIKAL"	60	193	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm labourer"	3
+"SETTIKAL"	60	194	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	195	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	196	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	197	0	"OBC"	3	"Kuruba"	404	"Owned, but shared"	2	2	2	1	"Pensioner"	17
+"SETTIKAL"	60	198	1	"OBC"	3	"Lingayat"	101	"Owned"	1	2	1	1	"Farm labourer"	3
+"SETTIKAL"	60	199	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"SETTIKAL"	60	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"SETTIKAL"	60	202	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"SETTIKAL"	60	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	204	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	-333	2	2	"Farm labourer"	3
+"SETTIKAL"	60	205	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"SETTIKAL"	60	206	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	1	2	"Farm labourer"	3
+"SETTIKAL"	60	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	208	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	209	0	"GENERAL"	4	"Kammara"	304	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	210	0	"GENERAL"	4	"Kuruba"	404	"Rented"	3	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	211	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	212	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	3	2	"Farm labourer"	3
+"SETTIKAL"	60	213	1	"OBC"	3	"Kuruba"	404	"Owned"	1	4	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	214	1	"OBC"	3	"Kuruba"	404	"Owned"	1	4	2	1	"Government services (teacher, etc.)"	8
+"SETTIKAL"	60	215	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	2	"Farm land-owner"	2
+"SETTIKAL"	60	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"SETTIKAL"	60	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	3	"Farm land-owner"	2
+"SETTIKAL"	60	219	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	3	"Farm land-owner"	2
+"SETTIKAL"	60	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	3	"Farm land-owner"	2
+"SETTIKAL"	60	221	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	1	2	"OTHERS, SPECIFY"	-333
+"SETTIKAL"	60	222	0	"GENERAL"	4	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	1	2	"Farm labourer"	3
+"SETTIKAL"	60	223	0	"GENERAL"	4	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	1	3	"Farm labourer"	3
+"SETTIKAL"	60	224	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	1	3	"Farm labourer"	3
+"SETTIKAL"	60	225	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	1	3	"Farm labourer"	3
+"SETTIKAL"	60	226	0	"OBC"	3	"Kuruba"	404	"Owned"	1	1	2	3	"Farm land-owner"	2
+"SETTIKAL"	60	227	0	"OBC"	3	"Kuruba"	404	"Owned"	1	4	1	3	"Farm land-owner"	2
+"SETTIKAL"	60	228	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	229	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	230	0	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	"Owned"	1	-333	1	1	"Farm labourer"	3
+"SETTIKAL"	60	231	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	1	3	"Farm land-owner"	2
+"SETTIKAL"	60	232	0	"GENERAL"	4	"Nayaka"	309	"Owned"	1	1	1	3	"Farm land-owner"	2
+"SETTIKAL"	60	233	0	"GENERAL"	4	"Nayaka"	309	"Owned"	1	1	1	3	"Farm labourer"	3
+"SETTIKAL"	60	234	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	2	3	"Sericulture owner"	6
+"SETTIKAL"	60	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	3	"Farm land-owner"	2
+"SETTIKAL"	60	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Farm land-owner"	2
+"SETTIKAL"	60	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"SETTIKAL"	60	238	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	239	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	240	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	2	2	"Farm labourer"	3
+"SETTIKAL"	60	241	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	1	2	"Farm labourer"	3
+"SETTIKAL"	60	242	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	1	1	"Farm labourer"	3
+"SETTIKAL"	60	243	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	1	2	"Farm land-owner"	2
+"SETTIKAL"	60	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"SETTIKAL"	60	245	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	246	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	2	"Farm land-owner"	2
+"SETTIKAL"	60	248	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	2	"Farm labourer"	3
+"SETTIKAL"	60	249	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	3	3	"Farm labourer"	3
+"SETTIKAL"	60	250	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	2	"Farm labourer"	3
+"SETTIKAL"	60	251	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	4	2	"Farm labourer"	3
+"SETTIKAL"	60	252	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Farm labourer"	3
+"SETTIKAL"	60	253	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	3	2	"Farm labourer"	3
+"SETTIKAL"	60	254	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	3	2	3	"Farm land-owner"	2
+"SETTIKAL"	60	255	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	2	"Farm labourer"	3
+"SETTIKAL"	60	256	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	257	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	4	1	"Farm land-owner"	2
+"SETTIKAL"	60	258	0	"OBC"	3	"Kuruba"	404	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	259	0	"OBC"	3	"Kuruba"	404	"Owned"	1	5	5	1	"Farm land-owner"	2
+"SETTIKAL"	60	260	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Leased"	4	3	2	1	"Masonry/construction worker"	12
+"SETTIKAL"	60	261	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	262	0	"GENERAL"	4	"Nayaka"	309	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"SETTIKAL"	60	263	0	"GENERAL"	4	"Yadava/Golla/Gopala"	405	"Owned"	1	1	1	2	"Farm land-owner"	2
+"SETTIKAL"	60	264	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	265	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	266	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	2	"Farm labourer"	3
+"SETTIKAL"	60	267	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	3	2	"Farm labourer"	3
+"SETTIKAL"	60	268	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	3	2	"Farm labourer"	3
+"SETTIKAL"	60	269	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	2	2	"Farm labourer"	3
+"SETTIKAL"	60	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	271	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	5	3	1	"Pensioner"	17
+"SETTIKAL"	60	272	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm labourer"	3
+"SETTIKAL"	60	273	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	1	1	3	"Pensioner"	17
+"SETTIKAL"	60	274	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	275	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Industrialist"	11
+"SETTIKAL"	60	277	0	"RELIGIOUS MINORITY"	5	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	1	"Farm labourer"	3
+"SETTIKAL"	60	278	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	2	1	2	"Farm labourer"	3
+"SETTIKAL"	60	279	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	280	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"SETTIKAL"	60	281	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	2	"Farm labourer"	3
+"SETTIKAL"	60	282	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"SETTIKAL"	60	283	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"SETTIKAL"	60	284	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"SETTIKAL"	60	285	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"SETTIKAL"	60	286	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	287	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"SETTIKAL"	60	288	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	289	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	290	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"SETTIKAL"	60	291	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	292	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"SETTIKAL"	60	293	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	294	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"SETTIKAL"	60	295	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	296	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"SETTIKAL"	60	297	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"SETTIKAL"	60	298	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"SETTIKAL"	60	299	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"SETTIKAL"	60	300	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"SETTIKAL"	60	301	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	302	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SETTIKAL"	60	303	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Pensioner"	17
+"SETTIKAL"	60	304	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"SETTIKAL"	60	305	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"SETTIKAL"	60	306	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"SETTIKAL"	60	307	0	"RELIGIOUS MINORITY"	5	"Kuruba"	404	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	308	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"SETTIKAL"	60	309	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	310	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"SETTIKAL"	60	311	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2

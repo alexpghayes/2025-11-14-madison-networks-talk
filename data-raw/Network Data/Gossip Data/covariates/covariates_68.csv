@@ -1,0 +1,193 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KOOLAGURKI"	68	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	102	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"KOOLAGURKI"	68	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	112	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KOOLAGURKI"	68	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"KOOLAGURKI"	68	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	115	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	117	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	118	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	121	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	2	"Farm labourer"	3
+"KOOLAGURKI"	68	122	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	123	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KOOLAGURKI"	68	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Pensioner"	17
+"KOOLAGURKI"	68	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	7	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	132	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	137	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	141	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Dairy/cattle rearing"	5
+"KOOLAGURKI"	68	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Dairy/cattle rearing"	5
+"KOOLAGURKI"	68	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	145	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	146	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	2	"Farm labourer"	3
+"KOOLAGURKI"	68	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	148	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	149	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	150	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	151	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	152	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KOOLAGURKI"	68	153	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	154	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	155	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	156	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Housewife"	16
+"KOOLAGURKI"	68	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	162	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	166	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"KOOLAGURKI"	68	167	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"KOOLAGURKI"	68	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	169	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	170	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	171	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	173	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	3	"Farm labourer"	3
+"KOOLAGURKI"	68	174	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"KOOLAGURKI"	68	175	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Masonry/construction worker"	12
+"KOOLAGURKI"	68	178	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	179	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	180	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"KOOLAGURKI"	68	181	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"KOOLAGURKI"	68	182	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	183	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"KOOLAGURKI"	68	184	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	-333	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	185	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	186	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	187	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	188	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Pensioner"	17
+"KOOLAGURKI"	68	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	191	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	192	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	3	"Farm labourer"	3
+"KOOLAGURKI"	68	193	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	3	"Farm land-owner"	2
+"KOOLAGURKI"	68	194	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	195	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	196	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	198	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"KOOLAGURKI"	68	199	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	2	"Farm labourer"	3
+"KOOLAGURKI"	68	200	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	202	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	203	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	206	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	207	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	208	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"KOOLAGURKI"	68	209	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"KOOLAGURKI"	68	210	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	211	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	212	1	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"KOOLAGURKI"	68	213	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Pensioner"	17
+"KOOLAGURKI"	68	216	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"KOOLAGURKI"	68	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	219	1	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	220	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	222	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	223	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	224	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"KOOLAGURKI"	68	225	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"KOOLAGURKI"	68	226	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"KOOLAGURKI"	68	227	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"KOOLAGURKI"	68	228	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	229	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"KOOLAGURKI"	68	230	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	3	"Farm land-owner"	2
+"KOOLAGURKI"	68	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	232	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	234	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	242	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	243	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	245	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	246	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	247	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Rented"	3	4	2	3	"Pensioner"	17
+"KOOLAGURKI"	68	248	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	249	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	250	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	251	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	252	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	253	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	254	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	256	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	2	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"KOOLAGURKI"	68	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	266	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOOLAGURKI"	68	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"KOOLAGURKI"	68	268	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"KOOLAGURKI"	68	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOOLAGURKI"	68	270	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Pensioner"	17
+"KOOLAGURKI"	68	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Pensioner"	17
+"KOOLAGURKI"	68	272	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	273	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	274	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	275	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	276	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm labourer"	3
+"KOOLAGURKI"	68	277	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"KOOLAGURKI"	68	278	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"KOOLAGURKI"	68	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KOOLAGURKI"	68	280	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOOLAGURKI"	68	281	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOOLAGURKI"	68	282	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Pensioner"	17
+"KOOLAGURKI"	68	283	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Pensioner"	17
+"KOOLAGURKI"	68	284	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	285	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOOLAGURKI"	68	286	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOOLAGURKI"	68	287	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"KOOLAGURKI"	68	288	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	289	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	290	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	291	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOOLAGURKI"	68	292	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3

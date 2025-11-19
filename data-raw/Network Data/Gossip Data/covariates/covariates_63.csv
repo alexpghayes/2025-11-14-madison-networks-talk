@@ -1,0 +1,162 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"BANDAPALLI"	63	101	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	3	2	"Farm labourer"	3
+"BANDAPALLI"	63	102	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Private services"	9
+"BANDAPALLI"	63	103	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Industrialist"	11
+"BANDAPALLI"	63	104	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Industrialist"	11
+"BANDAPALLI"	63	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	108	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	109	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	1	"Farm labourer"	3
+"BANDAPALLI"	63	110	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BANDAPALLI"	63	111	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	5	3	"Farm labourer"	3
+"BANDAPALLI"	63	112	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"BANDAPALLI"	63	113	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Farm land-owner"	2
+"BANDAPALLI"	63	114	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	3	2	3	"Farm land-owner"	2
+"BANDAPALLI"	63	115	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	3	"Farm labourer"	3
+"BANDAPALLI"	63	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	117	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	118	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	3	1	"Farm labourer"	3
+"BANDAPALLI"	63	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"BANDAPALLI"	63	120	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	121	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm land-owner"	2
+"BANDAPALLI"	63	122	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"BANDAPALLI"	63	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Farm labourer"	3
+"BANDAPALLI"	63	125	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"BANDAPALLI"	63	126	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Private services"	9
+"BANDAPALLI"	63	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Private services"	9
+"BANDAPALLI"	63	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"BANDAPALLI"	63	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"BANDAPALLI"	63	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"BANDAPALLI"	63	132	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"BANDAPALLI"	63	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BANDAPALLI"	63	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"BANDAPALLI"	63	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	137	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	138	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"BANDAPALLI"	63	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	2	"Farm land-owner"	2
+"BANDAPALLI"	63	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	143	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	145	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	146	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"BANDAPALLI"	63	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Private services"	9
+"BANDAPALLI"	63	148	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"BANDAPALLI"	63	149	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	150	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	151	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	2	"Farm land-owner"	2
+"BANDAPALLI"	63	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	153	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	154	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	155	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	156	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"BANDAPALLI"	63	159	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"BANDAPALLI"	63	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"BANDAPALLI"	63	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"BANDAPALLI"	63	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	166	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	167	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	169	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	170	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	171	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BANDAPALLI"	63	173	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	174	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"BANDAPALLI"	63	175	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	177	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	178	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"BANDAPALLI"	63	179	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	180	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	182	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	183	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	184	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	185	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"BANDAPALLI"	63	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	188	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm labourer"	3
+"BANDAPALLI"	63	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	191	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"BANDAPALLI"	63	193	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	194	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	196	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	197	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	198	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	199	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"BANDAPALLI"	63	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"BANDAPALLI"	63	202	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm land-owner"	2
+"BANDAPALLI"	63	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	3	"Farm land-owner"	2
+"BANDAPALLI"	63	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	206	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	208	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	1	"Farm labourer"	3
+"BANDAPALLI"	63	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	212	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	213	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"BANDAPALLI"	63	217	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"BANDAPALLI"	63	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"BANDAPALLI"	63	219	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	222	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	223	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BANDAPALLI"	63	224	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BANDAPALLI"	63	225	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	226	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"BANDAPALLI"	63	227	0	"GENERAL"	4	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"BANDAPALLI"	63	228	0	"GENERAL"	4	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	229	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"BANDAPALLI"	63	230	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	232	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"BANDAPALLI"	63	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	234	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Industry/factory worker(brick making etc)"	10
+"BANDAPALLI"	63	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Industry/factory worker(brick making etc)"	10
+"BANDAPALLI"	63	237	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	238	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"BANDAPALLI"	63	239	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	2	"Farm land-owner"	2
+"BANDAPALLI"	63	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"BANDAPALLI"	63	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Dairy/cattle rearing"	5
+"BANDAPALLI"	63	242	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	243	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"BANDAPALLI"	63	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BANDAPALLI"	63	245	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"BANDAPALLI"	63	246	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BANDAPALLI"	63	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	248	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BANDAPALLI"	63	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"BANDAPALLI"	63	251	1	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	252	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"BANDAPALLI"	63	253	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"BANDAPALLI"	63	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BANDAPALLI"	63	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	257	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	258	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	259	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	260	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"BANDAPALLI"	63	261	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"BANDAPALLI"	63	262	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	263	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	264	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BANDAPALLI"	63	265	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2

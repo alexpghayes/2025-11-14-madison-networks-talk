@@ -1,0 +1,181 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"NIMMAKAYALAHALLI"	22	101	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	2	3	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	102	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	103	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	104	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	105	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	106	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	107	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	108	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	109	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Rented"	3	3	1	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	110	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	111	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	1	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	112	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	113	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	114	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	115	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"NIMMAKAYALAHALLI"	22	116	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	117	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	118	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	119	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	120	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	121	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	122	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	123	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	125	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Government services (teacher, etc.)"	8
+"NIMMAKAYALAHALLI"	22	126	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	3	"Pensioner"	17
+"NIMMAKAYALAHALLI"	22	127	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	3	"Private services"	9
+"NIMMAKAYALAHALLI"	22	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"NIMMAKAYALAHALLI"	22	129	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	131	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	132	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"NIMMAKAYALAHALLI"	22	134	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	1	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	135	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Rented"	3	2	2	2	"Private services"	9
+"NIMMAKAYALAHALLI"	22	136	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	137	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	138	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	139	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	140	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	141	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	142	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"NIMMAKAYALAHALLI"	22	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	145	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	146	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	147	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	148	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	149	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	1	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	150	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	151	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	153	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	154	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"NIMMAKAYALAHALLI"	22	155	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	156	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	157	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	160	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	162	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	165	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	166	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	167	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	5	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	169	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"NIMMAKAYALAHALLI"	22	170	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	171	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	172	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	173	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	174	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	175	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	176	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	177	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	178	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	179	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	180	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	182	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	183	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	184	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	185	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	5	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	186	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	187	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	4	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	188	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	189	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	190	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	1	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	191	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	3	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	192	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Pensioner"	17
+"NIMMAKAYALAHALLI"	22	193	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Industry/factory worker(brick making etc)"	10
+"NIMMAKAYALAHALLI"	22	194	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	195	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Rented"	3	3	4	-999	"Government services (teacher, etc.)"	8
+"NIMMAKAYALAHALLI"	22	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Pensioner"	17
+"NIMMAKAYALAHALLI"	22	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	199	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Rented"	3	3	1	-999	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	200	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Rented"	3	3	1	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	201	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Private services"	9
+"NIMMAKAYALAHALLI"	22	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"NIMMAKAYALAHALLI"	22	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	206	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	208	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	209	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	210	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	211	1	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	212	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Rented"	3	3	1	-999	"Housewife"	16
+"NIMMAKAYALAHALLI"	22	213	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Rented"	3	3	1	-999	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	214	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	215	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"NIMMAKAYALAHALLI"	22	216	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	218	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"NIMMAKAYALAHALLI"	22	219	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	220	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	221	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"NIMMAKAYALAHALLI"	22	222	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	223	1	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	224	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	4	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	225	1	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	228	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	229	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	230	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	231	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	232	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	233	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	234	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	235	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	2	"Private services"	9
+"NIMMAKAYALAHALLI"	22	236	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	3	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	237	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	238	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	239	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NIMMAKAYALAHALLI"	22	240	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	4	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	241	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	242	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	245	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	2	"Private services"	9
+"NIMMAKAYALAHALLI"	22	246	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	1	1	3	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	247	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Dairy/cattle rearing"	5
+"NIMMAKAYALAHALLI"	22	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	254	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	257	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	258	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	259	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"NIMMAKAYALAHALLI"	22	260	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	5	1	"Private services"	9
+"NIMMAKAYALAHALLI"	22	261	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"NIMMAKAYALAHALLI"	22	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	263	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	264	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	265	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	266	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Pensioner"	17
+"NIMMAKAYALAHALLI"	22	268	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	269	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	270	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	271	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	272	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	274	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	275	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	276	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	277	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	4	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	278	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	279	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	280	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	282	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	283	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NIMMAKAYALAHALLI"	22	284	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	285	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NIMMAKAYALAHALLI"	22	286	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2

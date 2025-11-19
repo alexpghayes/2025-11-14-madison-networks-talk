@@ -1,0 +1,803 @@
+VILLAGE 1
+
+    Using trait data from 236 nodes and W with 38 columns
+    Estimated rank: 10
+
+    LASSO first picks: ownershipOwned, casteOBC, casteScheduled Caste, num_rooms, roof_typeSheet, sub_casteAdi Karnataka, sub_casteVannikula/Vanniyar/Thigala, sub_casteVishwakarma/Aksali/Achari, sub_casteKurbuba, occupationMasonry/Construction worker
+
+    CCA first picks: casteGeneral (0), casteScheduled Caste (0), sub_casteVannikula/Vanniyar/Thigala (0), roof_typeSheet (0), num_rooms (0.003), casteOBC (0.007), roof_typeStone (0.043), sub_casteAdi Karnataka (0.047)
+
+
+
+VILLAGE 2
+
+    Using trait data from 213 nodes and W with 38 columns
+    Estimated rank: 6
+
+    LASSO first picks: ownershipOwned, num_rooms, casteScheduled Caste, casteGeneral, sub_casteLingayath, ownershipOwned but shared
+
+    CCA first picks: casteScheduled Caste (0), sub_casteAdi Karnataka (0), num_rooms (0), casteGeneral (0.017), occupationFarm land-owner (0.05)
+
+
+
+VILLAGE 3
+
+    Using trait data from 374 nodes and W with 44 columns
+    Estimated rank: 8
+
+    LASSO first picks: num_rooms, ownershipOwned, casteScheduled Caste, casteOBC, occupationFarm land-owner, sub_casteLingayath, sub_casteBhovi/Odda/Vaddar, sub_casteAdi Karnataka
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteLingayath (0), sub_casteGaniga/ganigaru (0), sub_casteBhovi/Odda/Vaddar (0), ownershipOwned (0), occupationFarm land-owner (0), sub_casteVishwakarma/Aksali/Achari (0.007), num_rooms (0.013), casteGeneral (0.027), roof_typeReinforced concrete (0.037)
+
+
+
+VILLAGE 4
+
+    Using trait data from 253 nodes and W with 36 columns
+    Estimated rank: 14
+
+    LASSO first picks: casteGeneral, num_rooms, casteScheduled Caste, casteOBC, ownershipOwned, casteReligious Minority, sub_casteShetty/setty/chetty, sub_casteLingayath, sub_casteNaidu/Baliga/Balajiga, roof_typeSheet, sub_casteMuslim/Chapper band (Exclluding sheik, memon, bhora, pathan, mughal, sayyid, navayat), roof_typeTile, occupationFarm land-owner, sub_casteVishwakarma/Aksali/Achari
+
+    CCA first picks: sub_casteShetty/setty/chetty (0), occupationFarm land-owner (0), casteScheduled Caste (0.003), roof_typeReinforced concrete (0.003), sub_casteNaidu/Baliga/Balajiga (0.007), occupationSericulture labourer (0.02), ownershipOwned (0.023), casteOBC (0.04)
+
+
+
+VILLAGE 5
+
+    Using trait data from 150 nodes and W with 31 columns
+    Estimated rank: 6
+
+    LASSO first picks: casteGeneral, ownershipOwned, casteScheduled Caste, casteOBC, num_rooms, sub_casteAdi Dravida
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteAdi Dravida (0.003), sub_casteAdi Karnataka (0.033)
+
+
+
+VILLAGE 6
+
+    Using trait data from 112 nodes and W with 48 columns
+    Estimated rank: 2
+
+    LASSO first picks:  
+
+    CCA first picks: occupationMasonry/Construction worker (0), num_rooms (0.003), casteOBC (0.01), sub_casteJenu/Kadu kuruba (0.01), sub_castenayaka (0.02), sub_casteBhovi/Odda/Vaddar (0.02)
+
+
+
+VILLAGE 7
+
+    Using trait data from 175 nodes and W with 30 columns
+    Estimated rank: 7
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, casteScheduled Caste, sub_casteKurbuba, sub_casteChristian (SC Converts), electricityYes, Government
+
+    CCA first picks: casteOBC (0), sub_casteKurbuba (0), num_rooms (0), casteScheduled Caste (0.003)
+
+
+
+VILLAGE 8
+
+    Using trait data from 107 nodes and W with 24 columns
+    Estimated rank: 3
+
+    LASSO first picks: ownershipOwned, casteOBC, casteScheduled Caste
+
+    CCA first picks: sub_casteShetty/setty/chetty (0), num_rooms (0), casteScheduled Caste (0.03)
+
+
+
+VILLAGE 9
+
+    Using trait data from 235 nodes and W with 35 columns
+    Estimated rank: 11
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, casteOBC, num_rooms, sub_casteAdi Dravida, sub_casteVannikula/Vanniyar/Thigala, sub_casteVishwakarma/Aksali/Achari, sub_casteBrahmin, sub_casteMadiga/Madar, occupationFarm labourer, electricityNo
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteVishwakarma/Aksali/Achari (0), sub_casteVannikula/Vanniyar/Thigala (0), sub_casteAdi Dravida (0.037)
+
+
+
+VILLAGE 10
+
+    Using trait data from 80 nodes and W with 22 columns
+    Estimated rank: 0
+
+    LASSO first picks:  
+
+    CCA first picks: sub_casteLingayath (0.007), casteGeneral (0.033)
+
+
+
+VILLAGE 11
+
+    Using trait data from 135 nodes and W with 32 columns
+    Estimated rank: 6
+
+    LASSO first picks: ownershipOwned, sub_casteAdi Karnataka, casteOBC, num_rooms, casteScheduled Caste, roof_typeSheet
+
+    CCA first picks: sub_casteKurbuba (0), roof_typeReinforced concrete (0.003), casteOBC (0.007), roof_typeSheet (0.02), num_rooms (0.037), casteScheduled Caste (0.05)
+
+
+
+VILLAGE 12
+
+    Using trait data from 217 nodes and W with 39 columns
+    Estimated rank: 14
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, casteReligious Minority, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), sub_casteAdi Karnataka, casteScheduled Tribe, occupationMasonry/Construction worker, sub_casteAgasa/Madivala, roof_typeSheet, sub_casteBhovi/Odda/Vaddar, electricityYes, Government, occupationFarm land-owner, sub_castenayaka
+
+    CCA first picks: sub_casteAgasa/Madivala (0), num_rooms (0), casteOBC (0.003), casteReligious Minority (0.017), sub_casteAdi Karnataka (0.05), occupationFarm land-owner (0.05)
+
+
+
+VILLAGE 14
+
+    Using trait data from 166 nodes and W with 35 columns
+    Estimated rank: 12
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, casteScheduled Caste, sub_casteAdi Karnataka, roof_typeStone, sub_casteNaik/Lambani/Banjara, sub_casteHolaya/Holer/Holeya/Holeya dasari, sub_casteGange matastaru, occupationFarm land-owner, occupationGovernment services (Teacher, etc.), casteReligious Minority
+
+    CCA first picks: casteOBC (0), sub_casteNaidu/Baliga/Balajiga (0), sub_casteGange matastaru (0), sub_casteNaik/Lambani/Banjara (0), sub_casteAdi Karnataka (0.003), occupationFarm land-owner (0.013)
+
+
+
+VILLAGE 15
+
+    Using trait data from 204 nodes and W with 42 columns
+    Estimated rank: 4
+
+    LASSO first picks: ownershipOwned, casteOBC, sub_casteAdi Karnataka, num_rooms
+
+    CCA first picks: casteScheduled Caste (0), sub_casteAdi Karnataka (0), sub_casteNaidu/Baliga/Balajiga (0), sub_casteGange matastaru (0), roof_typeThatch (0.023), casteOBC (0.033), occupationFarm land-owner (0.033)
+
+
+
+VILLAGE 16
+
+    Using trait data from 156 nodes and W with 32 columns
+    Estimated rank: 4
+
+    LASSO first picks: ownershipOwned, num_rooms, sub_casteBhovi/Odda/Vaddar, occupationFarm land-owner
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteBhovi/Odda/Vaddar (0), occupationFarm land-owner (0.007), sub_casteNaik/Lambani/Banjara (0.013), num_rooms (0.04)
+
+
+
+VILLAGE 17
+
+    Using trait data from 214 nodes and W with 34 columns
+    Estimated rank: 11
+
+    LASSO first picks: ownershipOwned, casteOBC, casteScheduled Caste, num_rooms, casteScheduled Tribe, sub_castenayaka, occupationSericulture owner, sub_casteVishwakarma/Aksali/Achari, electricityYes, Government, occupationFarm land-owner, sub_casteNaidu/Baliga/Balajiga
+
+    CCA first picks: casteScheduled Caste (0), casteScheduled Tribe (0), num_rooms (0), casteOBC (0.003), sub_castenayaka (0.003), occupationSericulture owner (0.003), sub_casteVishwakarma/Aksali/Achari (0.01)
+
+
+
+VILLAGE 18
+
+    Using trait data from 234 nodes and W with 33 columns
+    Estimated rank: 4
+
+    LASSO first picks: ownershipOwned, casteOBC, sub_castenayaka, num_rooms
+
+    CCA first picks: casteOBC (0), casteScheduled Tribe (0), num_rooms (0), casteScheduled Caste (0.003), sub_casteAdi Karnataka (0.01), sub_castenayaka (0.017)
+
+
+
+VILLAGE 19
+
+    Using trait data from 233 nodes and W with 34 columns
+    Estimated rank: 2
+
+    LASSO first picks:  
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), casteScheduled Tribe (0), sub_casteMadiga/Madar (0.027)
+
+
+
+VILLAGE 20
+
+    Using trait data from 140 nodes and W with 30 columns
+    Estimated rank: 21
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, casteOBC, sub_casteLingayath, num_rooms, sub_casteHolaya/Holer/Holeya/Holeya dasari, sub_casteMadiga/Madar, sub_casteAgasa/Madivala, electricityYes, Government, sub_casteVishwakarma/Aksali/Achari, roof_typeStone, occupationMasonry/Construction worker, occupationSericulture owner, sub_casteBrahmin, roof_typeThatch, occupationFarm land-owner, sub_casteAdi Dravida, roof_typeSheet, occupationPrivate Services 9Garment worker, etc.), sexMale, occupationFarm labourer
+
+    CCA first picks: casteOBC (0), casteGeneral (0.01), sub_casteLingayath (0.027)
+
+
+
+VILLAGE 21
+
+    Using trait data from 213 nodes and W with 28 columns
+    Estimated rank: 9
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, casteOBC, sub_casteNaidu/Baliga/Balajiga, sub_casteAdi Karnataka, occupationSericulture owner, sub_casteAgasa/Madivala, occupationFarm land-owner, roof_typeTile
+
+    CCA first picks: casteOBC (0), sub_casteNaidu/Baliga/Balajiga (0), casteScheduled Caste (0.007), sub_casteMadiga/Madar (0.013)
+
+
+
+VILLAGE 23
+
+    Using trait data from 259 nodes and W with 41 columns
+    Estimated rank: 12
+
+    LASSO first picks: ownershipOwned, casteScheduled Tribe, casteOBC, casteScheduled Caste, sub_casteLingayath, sub_casteAgasa/Madivala, sub_castenayaka, sub_casteVishwakarma/Aksali/Achari, sub_casteKumbara, roof_typeThatch, num_rooms, roof_typeStone
+
+    CCA first picks: casteOBC (0), sub_casteAgasa/Madivala (0), casteScheduled Caste (0.003), casteScheduled Tribe (0.003), sub_casteLingayath (0.003), sub_casteVishwakarma/Aksali/Achari (0.017), sub_casteKumbara (0.027), sub_casteAdi Karnataka (0.03), casteGeneral (0.047), num_rooms (0.047)
+
+
+
+VILLAGE 24
+
+    Using trait data from 173 nodes and W with 32 columns
+    Estimated rank: 5
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, sub_casteAdi Karnataka, sub_casteGaniga/ganigaru
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteAdi Karnataka (0), sub_casteAgasa/Madivala (0), sub_casteGaniga/ganigaru (0.01)
+
+
+
+VILLAGE 25
+
+    Using trait data from 268 nodes and W with 35 columns
+    Estimated rank: 20
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, casteOBC, num_rooms, sub_casteAgasa/Madivala, casteReligious Minority, sub_casteNaidu/Baliga/Balajiga, occupationFarm land-owner, casteScheduled Tribe, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), sub_castenayaka, ownershipGiven by Government, electricityYes, Government, sub_casteAdi Karnataka, sub_casteBhovi/Odda/Vaddar, occupationFarm labourer, occupationGovernment services (Teacher, etc.), occupationMasonry/Construction worker, roof_typeStone, roof_typeSheet
+
+    CCA first picks: sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim) (0), casteReligious Minority (0.003), casteScheduled Caste (0.003), sub_casteAgasa/Madivala (0.003), sub_casteNaidu/Baliga/Balajiga (0.007), num_rooms (0.007), casteOBC (0.02), casteScheduled Tribe (0.037)
+
+
+
+VILLAGE 26
+
+    Using trait data from 135 nodes and W with 32 columns
+    Estimated rank: 3
+
+    LASSO first picks: ownershipOwned, num_rooms, sub_casteAdi Karnataka
+
+    CCA first picks: sub_casteAdi Karnataka (0), casteOBC (0.003), sub_casteKorcha/Korachar/ Korasa (0.003), casteScheduled Caste (0.013)
+
+
+
+VILLAGE 27
+
+    Using trait data from 163 nodes and W with 33 columns
+    Estimated rank: 5
+
+    LASSO first picks: ownershipOwned, sub_casteAdi Karnataka, casteOBC, num_rooms, casteGeneral
+
+    CCA first picks: casteOBC (0), sub_casteAdi Karnataka (0.003), num_rooms (0.003), casteScheduled Caste (0.01), roof_typeTile (0.05)
+
+
+
+VILLAGE 28
+
+    Using trait data from 345 nodes and W with 35 columns
+    Estimated rank: 2
+
+    LASSO first picks:  
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteAdi Karnataka (0), sub_casteGaniga/ganigaru (0.003)
+
+
+
+VILLAGE 29
+
+    Using trait data from 295 nodes and W with 40 columns
+    Estimated rank: 17
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, casteOBC, num_rooms, casteReligious Minority, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), sub_casteAdi Karnataka, sub_casteLingayath, sub_casteKurbuba, sub_casteGaniga/ganigaru, occupationFarm land-owner, casteGeneral, sub_casteNaidu/Baliga/Balajiga, ownershipGiven by Government, sub_casteBrahmin, sub_casteVaishya/baniya, roof_typeStone
+
+    CCA first picks: casteOBC (0), sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim) (0), sub_casteKurbuba (0.003), sub_casteGaniga/ganigaru (0.003), casteReligious Minority (0.007), casteScheduled Caste (0.007), sub_casteLingayath (0.01), casteGeneral (0.027)
+
+
+
+VILLAGE 30
+
+    Using trait data from 162 nodes and W with 31 columns
+    Estimated rank: 2
+
+    LASSO first picks:  
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteAdi Karnataka (0), sub_casteBhovi/Odda/Vaddar (0)
+
+
+
+VILLAGE 31
+
+    Using trait data from 166 nodes and W with 32 columns
+    Estimated rank: 6
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, sub_casteAdi Karnataka, num_rooms, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), roof_typeSheet
+
+    CCA first picks: casteOBC (0), occupationMasonry/Construction worker (0), casteReligious Minority (0.007), sub_casteAdi Karnataka (0.007), casteScheduled Caste (0.027)
+
+
+
+VILLAGE 32
+
+    Using trait data from 271 nodes and W with 45 columns
+    Estimated rank: 20
+
+    LASSO first picks: ownershipOwned, num_rooms, casteScheduled Caste, casteOBC, casteReligious Minority, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), sub_casteAdi Karnataka, sub_casteVishwakarma/Aksali/Achari, sub_casteMadiga/Madar, casteScheduled Tribe, sub_casteNaidu/Baliga/Balajiga, sub_casteGaniga/ganigaru, roof_typeStone, sub_castenayaka, occupationMasonry/Construction worker, occupationFarm land-owner, sub_casteKumbara, sub_casteAgasa/Madivala, sub_casteYadava/Golla/Gopala, sub_casteNaik/Lambani/Banjara
+
+    CCA first picks: casteOBC (0), sub_casteAdi Karnataka (0), sub_casteNaidu/Baliga/Balajiga (0), sub_casteGaniga/ganigaru (0), sub_casteVishwakarma/Aksali/Achari (0.003), sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim) (0.02), num_rooms (0.02), casteScheduled Caste (0.027)
+
+
+
+VILLAGE 33
+
+    Using trait data from 223 nodes and W with 36 columns
+    Estimated rank: 5
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, casteScheduled Caste, sub_casteKurbuba
+
+    CCA first picks: casteOBC (0), sub_casteKurbuba (0), sub_casteAdi Karnataka (0.013), num_rooms (0.013), casteScheduled Caste (0.027)
+
+
+
+VILLAGE 34
+
+    Using trait data from 156 nodes and W with 46 columns
+    Estimated rank: 14
+
+    LASSO first picks: num_rooms, sub_castenayaka, ownershipOwned, sub_casteGaniga/ganigaru, ownershipOwned but shared, occupationDairy/Cattle Rearing, casteReligious Minority, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), casteOBC, sub_casteAdi Karnataka, sub_casteVishwakarma/Aksali/Achari, roof_typeStone, roof_typeReinforced concrete, roof_typeSheet
+
+    CCA first picks: sub_casteVishwakarma/Aksali/Achari (0), sub_casteGaniga/ganigaru (0), occupationDairy/Cattle Rearing (0.02)
+
+
+
+VILLAGE 35
+
+    Using trait data from 194 nodes and W with 43 columns
+    Estimated rank: 8
+
+    LASSO first picks: num_rooms, ownershipOwned, sub_casteAdi Karnataka, casteScheduled Tribe, sub_castenayaka, casteReligious Minority, sub_casteLingayath, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim)
+
+    CCA first picks: casteGeneral (0), casteReligious Minority (0), sub_castenayaka (0.003), casteScheduled Caste (0.013), sub_casteLingayath (0.017), sub_casteKurbuba (0.017), sub_casteAdi Karnataka (0.03), sub_casteGange matastaru (0.037)
+
+
+
+VILLAGE 36
+
+    Using trait data from 296 nodes and W with 39 columns
+    Estimated rank: 8
+
+    LASSO first picks: ownershipOwned, num_rooms, casteScheduled Caste, sub_casteAdi Karnataka, casteOBC, occupationFarm land-owner, casteScheduled Tribe, sub_casteKurbuba
+
+    CCA first picks: casteOBC (0), sub_casteKurbuba (0), sub_casteVishwakarma/Aksali/Achari (0.003), sub_castenayaka (0.003), num_rooms (0.013), sub_casteAdi Karnataka (0.017), occupationFarm land-owner (0.02), roof_typeStone (0.033), casteScheduled Tribe (0.05)
+
+
+
+VILLAGE 37
+
+    Using trait data from 114 nodes and W with 30 columns
+    Estimated rank: 1
+
+    LASSO first picks:  
+
+    CCA first picks: sub_casteKurbuba (0), casteOBC (0.027), sub_casteLingayath (0.04)
+
+
+
+VILLAGE 38
+
+    Using trait data from 159 nodes and W with 32 columns
+    Estimated rank: 4
+
+    LASSO first picks: num_rooms, casteOBC, sub_casteYadava/Golla/Gopala, electricityYes, Government
+
+    CCA first picks: sub_casteAgasa/Madivala (0), casteScheduled Tribe (0.007), casteOBC (0.027), sub_castenayaka (0.037), roof_typeReinforced concrete (0.043)
+
+
+
+VILLAGE 39
+
+    Using trait data from 306 nodes and W with 50 columns
+    Estimated rank: 13
+
+    LASSO first picks: ownershipOwned, num_rooms, sub_casteKumbara, casteGeneral, casteScheduled Tribe, sub_castenayaka, electricityYes, Government, casteOBC, sub_casteAdi Karnataka, occupationMasonry/Construction worker, occupationSericulture owner, casteScheduled Caste, sub_casteLingayath
+
+    CCA first picks: casteOBC (0), sub_casteYadava/Golla/Gopala (0), sub_casteKumbara (0), num_rooms (0), casteGeneral (0.013), sub_casteVishwakarma/Aksali/Achari (0.043)
+
+
+
+VILLAGE 40
+
+    Using trait data from 262 nodes and W with 35 columns
+    Estimated rank: 13
+
+    LASSO first picks: num_rooms, sub_casteAdi Karnataka, sub_casteKumbara, casteGeneral, casteOBC, roof_typeTile, casteScheduled Caste, sub_casteLingayath, occupationFarm land-owner, sub_casteAgasa/Madivala, ownershipOwned, occupationFarm labourer, casteReligious Minority
+
+    CCA first picks: casteOBC (0), casteGeneral (0.003), sub_casteLingayath (0.003), sub_casteKumbara (0.003), num_rooms (0.003), occupationFarm land-owner (0.003), casteScheduled Caste (0.007), sub_casteAdi Karnataka (0.023)
+
+
+
+VILLAGE 41
+
+    Using trait data from 172 nodes and W with 33 columns
+    Estimated rank: 0
+
+    LASSO first picks:  
+
+    CCA first picks: occupationFarm labourer (0.01), electricityYes, Government (0.033)
+
+
+
+VILLAGE 42
+
+    Using trait data from 207 nodes and W with 29 columns
+    Estimated rank: 4
+
+    LASSO first picks: sub_casteRajput/maratha/kshatriya, ownershipOwned, num_rooms, casteScheduled Caste
+
+    CCA first picks: casteScheduled Caste (0), sub_casteRajput/maratha/kshatriya (0), sub_casteLingayath (0.013), casteGeneral (0.03), sub_casteAdi Karnataka (0.037), num_rooms (0.043)
+
+
+
+VILLAGE 43
+
+    Using trait data from 307 nodes and W with 27 columns
+    Estimated rank: 4
+
+    LASSO first picks: sub_casteVokkaliga/Gowda/Reddy, num_rooms, occupationFarm land-owner, sub_casteVishwakarma/Aksali/Achari
+
+    CCA first picks: sub_casteVokkaliga/Gowda/Reddy (0.003), occupationFarm land-owner (0.003), sub_casteVannikula/Vanniyar/Thigala (0.03)
+
+
+
+VILLAGE 44
+
+    Using trait data from 242 nodes and W with 29 columns
+    Estimated rank: 3
+
+    LASSO first picks: casteGeneral, ownershipOwned, casteOBC
+
+    CCA first picks: casteOBC (0), num_rooms (0), sub_casteAdi Karnataka (0.003), casteScheduled Caste (0.02), electricityYes, Government (0.03)
+
+
+
+VILLAGE 45
+
+    Using trait data from 269 nodes and W with 42 columns
+    Estimated rank: 8
+
+    LASSO first picks: ownershipOwned, num_rooms, sub_casteAdi Karnataka, casteOBC, ownershipOthers, occupationFarm land-owner, roof_typeTile, sub_casteVannikula/Vanniyar/Thigala
+
+    CCA first picks: sub_casteVannikula/Vanniyar/Thigala (0), num_rooms (0), sub_casteVishwakarma/Aksali/Achari (0.003), roof_typeTile (0.01), sub_casteKurbuba (0.013), occupationFarm land-owner (0.017), sub_casteAgasa/Madivala (0.033), sub_casteAdi Karnataka (0.047), ownershipOthers (0.05)
+
+
+
+VILLAGE 46
+
+    Using trait data from 309 nodes and W with 41 columns
+    Estimated rank: 8
+
+    LASSO first picks: casteGeneral, num_rooms, casteReligious Minority, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), casteScheduled Caste, sub_casteAdi Karnataka, casteOBC, ownershipOwned
+
+    CCA first picks: casteOBC (0), sub_casteAgasa/Madivala (0), roof_typeTile (0), occupationFarm land-owner (0), sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim) (0.003), casteReligious Minority (0.007), num_rooms (0.007), casteScheduled Caste (0.033), sub_casteAdi Karnataka (0.033)
+
+
+
+VILLAGE 47
+
+    Using trait data from 153 nodes and W with 27 columns
+    Estimated rank: 4
+
+    LASSO first picks: ownershipOwned, casteOBC, casteScheduled Caste, sub_casteAdi Karnataka
+
+    CCA first picks: sub_casteKurbuba (0.01), casteScheduled Caste (0.023), casteOBC (0.027), occupationMasonry/Construction worker (0.03)
+
+
+
+VILLAGE 48
+
+    Using trait data from 210 nodes and W with 40 columns
+    Estimated rank: 5
+
+    LASSO first picks: ownershipOwned, num_rooms, casteScheduled Caste, casteOBC, occupationMasonry/Construction worker
+
+    CCA first picks: casteOBC (0), num_rooms (0), occupationMasonry/Construction worker (0), occupationFarm land-owner (0.003), casteScheduled Caste (0.007), sub_casteAdi Karnataka (0.013), roof_typeTile (0.05)
+
+
+
+VILLAGE 49
+
+    Using trait data from 199 nodes and W with 32 columns
+    Estimated rank: 8
+
+    LASSO first picks: ownershipOwned, casteGeneral, casteScheduled Caste, sub_castenayaka, sub_casteYadava/Golla/Gopala, num_rooms, sub_casteAdi Dravida, casteOBC
+
+    CCA first picks: casteOBC (0), casteGeneral (0), casteScheduled Caste (0), sub_casteYadava/Golla/Gopala (0), roof_typeReinforced concrete (0.027)
+
+
+
+VILLAGE 50
+
+    Using trait data from 298 nodes and W with 37 columns
+    Estimated rank: 12
+
+    LASSO first picks: num_rooms, casteScheduled Caste, sub_casteVannikula/Vanniyar/Thigala, casteOBC, casteGeneral, sub_casteAdi Dravida, sub_casteKumbara, casteScheduled Tribe, sub_castenayaka, sub_casteGaniga/ganigaru, roof_typeTile, occupationFarm labourer
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteVannikula/Vanniyar/Thigala (0), sub_casteGaniga/ganigaru (0), sub_casteKumbara (0), sub_casteAdi Karnataka (0.003), casteGeneral (0.007), sub_casteAdi Dravida (0.007)
+
+
+
+VILLAGE 51
+
+    Using trait data from 212 nodes and W with 33 columns
+    Estimated rank: 6
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, casteScheduled Tribe, sub_casteLingayath, casteOBC, num_rooms
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_castenayaka (0), casteScheduled Tribe (0.01), casteGeneral (0.017), sub_casteIdiga/Ediga (0.043)
+
+
+
+VILLAGE 52
+
+    Using trait data from 375 nodes and W with 39 columns
+    Estimated rank: 17
+
+    LASSO first picks: ownershipOwned, sub_casteYadava/Golla/Gopala, num_rooms, casteGeneral, sub_casteAdi Karnataka, casteOBC, sub_casteShetty/setty/chetty, casteScheduled Caste, sub_casteVannikula/Vanniyar/Thigala, sub_casteAgasa/Madivala, casteScheduled Tribe, sub_casteBhovi/Odda/Vaddar, occupationFarm land-owner, sub_casteAdi Dravida, sub_castenayaka, sub_casteHolaya/Holer/Holeya/Holeya dasari, occupationIndustry/Factory worker (Brick making, etc.)
+
+    CCA first picks: casteGeneral (0), casteScheduled Caste (0), casteScheduled Tribe (0), sub_casteAdi Karnataka (0), sub_casteAgasa/Madivala (0), sub_casteYadava/Golla/Gopala (0), sub_casteShetty/setty/chetty (0), num_rooms (0), casteOBC (0.003), sub_castenayaka (0.003), sub_casteVannikula/Vanniyar/Thigala (0.007), sub_casteBhovi/Odda/Vaddar (0.027)
+
+
+
+VILLAGE 53
+
+    Using trait data from 162 nodes and W with 44 columns
+    Estimated rank: 7
+
+    LASSO first picks: num_rooms, ownershipOwned, sub_casteShetty/setty/chetty, casteGeneral, casteScheduled Caste, casteScheduled Tribe, sub_castenayaka
+
+    CCA first picks: casteOBC (0), casteScheduled Tribe (0), sub_casteShetty/setty/chetty (0), sub_casteChalavadi/chalvadi/channayya (0), occupationMasonry/Construction worker (0), casteGeneral (0.01), sub_castenayaka (0.01), occupationFarm land-owner (0.02)
+
+
+
+VILLAGE 54
+
+    Using trait data from 117 nodes and W with 27 columns
+    Estimated rank: 2
+
+    LASSO first picks:  
+
+    CCA first picks: casteGeneral (0), casteScheduled Caste (0), casteScheduled Tribe (0.033)
+
+
+
+VILLAGE 55
+
+    Using trait data from 271 nodes and W with 30 columns
+    Estimated rank: 5
+
+    LASSO first picks: roof_typeTile, casteScheduled Caste, sub_casteAdi Karnataka, casteOBC, casteGeneral
+
+    CCA first picks: casteOBC (0), casteGeneral (0), sub_casteKurbuba (0), sub_casteAgasa/Madivala (0.003), casteScheduled Caste (0.007), sub_casteAdi Karnataka (0.05)
+
+
+
+VILLAGE 56
+
+    Using trait data from 145 nodes and W with 25 columns
+    Estimated rank: 2
+
+    LASSO first picks:  
+
+    CCA first picks: casteGeneral (0), num_rooms (0.003)
+
+
+
+VILLAGE 57
+
+    Using trait data from 222 nodes and W with 22 columns
+    Estimated rank: 3
+
+    LASSO first picks: casteScheduled Caste, ownershipOwned, electricityYes, Government
+
+    CCA first picks: num_rooms (0.007), electricityYes, Government (0.02)
+
+
+
+VILLAGE 58
+
+    Using trait data from 183 nodes and W with 30 columns
+    Estimated rank: 10
+
+    LASSO first picks: ownershipOwned, sub_casteAdi Karnataka, casteOBC, sub_casteKurbuba, num_rooms, sub_casteGaniga/ganigaru, sub_casteAdi Dravida, casteScheduled Tribe, sub_casteAgasa/Madivala, occupationSericulture owner
+
+    CCA first picks: sub_casteKurbuba (0), sub_casteGaniga/ganigaru (0), num_rooms (0), casteOBC (0.007), sub_casteAdi Karnataka (0.04), casteScheduled Caste (0.047)
+
+
+
+VILLAGE 59
+
+    Using trait data from 351 nodes and W with 44 columns
+    Estimated rank: 27
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, sub_casteAdi Karnataka, casteScheduled Caste, sub_casteNaidu/Baliga/Balajiga, sub_casteAgasa/Madivala, sub_casteAdi Dravida, roof_typeStone, sub_casteVishwakarma/Aksali/Achari, sub_casteKurbuba, sub_casteBrahmin, occupationFarm labourer, casteReligious Minority, sub_casteKorcha/Korachar/ Korasa, casteScheduled Tribe, sub_castenayaka, sub_casteGaniga/ganigaru, occupationFarm land-owner, casteGeneral, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), electricityYes, Government, sub_casteMadiga/Madar, roof_typeThatch, ownershipOwned but shared, electricityNo, occupationGovernment services (Teacher, etc.)
+
+    CCA first picks: sub_casteKurbuba (0), sub_casteAgasa/Madivala (0), sub_casteNaidu/Baliga/Balajiga (0), casteOBC (0.003), casteGeneral (0.003), num_rooms (0.003), casteReligious Minority (0.007), casteScheduled Caste (0.01), sub_casteVishwakarma/Aksali/Achari (0.01), sub_casteBrahmin (0.01), sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim) (0.013), sub_casteAdi Karnataka (0.03)
+
+
+
+VILLAGE 60
+
+    Using trait data from 385 nodes and W with 48 columns
+    Estimated rank: 12
+
+    LASSO first picks: casteScheduled Tribe, num_rooms, casteScheduled Caste, ownershipOwned, casteOBC, sub_casteRajput/maratha/kshatriya, sub_casteAdi Karnataka, sub_casteKurbuba, sub_casteKumbara, occupationIndustry/Factory worker (Brick making, etc.), occupationFarm land-owner, sub_casteGaniga/ganigaru
+
+    CCA first picks: sub_casteKurbuba (0), sub_casteKumbara (0), ownershipOwned (0), casteOBC (0.003), occupationIndustry/Factory worker (Brick making, etc.) (0.003), casteScheduled Caste (0.007), casteGeneral (0.013), sub_casteIdiga/Ediga (0.017), roof_typeTile (0.017), num_rooms (0.017), sexMale (0.033), electricityYes, Government (0.037), sub_casteGaniga/ganigaru (0.047)
+
+
+
+VILLAGE 61
+
+    Using trait data from 126 nodes and W with 34 columns
+    Estimated rank: 4
+
+    LASSO first picks: sub_casteBrahmin, sub_casteYerava, ownershipOwned, casteScheduled Caste
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0.003), casteGeneral (0.007), num_rooms (0.007), sub_casteAdi Karnataka (0.013), sub_casteVishwakarma/Aksali/Achari (0.05)
+
+
+
+VILLAGE 62
+
+    Using trait data from 199 nodes and W with 33 columns
+    Estimated rank: 7
+
+    LASSO first picks: ownershipOwned, casteScheduled Caste, casteOBC, sub_casteMadiga/Madar, occupationFarm labourer, electricityYes, Government, num_rooms
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0.003), num_rooms (0.007), roof_typeReinforced concrete (0.04)
+
+
+
+VILLAGE 63
+
+    Using trait data from 169 nodes and W with 32 columns
+    Estimated rank: 3
+
+    LASSO first picks: sub_casteAdi Karnataka, ownershipOwned, casteOBC
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), num_rooms (0.003)
+
+
+
+VILLAGE 64
+
+    Using trait data from 258 nodes and W with 43 columns
+    Estimated rank: 5
+
+    LASSO first picks: ownershipOwned, casteOBC, casteScheduled Caste, sub_casteAdi Karnataka, occupationFarm land-owner
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteAdi Karnataka (0.003), occupationFarm land-owner (0.013), sub_casteNaidu/Baliga/Balajiga (0.017), sub_casteGaniga/ganigaru (0.023), num_rooms (0.043)
+
+
+
+VILLAGE 65
+
+    Using trait data from 362 nodes and W with 36 columns
+    Estimated rank: 19
+
+    LASSO first picks: sub_casteAdi Karnataka, ownershipOwned, casteScheduled Caste, num_rooms, casteGeneral, sub_casteVannikula/Vanniyar/Thigala, casteOBC, sub_casteLingayath, sub_casteAgasa/Madivala, casteScheduled Tribe, casteReligious Minority, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), sub_castenayaka, occupationFarm land-owner, sub_casteAdi Dravida, occupationFarm labourer, occupationPrivate Services 9Garment worker, etc.), ownershipGiven by Government, occupationMasonry/Construction worker
+
+    CCA first picks: casteOBC (0), sub_casteVannikula/Vanniyar/Thigala (0.003), sub_casteAgasa/Madivala (0.017), sexMale (0.017), occupationFarm land-owner (0.03), casteScheduled Caste (0.047)
+
+
+
+VILLAGE 66
+
+    Using trait data from 206 nodes and W with 35 columns
+    Estimated rank: 6
+
+    LASSO first picks: num_rooms, casteOBC, casteScheduled Caste, ownershipOwned, sub_casteAdi Karnataka, sub_casteVannikula/Vanniyar/Thigala
+
+    CCA first picks: sub_casteVannikula/Vanniyar/Thigala (0), occupationFarm land-owner (0.003), casteOBC (0.017), casteScheduled Caste (0.017), sub_casteAdi Karnataka (0.033), num_rooms (0.033)
+
+
+
+VILLAGE 67
+
+    Using trait data from 211 nodes and W with 31 columns
+    Estimated rank: 9
+
+    LASSO first picks: ownershipOwned, num_rooms, casteScheduled Caste, sub_casteAdi Karnataka, sub_casteLingayath, casteOBC, sub_casteKorcha/Korachar/ Korasa, sub_casteVannikula/Vanniyar/Thigala, occupationFarm land-owner
+
+    CCA first picks: casteOBC (0), sub_casteAdi Karnataka (0), casteScheduled Caste (0.003), sub_casteLingayath (0.003), sub_casteVannikula/Vanniyar/Thigala (0.013), num_rooms (0.023), sexMale (0.04)
+
+
+
+VILLAGE 68
+
+    Using trait data from 157 nodes and W with 27 columns
+    Estimated rank: 8
+
+    LASSO first picks: ownershipOwned, num_rooms, casteScheduled Caste, casteGeneral, sub_casteVannikula/Vanniyar/Thigala, casteOBC, sub_casteLingayath, sub_casteAgasa/Madivala
+
+    CCA first picks: casteOBC (0), sub_casteAdi Karnataka (0), sub_casteVannikula/Vanniyar/Thigala (0.017)
+
+
+
+VILLAGE 69
+
+    Using trait data from 179 nodes and W with 32 columns
+    Estimated rank: 4
+
+    LASSO first picks: ownershipOwned, num_rooms, casteScheduled Tribe, sub_castenayaka
+
+    CCA first picks: casteOBC (0), sub_casteAdi Karnataka (0), sub_castenayaka (0), casteScheduled Tribe (0.007), casteScheduled Caste (0.017), occupationSericulture owner (0.027)
+
+
+
+VILLAGE 70
+
+    Using trait data from 206 nodes and W with 27 columns
+    Estimated rank: 5
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, casteScheduled Caste, occupationFarm labourer
+
+    CCA first picks: casteOBC (0), sub_castenayaka (0.013), occupationFarm land-owner (0.023), electricityYes, Government (0.04), num_rooms (0.047)
+
+
+
+VILLAGE 71
+
+    Using trait data from 302 nodes and W with 40 columns
+    Estimated rank: 20
+
+    LASSO first picks: ownershipOwned, casteReligious Minority, casteScheduled Caste, sub_casteLingayath, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), sub_casteKurbuba, casteScheduled Tribe, sub_casteAdi Karnataka, sub_casteAgasa/Madivala, casteGeneral, sub_casteBhovi/Odda/Vaddar, sub_casteGaniga/ganigaru, casteOBC, sub_castenayaka, num_rooms, sub_casteBrahmin, occupationFarm land-owner, sub_casteMuslim/Chapper band (Exclluding sheik, memon, bhora, pathan, mughal, sayyid, navayat), sub_casteKumbara, roof_typeTile
+
+    CCA first picks: casteOBC (0), sub_casteLingayath (0), sub_casteGaniga/ganigaru (0), casteScheduled Caste (0.007), sub_casteBhovi/Odda/Vaddar (0.01), casteReligious Minority (0.013), casteGeneral (0.017), sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim) (0.017), sub_casteAdi Karnataka (0.02), occupationFarm land-owner (0.02)
+
+
+
+VILLAGE 72
+
+    Using trait data from 241 nodes and W with 42 columns
+    Estimated rank: 2
+
+    LASSO first picks:  
+
+    CCA first picks: casteOBC (0), sub_casteAdi Karnataka (0), num_rooms (0.003), casteScheduled Caste (0.013)
+
+
+
+VILLAGE 73
+
+    Using trait data from 184 nodes and W with 34 columns
+    Estimated rank: 19
+
+    LASSO first picks: num_rooms, ownershipOwned, casteOBC, casteScheduled Caste, sub_casteAdi Karnataka, sub_casteVannikula/Vanniyar/Thigala, sub_casteBhovi/Odda/Vaddar, casteScheduled Tribe, sub_castenayaka, occupationDairy/Cattle Rearing, occupationFarm land-owner, roof_typeSheet, ownershipGiven by Government, roof_typeTile, occupationFarm labourer, occupationindustrialist, sub_casteBeda/Budga jangam, electricityYes, Government, occupationPrivate Services 9Garment worker, etc.)
+
+    CCA first picks: sub_casteVannikula/Vanniyar/Thigala (0.003), roof_typeTile (0.003), sub_casteBhovi/Odda/Vaddar (0.013), occupationDairy/Cattle Rearing (0.043)
+
+
+
+VILLAGE 74
+
+    Using trait data from 179 nodes and W with 36 columns
+    Estimated rank: 11
+
+    LASSO first picks: num_rooms, ownershipOwned, casteScheduled Caste, casteOBC, casteReligious Minority, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim), sub_casteNaidu/Baliga/Balajiga, ownershipGiven by Government, occupationFarm land-owner, sub_casteAgasa/Madivala, occupationPrivate Services 9Garment worker, etc.)
+
+    CCA first picks: casteOBC (0), casteScheduled Caste (0), sub_casteNaidu/Baliga/Balajiga (0), casteReligious Minority (0.007), sub_casteAgasa/Madivala (0.007), ownershipGiven by Government (0.037), sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim) (0.047)
+
+
+
+VILLAGE 75
+
+    Using trait data from 172 nodes and W with 33 columns
+    Estimated rank: 7
+
+    LASSO first picks: ownershipOwned, num_rooms, casteOBC, sub_casteGange matastaru, casteReligious Minority, casteScheduled Caste, sub_casteSheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat  (Muslim)
+
+    CCA first picks: num_rooms (0), sub_casteGange matastaru (0.023), sub_casteAdi Dravida (0.047), casteOBC (0.05)
+
+
+

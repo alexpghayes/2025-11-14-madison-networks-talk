@@ -1,0 +1,201 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"YALAVARA"	48	101	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"YALAVARA"	48	102	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALAVARA"	48	103	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"YALAVARA"	48	104	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	5	1	"Farm labourer"	3
+"YALAVARA"	48	105	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	5	2	"Farm labourer"	3
+"YALAVARA"	48	106	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	2	"Masonry/construction worker"	12
+"YALAVARA"	48	107	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALAVARA"	48	108	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	2	"Private services"	9
+"YALAVARA"	48	109	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"YALAVARA"	48	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"YALAVARA"	48	112	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Private services"	9
+"YALAVARA"	48	113	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALAVARA"	48	114	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"YALAVARA"	48	115	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"YALAVARA"	48	116	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"YALAVARA"	48	117	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"YALAVARA"	48	118	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"YALAVARA"	48	119	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"YALAVARA"	48	120	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"YALAVARA"	48	121	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	122	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Pensioner"	17
+"YALAVARA"	48	123	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALAVARA"	48	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Housewife"	16
+"YALAVARA"	48	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"YALAVARA"	48	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALAVARA"	48	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"YALAVARA"	48	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALAVARA"	48	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"YALAVARA"	48	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALAVARA"	48	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALAVARA"	48	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"YALAVARA"	48	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Masonry/construction worker"	12
+"YALAVARA"	48	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Masonry/construction worker"	12
+"YALAVARA"	48	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"YALAVARA"	48	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"YALAVARA"	48	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"YALAVARA"	48	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALAVARA"	48	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Private services"	9
+"YALAVARA"	48	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALAVARA"	48	142	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	2	1	"Farm labourer"	3
+"YALAVARA"	48	143	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Private services"	9
+"YALAVARA"	48	144	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Private services"	9
+"YALAVARA"	48	145	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALAVARA"	48	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALAVARA"	48	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"YALAVARA"	48	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALAVARA"	48	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Masonry/construction worker"	12
+"YALAVARA"	48	152	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"YALAVARA"	48	154	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Pensioner"	17
+"YALAVARA"	48	155	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALAVARA"	48	156	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALAVARA"	48	157	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"YALAVARA"	48	158	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"YALAVARA"	48	159	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Private services"	9
+"YALAVARA"	48	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"YALAVARA"	48	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALAVARA"	48	164	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Private services"	9
+"YALAVARA"	48	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"YALAVARA"	48	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"YALAVARA"	48	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALAVARA"	48	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALAVARA"	48	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"YALAVARA"	48	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALAVARA"	48	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Pensioner"	17
+"YALAVARA"	48	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Private services"	9
+"YALAVARA"	48	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALAVARA"	48	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Masonry/construction worker"	12
+"YALAVARA"	48	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"YALAVARA"	48	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"YALAVARA"	48	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"YALAVARA"	48	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALAVARA"	48	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"YALAVARA"	48	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Industrialist"	11
+"YALAVARA"	48	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"YALAVARA"	48	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"YALAVARA"	48	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm land-owner"	2
+"YALAVARA"	48	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALAVARA"	48	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"YALAVARA"	48	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"YALAVARA"	48	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALAVARA"	48	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALAVARA"	48	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Farm labourer"	3
+"YALAVARA"	48	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALAVARA"	48	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"YALAVARA"	48	194	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Masonry/construction worker"	12
+"YALAVARA"	48	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALAVARA"	48	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"YALAVARA"	48	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"YALAVARA"	48	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"YALAVARA"	48	200	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Private services"	9
+"YALAVARA"	48	202	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"YALAVARA"	48	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	3	2	1	"Farm labourer"	3
+"YALAVARA"	48	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALAVARA"	48	206	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	8	1	"Sericulture owner"	6
+"YALAVARA"	48	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALAVARA"	48	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"YALAVARA"	48	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"YALAVARA"	48	211	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	212	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Industrialist"	11
+"YALAVARA"	48	213	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Private services"	9
+"YALAVARA"	48	214	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Housewife"	16
+"YALAVARA"	48	215	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	216	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"YALAVARA"	48	217	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"YALAVARA"	48	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"YALAVARA"	48	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"YALAVARA"	48	220	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	2	"Pensioner"	17
+"YALAVARA"	48	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	222	0	"GENERAL"	4	"Kumbara"	409	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALAVARA"	48	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALAVARA"	48	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"YALAVARA"	48	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	3	"Domestic help/cook/casual"	15
+"YALAVARA"	48	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Domestic help/cook/casual"	15
+"YALAVARA"	48	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"OTHERS, SPECIFY"	-333
+"YALAVARA"	48	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Domestic help/cook/casual"	15
+"YALAVARA"	48	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	1	3	"Domestic help/cook/casual"	15
+"YALAVARA"	48	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALAVARA"	48	231	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"YALAVARA"	48	232	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALAVARA"	48	233	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	234	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"YALAVARA"	48	236	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALAVARA"	48	237	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"YALAVARA"	48	238	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm labourer"	3
+"YALAVARA"	48	239	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALAVARA"	48	240	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	5	1	"Farm land-owner"	2
+"YALAVARA"	48	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"YALAVARA"	48	243	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	2	"Farm land-owner"	2
+"YALAVARA"	48	244	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALAVARA"	48	245	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALAVARA"	48	246	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"YALAVARA"	48	247	0	"GENERAL"	4	"Kumbara"	409	"Owned"	1	3	4	1	"Sericulture owner"	6
+"YALAVARA"	48	248	0	"GENERAL"	4	"Kumbara"	409	"Owned"	1	3	2	1	"Sericulture owner"	6
+"YALAVARA"	48	249	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALAVARA"	48	250	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"YALAVARA"	48	252	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"YALAVARA"	48	253	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	2	"Farm land-owner"	2
+"YALAVARA"	48	254	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"YALAVARA"	48	255	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"YALAVARA"	48	256	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm land-owner"	2
+"YALAVARA"	48	257	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"YALAVARA"	48	258	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"YALAVARA"	48	259	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"YALAVARA"	48	260	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	2	"Farm land-owner"	2
+"YALAVARA"	48	261	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Industrialist"	11
+"YALAVARA"	48	262	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"YALAVARA"	48	263	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"YALAVARA"	48	264	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"YALAVARA"	48	265	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	266	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm labourer"	3
+"YALAVARA"	48	267	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	268	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	1	1	"Pensioner"	17
+"YALAVARA"	48	269	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	2	1	"Farming(tenancy)"	4
+"YALAVARA"	48	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Dairy/cattle rearing"	5
+"YALAVARA"	48	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industrialist"	11
+"YALAVARA"	48	272	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	3	1	"Dairy/cattle rearing"	5
+"YALAVARA"	48	273	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	274	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"YALAVARA"	48	275	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"YALAVARA"	48	276	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	277	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"YALAVARA"	48	278	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Dairy/cattle rearing"	5
+"YALAVARA"	48	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"YALAVARA"	48	280	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	3	"Pensioner"	17
+"YALAVARA"	48	281	0	"GENERAL"	4	"Holaya/Holer"	209	"Owned"	1	4	2	1	"Industrialist"	11
+"YALAVARA"	48	282	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	2	"Farm labourer"	3
+"YALAVARA"	48	283	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Farm labourer"	3
+"YALAVARA"	48	284	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Pensioner"	17
+"YALAVARA"	48	285	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"YALAVARA"	48	286	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"YALAVARA"	48	287	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"YALAVARA"	48	288	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"YALAVARA"	48	289	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm land-owner"	2
+"YALAVARA"	48	290	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm land-owner"	2
+"YALAVARA"	48	291	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm land-owner"	2
+"YALAVARA"	48	292	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	2	1	"Farm land-owner"	2
+"YALAVARA"	48	293	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"YALAVARA"	48	294	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"YALAVARA"	48	295	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	2	"Farm labourer"	3
+"YALAVARA"	48	296	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"YALAVARA"	48	297	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Industrialist"	11
+"YALAVARA"	48	298	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	4	2	1	"Farm labourer"	3
+"YALAVARA"	48	299	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Private services"	9
+"YALAVARA"	48	300	1	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Artist"	14
+"YALAVARA"	48	301	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"YALAVARA"	48	302	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	9	1	"Sericulture owner"	6
+"YALAVARA"	48	303	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"YALAVARA"	48	304	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"YALAVARA"	48	305	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3

@@ -1,0 +1,137 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"BACHAREDDIHALLI"	26	101	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"BACHAREDDIHALLI"	26	102	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	103	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	104	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	105	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	106	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"BACHAREDDIHALLI"	26	107	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	108	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	109	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Small business (shop, etc.)"	1
+"BACHAREDDIHALLI"	26	110	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	111	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	112	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	113	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Rented"	3	2	1	1	"Masonry/construction worker"	12
+"BACHAREDDIHALLI"	26	114	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	115	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	116	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	117	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	118	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	-333	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	120	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	2	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	121	0	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Rented"	3	4	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	125	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	1	"Government services (teacher, etc.)"	8
+"BACHAREDDIHALLI"	26	126	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	127	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	2	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	128	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	1	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	129	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	2	"Masonry/construction worker"	12
+"BACHAREDDIHALLI"	26	130	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	3	"Masonry/construction worker"	12
+"BACHAREDDIHALLI"	26	131	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	132	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	133	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	1	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	134	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"BACHAREDDIHALLI"	26	135	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	1	1	"Pensioner"	17
+"BACHAREDDIHALLI"	26	136	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	137	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	138	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	139	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	140	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	143	0	"SCHEDULED TRIBE"	2	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	145	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	146	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	147	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	148	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	149	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	150	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	151	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	153	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"BACHAREDDIHALLI"	26	154	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	155	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	156	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	157	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	158	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	163	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	164	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	165	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	2	"Artist"	14
+"BACHAREDDIHALLI"	26	166	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	167	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	168	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	169	1	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	170	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	171	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	172	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	173	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	-333	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	174	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	-333	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	175	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	-333	1	2	"Pensioner"	17
+"BACHAREDDIHALLI"	26	176	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	-333	1	2	"Pensioner"	17
+"BACHAREDDIHALLI"	26	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	178	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	4	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	179	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	4	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	180	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	181	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	182	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	183	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	184	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Rented"	3	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	185	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	-333	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	3	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	187	0	"RELIGIOUS MINORITY"	5	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	188	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	189	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	190	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"BACHAREDDIHALLI"	26	191	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	193	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	194	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	2	"OTHERS, SPECIFY"	-333
+"BACHAREDDIHALLI"	26	195	0	"RELIGIOUS MINORITY"	5	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	196	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	197	0	"SCHEDULED TRIBE"	2	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	198	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Pensioner"	17
+"BACHAREDDIHALLI"	26	199	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	202	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	205	0	"RELIGIOUS MINORITY"	5	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	206	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	210	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	2	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	211	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	212	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	213	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	218	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	219	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	220	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	221	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	222	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	223	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	224	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	225	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	227	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	228	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	229	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	230	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	231	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	232	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	233	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"BACHAREDDIHALLI"	26	234	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	235	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"BACHAREDDIHALLI"	26	236	0	"RELIGIOUS MINORITY"	5	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Private services"	9

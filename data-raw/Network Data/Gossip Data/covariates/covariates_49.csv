@@ -1,0 +1,222 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"ANGONDAHALLI"	49	101	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	103	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	104	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	105	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	106	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	107	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	1	"Industrialist"	11
+"ANGONDAHALLI"	49	108	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Housewife"	16
+"ANGONDAHALLI"	49	109	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	2	2	"Industrialist"	11
+"ANGONDAHALLI"	49	110	0	"RELIGIOUS MINORITY"	5	"Christian (Other Than SC Converts)"	502	"Owned"	1	3	2	1	"Private services"	9
+"ANGONDAHALLI"	49	111	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	112	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	113	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"ANGONDAHALLI"	49	114	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Private services"	9
+"ANGONDAHALLI"	49	115	0	"SCHEDULED CASTE"	1	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	116	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	117	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	118	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"ANGONDAHALLI"	49	120	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Private services"	9
+"ANGONDAHALLI"	49	121	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	122	1	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	1	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	123	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	124	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	125	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	126	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	127	0	"GENERAL"	4	"Brahmin"	102	"Do Not Know"	-999	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Pensioner"	17
+"ANGONDAHALLI"	49	129	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	130	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"ANGONDAHALLI"	49	131	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Pensioner"	17
+"ANGONDAHALLI"	49	132	1		-666		-666		-666	-666	-666	-666		-666
+"ANGONDAHALLI"	49	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"ANGONDAHALLI"	49	134	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Industrialist"	11
+"ANGONDAHALLI"	49	136	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	137	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Industrialist"	11
+"ANGONDAHALLI"	49	138	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Industrialist"	11
+"ANGONDAHALLI"	49	139	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Private services"	9
+"ANGONDAHALLI"	49	140	1	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	1	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	141	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	142	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	143	1	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"ANGONDAHALLI"	49	144	1	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	2	"Industrialist"	11
+"ANGONDAHALLI"	49	145	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	146	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	147	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	2	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	148	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	149	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	6	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	150	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	151	1	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	4	1	"Industrialist"	11
+"ANGONDAHALLI"	49	152	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	153	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	154	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	155	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	1	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	156	0	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	1	1	"Pensioner"	17
+"ANGONDAHALLI"	49	157	1	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	4	1	"Industrialist"	11
+"ANGONDAHALLI"	49	158	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	5	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	159	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	5	2	1	"Government services (teacher, etc.)"	8
+"ANGONDAHALLI"	49	160	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	5	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	161	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	162	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	165	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	166	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Rented"	3	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	167	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Rented"	3	2	1	3	"Pensioner"	17
+"ANGONDAHALLI"	49	168	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	1	"OTHERS, SPECIFY"	-333
+"ANGONDAHALLI"	49	169	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	170	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	2	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	171	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	3	"Housewife"	16
+"ANGONDAHALLI"	49	172	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Private services"	9
+"ANGONDAHALLI"	49	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	3	"Pensioner"	17
+"ANGONDAHALLI"	49	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	177	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Masonry/construction worker"	12
+"ANGONDAHALLI"	49	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm land-owner"	2
+"ANGONDAHALLI"	49	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Farm labourer"	3
+"ANGONDAHALLI"	49	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"ANGONDAHALLI"	49	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	3	"Farm labourer"	3
+"ANGONDAHALLI"	49	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm land-owner"	2
+"ANGONDAHALLI"	49	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	3	"Pensioner"	17
+"ANGONDAHALLI"	49	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	192	1	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"ANGONDAHALLI"	49	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"ANGONDAHALLI"	49	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Industrialist"	11
+"ANGONDAHALLI"	49	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	197	1	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	2	"Industrialist"	11
+"ANGONDAHALLI"	49	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	3	"Farm land-owner"	2
+"ANGONDAHALLI"	49	200	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Government services (teacher, etc.)"	8
+"ANGONDAHALLI"	49	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"ANGONDAHALLI"	49	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	216	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Government services (teacher, etc.)"	8
+"ANGONDAHALLI"	49	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"ANGONDAHALLI"	49	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Masonry/construction worker"	12
+"ANGONDAHALLI"	49	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Private services"	9
+"ANGONDAHALLI"	49	223	0	"GENERAL"	4	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Private services"	9
+"ANGONDAHALLI"	49	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	226	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	227	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	229	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-333	1	3	"Farm labourer"	3
+"ANGONDAHALLI"	49	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	236	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	242	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	243	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	244	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	2	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	245	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	246	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	247	0	"OBC"	3	"Adi Karnataka"	201	"Owned"	1	3	5	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"ANGONDAHALLI"	49	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Dairy/cattle rearing"	5
+"ANGONDAHALLI"	49	258	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Sericulture owner"	6
+"ANGONDAHALLI"	49	259	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	260	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	261	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	262	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"ANGONDAHALLI"	49	263	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	264	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	265	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"ANGONDAHALLI"	49	266	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	267	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	268	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	2	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	269	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"ANGONDAHALLI"	49	270	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	271	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	272	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	3	1	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	273	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	3	1	1	"Industrialist"	11
+"ANGONDAHALLI"	49	274	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	275	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	276	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	277	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	278	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	280	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Sericulture owner"	6
+"ANGONDAHALLI"	49	281	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	282	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	283	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	284	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	285	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	286	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	2	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	287	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Pensioner"	17
+"ANGONDAHALLI"	49	289	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	290	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	291	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	2	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	292	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned, but shared"	2	3	1	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	293	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"ANGONDAHALLI"	49	294	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	295	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	296	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Pensioner"	17
+"ANGONDAHALLI"	49	297	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	298	1	"OBC"	3	"Lingayat"	101	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"ANGONDAHALLI"	49	299	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	300	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	301	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	302	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	303	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	305	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	306	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	4	2	1	"Dairy/cattle rearing"	5
+"ANGONDAHALLI"	49	307	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	308	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	4	1	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	309	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	4	2	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	310	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	311	1	"OBC"	3	"Idiga/Ediga"	406	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	312	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	313	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	314	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	315	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"ANGONDAHALLI"	49	316	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm labourer"	3
+"ANGONDAHALLI"	49	317	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	4	3	2	"Farm labourer"	3
+"ANGONDAHALLI"	49	318	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm land-owner"	2
+"ANGONDAHALLI"	49	319	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"ANGONDAHALLI"	49	320	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ANGONDAHALLI"	49	321	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	3	"Farm labourer"	3
+"ANGONDAHALLI"	49	322	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2

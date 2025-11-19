@@ -1,0 +1,189 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"DODDAGURKI"	50	101	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	102	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	103	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	104	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	105	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	106	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DODDAGURKI"	50	107	0	"SCHEDULED CASTE"	1	"Paraiyan/Paraya"	208	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DODDAGURKI"	50	109	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	110	0	"OBC"	3	"Brahmin"	102	"Owned"	1	5	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	111	0	"OBC"	3	"Brahmin"	102	"Owned"	1	5	1	1	"Farm land-owner"	2
+"DODDAGURKI"	50	112	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"DODDAGURKI"	50	113	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	114	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	115	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"DODDAGURKI"	50	116	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	117	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	118	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	119	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"DODDAGURKI"	50	121	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	122	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"DODDAGURKI"	50	123	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Farm labourer"	3
+"DODDAGURKI"	50	124	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	1	2	"Farm labourer"	3
+"DODDAGURKI"	50	125	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	126	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	127	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"DODDAGURKI"	50	128	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	129	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"DODDAGURKI"	50	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	133	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	134	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Industry/factory worker(brick making etc)"	10
+"DODDAGURKI"	50	135	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned, but shared"	2	5	2	2	"Farm land-owner"	2
+"DODDAGURKI"	50	136	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	137	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	138	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	139	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farming(tenancy)"	4
+"DODDAGURKI"	50	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"DODDAGURKI"	50	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	145	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	146	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	2	"Industrialist"	11
+"DODDAGURKI"	50	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	2	"Masonry/construction worker"	12
+"DODDAGURKI"	50	148	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	149	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	150	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	151	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	152	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	153	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	154	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	155	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	158	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	159	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	161	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DODDAGURKI"	50	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"DODDAGURKI"	50	166	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	167	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DODDAGURKI"	50	168	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DODDAGURKI"	50	173	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"DODDAGURKI"	50	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	177	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	178	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DODDAGURKI"	50	179	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DODDAGURKI"	50	180	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DODDAGURKI"	50	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"DODDAGURKI"	50	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	185	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"DODDAGURKI"	50	186	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"DODDAGURKI"	50	187	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	188	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Industry/factory worker(brick making etc)"	10
+"DODDAGURKI"	50	189	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	190	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	191	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	193	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	194	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	198	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	199	0	"OBC"	3	"Lingayat"	101	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm labourer"	3
+"DODDAGURKI"	50	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	202	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	204	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	205	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	3	1	"Industrialist"	11
+"DODDAGURKI"	50	206	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Pensioner"	17
+"DODDAGURKI"	50	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm labourer"	3
+"DODDAGURKI"	50	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	3	"Masonry/construction worker"	12
+"DODDAGURKI"	50	212	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"DODDAGURKI"	50	213	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"DODDAGURKI"	50	214	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	215	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	216	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	219	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	4	1	"Farm labourer"	3
+"DODDAGURKI"	50	220	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	221	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"DODDAGURKI"	50	222	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	223	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	224	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"DODDAGURKI"	50	225	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	226	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DODDAGURKI"	50	227	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Small business (shop, etc.)"	1
+"DODDAGURKI"	50	228	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"DODDAGURKI"	50	229	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	230	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	2	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	232	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	234	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	235	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	237	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	238	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	239	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industrialist"	11
+"DODDAGURKI"	50	240	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Private services"	9
+"DODDAGURKI"	50	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Private services"	9
+"DODDAGURKI"	50	242	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	243	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"DODDAGURKI"	50	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	245	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"DODDAGURKI"	50	246	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	247	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	248	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	249	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	250	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"DODDAGURKI"	50	251	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	252	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	253	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DODDAGURKI"	50	254	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	3	"Farm labourer"	3
+"DODDAGURKI"	50	255	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	256	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	257	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	5	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	258	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	4	1	"Industrialist"	11
+"DODDAGURKI"	50	259	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	260	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"DODDAGURKI"	50	261	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"DODDAGURKI"	50	262	1	"OBC"	3	"Brahmin"	102	"Owned"	1	3	3	1	"Private services"	9
+"DODDAGURKI"	50	263	0	"OBC"	3	"Brahmin"	102	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	264	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	265	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	266	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	267	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"DODDAGURKI"	50	268	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	269	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"DODDAGURKI"	50	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	2	"Farm labourer"	3
+"DODDAGURKI"	50	272	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	273	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	274	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	275	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	276	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	277	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	278	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	279	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	280	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"DODDAGURKI"	50	281	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"DODDAGURKI"	50	282	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DODDAGURKI"	50	283	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DODDAGURKI"	50	284	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"DODDAGURKI"	50	285	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Pensioner"	17
+"DODDAGURKI"	50	286	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	287	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"DODDAGURKI"	50	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DODDAGURKI"	50	289	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DODDAGURKI"	50	290	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	2	1	"Farm land-owner"	2

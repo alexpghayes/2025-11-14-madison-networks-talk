@@ -1,0 +1,200 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"DEVALAPALLI"	64	101	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	102	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	103	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	104	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	105	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	106	0	"OBC"	3	"Hakkipikki"	308	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	107	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"DEVALAPALLI"	64	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	3	"Farm labourer"	3
+"DEVALAPALLI"	64	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	110	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"DEVALAPALLI"	64	111	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	112	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	113	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DEVALAPALLI"	64	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	115	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	116	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	117	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	118	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	119	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DEVALAPALLI"	64	120	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Private services"	9
+"DEVALAPALLI"	64	121	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	122	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	123	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	124	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	125	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	127	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"DEVALAPALLI"	64	130	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"DEVALAPALLI"	64	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"DEVALAPALLI"	64	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Private services"	9
+"DEVALAPALLI"	64	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"DEVALAPALLI"	64	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	137	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"DEVALAPALLI"	64	138	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Private services"	9
+"DEVALAPALLI"	64	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Pensioner"	17
+"DEVALAPALLI"	64	140	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	141	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Leased"	4	5	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	144	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	145	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"DEVALAPALLI"	64	146	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	147	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	148	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"DEVALAPALLI"	64	149	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	150	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	151	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	153	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	154	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	155	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	156	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	158	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	160	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	162	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"DEVALAPALLI"	64	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"DEVALAPALLI"	64	166	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	1	3	"Farm land-owner"	2
+"DEVALAPALLI"	64	167	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	168	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	3	"Farm labourer"	3
+"DEVALAPALLI"	64	169	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	8	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	170	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"DEVALAPALLI"	64	171	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Industry/factory worker(brick making etc)"	10
+"DEVALAPALLI"	64	172	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	173	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	174	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	175	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	176	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	177	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	178	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Industrialist"	11
+"DEVALAPALLI"	64	179	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	180	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	1	2	2	"Farm labourer"	3
+"DEVALAPALLI"	64	181	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	182	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"DEVALAPALLI"	64	183	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	184	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	185	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	186	0	"OBC"	3	"Kumbara"	409	"Owned"	1	5	4	1	"Industrialist"	11
+"DEVALAPALLI"	64	187	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Industry/factory worker(brick making etc)"	10
+"DEVALAPALLI"	64	188	0	"SCHEDULED TRIBE"	2	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm labourer"	3
+"DEVALAPALLI"	64	189	0	"OBC"	3	"Kumbara"	409	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	190	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Industrialist"	11
+"DEVALAPALLI"	64	191	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"DEVALAPALLI"	64	194	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	3	1	"OTHERS, SPECIFY"	-333
+"DEVALAPALLI"	64	195	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"DEVALAPALLI"	64	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"DEVALAPALLI"	64	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"DEVALAPALLI"	64	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Private services"	9
+"DEVALAPALLI"	64	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	200	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"DEVALAPALLI"	64	201	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	202	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	203	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	204	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Industry/factory worker(brick making etc)"	10
+"DEVALAPALLI"	64	206	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Industrialist"	11
+"DEVALAPALLI"	64	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	208	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	209	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"DEVALAPALLI"	64	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	212	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	213	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	214	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	215	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	216	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	217	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"DEVALAPALLI"	64	218	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	219	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	220	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	221	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	222	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	2	1	"Farm labourer"	3
+"DEVALAPALLI"	64	223	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	5	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	224	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	5	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	225	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	2	"Pensioner"	17
+"DEVALAPALLI"	64	226	1	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	227	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Pensioner"	17
+"DEVALAPALLI"	64	228	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	229	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	230	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	232	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"DEVALAPALLI"	64	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	234	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	235	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	236	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	237	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	238	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	239	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	240	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	242	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	243	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Private services"	9
+"DEVALAPALLI"	64	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	246	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	248	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	249	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	250	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	251	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	252	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	253	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	254	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	1	"Farm labourer"	3
+"DEVALAPALLI"	64	255	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	256	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"DEVALAPALLI"	64	257	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	258	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	259	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	260	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	261	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	262	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	263	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	264	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	265	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	266	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	3	2	"OTHERS, SPECIFY"	-333
+"DEVALAPALLI"	64	267	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	1	"Masonry/construction worker"	12
+"DEVALAPALLI"	64	268	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	269	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	270	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	2	"Farm labourer"	3
+"DEVALAPALLI"	64	271	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	3	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	272	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	273	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	274	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	1	"Farm labourer"	3
+"DEVALAPALLI"	64	275	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	3	"Farm labourer"	3
+"DEVALAPALLI"	64	276	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	2	"Farm labourer"	3
+"DEVALAPALLI"	64	277	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	2	"Farm labourer"	3
+"DEVALAPALLI"	64	278	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"DEVALAPALLI"	64	279	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"DEVALAPALLI"	64	280	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	281	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	1	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	282	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	283	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	1	"Industry/factory worker(brick making etc)"	10
+"DEVALAPALLI"	64	284	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	2	"Farm labourer"	3
+"DEVALAPALLI"	64	285	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	2	"Farm labourer"	3
+"DEVALAPALLI"	64	286	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"DEVALAPALLI"	64	287	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"DEVALAPALLI"	64	288	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	1	2	"Pensioner"	17
+"DEVALAPALLI"	64	289	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"DEVALAPALLI"	64	290	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Private services"	9
+"DEVALAPALLI"	64	291	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	292	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DEVALAPALLI"	64	293	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	2	"Farm land-owner"	2
+"DEVALAPALLI"	64	294	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"DEVALAPALLI"	64	295	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"DEVALAPALLI"	64	296	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"DEVALAPALLI"	64	297	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	1	1	1	"Masonry/construction worker"	12
+"DEVALAPALLI"	64	298	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	3	1	"Farm labourer"	3
+"DEVALAPALLI"	64	299	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	1	2	"Farm labourer"	3
+"DEVALAPALLI"	64	300	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	3	2	"Farm labourer"	3

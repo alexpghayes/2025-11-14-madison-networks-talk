@@ -1,0 +1,196 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"DIMBACHAMANAHALLI"	32	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	102	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	104	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	105	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	107	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	108	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	109	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	112	0	"SCHEDULED TRIBE"	2	"Koracha/Korachar/Korasa"	204	"Owned"	1	5	4	2	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	113	1	"SCHEDULED CASTE"	1	"Koracha/Korachar/Korasa"	204	"Owned"	1	5	3	2	"Private services"	9
+"DIMBACHAMANAHALLI"	32	114	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	115	1	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	5	6	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	116	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	2	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	117	0	"SCHEDULED TRIBE"	2	"Koracha/Korachar/Korasa"	204	"Owned"	1	4	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	118	1	"OBC"	3	"Nayaka"	309	"Owned"	1	5	2	1	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	120	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	121	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	122	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	4	1	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	123	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	125	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	21	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	126	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	127	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	4	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	128	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Industry/factory worker(brick making etc)"	10
+"DIMBACHAMANAHALLI"	32	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Private services"	9
+"DIMBACHAMANAHALLI"	32	130	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	131	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	4	4	2	"Private services"	9
+"DIMBACHAMANAHALLI"	32	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	136	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	138	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	4	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	141	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	1	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	142	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	1	1	"Industrialist"	11
+"DIMBACHAMANAHALLI"	32	143	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Industrialist"	11
+"DIMBACHAMANAHALLI"	32	144	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	145	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Industry/factory worker(brick making etc)"	10
+"DIMBACHAMANAHALLI"	32	149	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	150	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	151	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	152	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	153	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	3	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	154	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Small business (shop, etc.)"	1
+"DIMBACHAMANAHALLI"	32	155	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	156	0	"OTHERS, SPECIFY"	-333	"Vaishya/Baniya"	104	"Owned"	1	5	5	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	157	0	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	158	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	159	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	2	1	"Industry/factory worker(brick making etc)"	10
+"DIMBACHAMANAHALLI"	32	160	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	161	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	2	1	"Street vendor/hawker"	13
+"DIMBACHAMANAHALLI"	32	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	5	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	163	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	4	1	"Dairy/cattle rearing"	5
+"DIMBACHAMANAHALLI"	32	164	1	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	5	7	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	165	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	5	1	"Dairy/cattle rearing"	5
+"DIMBACHAMANAHALLI"	32	166	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Dairy/cattle rearing"	5
+"DIMBACHAMANAHALLI"	32	167	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	168	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	169	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	5	3	-999	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	170	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	3	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	171	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	172	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	1	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	173	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	175	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Industry/factory worker(brick making etc)"	10
+"DIMBACHAMANAHALLI"	32	179	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"OTHERS, SPECIFY"	-333	5	1	-999	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	185	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	4	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	2	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	188	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	1	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	191	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	193	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	-999	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	197	0	"GENERAL"	4	"Kammara"	304	"Owned"	1	1	4	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	198	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	3	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	199	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	2	1	"Industrialist"	11
+"DIMBACHAMANAHALLI"	32	200	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned, but shared"	2	1	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	201	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	202	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	203	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	204	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	1	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	206	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	208	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	209	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industrialist"	11
+"DIMBACHAMANAHALLI"	32	210	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	211	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	1	2	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	212	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	2	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	213	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	215	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	216	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	217	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	218	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	2	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	219	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	222	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	223	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Industrialist"	11
+"DIMBACHAMANAHALLI"	32	224	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	3	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	225	0	"SCHEDULED TRIBE"	2	"Naik/Lambani/Banjara"	205	"Owned"	1	4	3	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	226	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	4	3	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	227	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	1	3	1	"Dairy/cattle rearing"	5
+"DIMBACHAMANAHALLI"	32	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"DIMBACHAMANAHALLI"	32	229	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	1	1	"Dairy/cattle rearing"	5
+"DIMBACHAMANAHALLI"	32	230	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	232	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	233	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	234	0	"SCHEDULED CASTE"	1	"Koracha/Korachar/Korasa"	204	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	235	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	4	1	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	236	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	237	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	238	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"DIMBACHAMANAHALLI"	32	239	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	240	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"DIMBACHAMANAHALLI"	32	241	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	1	3	1	"Street vendor/hawker"	13
+"DIMBACHAMANAHALLI"	32	242	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	244	0	"OBC"	3	"Koracha/Korachar/Korasa"	204	"Owned"	1	1	3	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	245	0	"SCHEDULED TRIBE"	2	"Koracha/Korachar/Korasa"	204	"Owned"	1	5	5	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	246	0	"SCHEDULED CASTE"	1	"Korama/Korava"	203	"Owned"	1	3	4	1	"Industrialist"	11
+"DIMBACHAMANAHALLI"	32	247	0	"SCHEDULED TRIBE"	2	"Koracha/Korachar/Korasa"	204	"Owned"	1	3	2	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	248	0	"OBC"	3	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	1	2	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	249	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	250	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	1	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Domestic help/cook/casual"	15
+"DIMBACHAMANAHALLI"	32	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	5	2	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	257	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	1	1	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	261	0	"GENERAL"	4	"Madiga/Madar"	207	"Owned"	1	5	2	2	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	262	0	"SCHEDULED TRIBE"	2	"Adi Karnataka"	201	"Owned"	1	5	4	1	"OTHERS, SPECIFY"	-333
+"DIMBACHAMANAHALLI"	32	263	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	2	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	264	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"DIMBACHAMANAHALLI"	32	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	268	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Industrialist"	11
+"DIMBACHAMANAHALLI"	32	270	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	271	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	3	2	3	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	272	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	2	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	273	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	4	1	2	"Private services"	9
+"DIMBACHAMANAHALLI"	32	274	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	5	3	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	275	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	276	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	277	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	278	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	279	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	280	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	281	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	282	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"DIMBACHAMANAHALLI"	32	283	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Private services"	9
+"DIMBACHAMANAHALLI"	32	284	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	285	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	286	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	287	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	288	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	289	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"DIMBACHAMANAHALLI"	32	290	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"DIMBACHAMANAHALLI"	32	291	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	4	2	1	"Private services"	9
+"DIMBACHAMANAHALLI"	32	292	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	293	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIMBACHAMANAHALLI"	32	295	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	296	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	297	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIMBACHAMANAHALLI"	32	298	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2

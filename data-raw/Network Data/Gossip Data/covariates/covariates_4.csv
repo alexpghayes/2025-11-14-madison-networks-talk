@@ -1,0 +1,209 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"ITHANDAHALLI"	4	101	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	102	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	103	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	105	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	2	"Masonry/construction worker"	12
+"ITHANDAHALLI"	4	106	1	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	1	2	"Government services (teacher, etc.)"	8
+"ITHANDAHALLI"	4	107	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"ITHANDAHALLI"	4	108	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"ITHANDAHALLI"	4	109	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	110	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	1	3	"Farm labourer"	3
+"ITHANDAHALLI"	4	111	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	112	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	113	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	114	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	115	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	2	"Pensioner"	17
+"ITHANDAHALLI"	4	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	117	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	118	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"OTHERS, SPECIFY"	-333	1	2	1	"Industrialist"	11
+"ITHANDAHALLI"	4	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Masonry/construction worker"	12
+"ITHANDAHALLI"	4	120	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	4	2	"Farm land-owner"	2
+"ITHANDAHALLI"	4	121	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Domestic help/cook/casual"	15
+"ITHANDAHALLI"	4	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	132	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	135	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Private services"	9
+"ITHANDAHALLI"	4	136	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	137	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"ITHANDAHALLI"	4	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	139	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Dairy/cattle rearing"	5
+"ITHANDAHALLI"	4	140	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	4	2	1	"Pensioner"	17
+"ITHANDAHALLI"	4	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	142	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	143	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	144	1		-666		-666		-666	-666	-666	-666		-666
+"ITHANDAHALLI"	4	145	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"ITHANDAHALLI"	4	146	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	4	3	1	"Industrialist"	11
+"ITHANDAHALLI"	4	147	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	2	2	"OTHERS, SPECIFY"	-333
+"ITHANDAHALLI"	4	148	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	7	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	149	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"ITHANDAHALLI"	4	150	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	151	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	152	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Industry/factory worker(brick making etc)"	10
+"ITHANDAHALLI"	4	153	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	154	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	155	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	156	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	162	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	163	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	164	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	166	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	169	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"ITHANDAHALLI"	4	170	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	171	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	173	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	174	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	175	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	178	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	2	"Farm land-owner"	2
+"ITHANDAHALLI"	4	179	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Pensioner"	17
+"ITHANDAHALLI"	4	180	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	4	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	182	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"ITHANDAHALLI"	4	183	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	184	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	185	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	186	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	187	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"ITHANDAHALLI"	4	188	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Street vendor/hawker"	13
+"ITHANDAHALLI"	4	189	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"ITHANDAHALLI"	4	190	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	3	1	"Masonry/construction worker"	12
+"ITHANDAHALLI"	4	191	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	2	1	"Pensioner"	17
+"ITHANDAHALLI"	4	192	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"ITHANDAHALLI"	4	193	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	194	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	3	1	"Industrialist"	11
+"ITHANDAHALLI"	4	195	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	2	2	"Industrialist"	11
+"ITHANDAHALLI"	4	196	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	197	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	198	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	2	2	1	"Industrialist"	11
+"ITHANDAHALLI"	4	199	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	200	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	201	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	203	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	1	1	"OTHERS, SPECIFY"	-333
+"ITHANDAHALLI"	4	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	206	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	207	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Industry/factory worker(brick making etc)"	10
+"ITHANDAHALLI"	4	208	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	213	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Pensioner"	17
+"ITHANDAHALLI"	4	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Private services"	9
+"ITHANDAHALLI"	4	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	218	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"ITHANDAHALLI"	4	219	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Masonry/construction worker"	12
+"ITHANDAHALLI"	4	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Farm labourer"	3
+"ITHANDAHALLI"	4	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"ITHANDAHALLI"	4	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	239	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Pensioner"	17
+"ITHANDAHALLI"	4	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"ITHANDAHALLI"	4	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	245	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	246	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Pensioner"	17
+"ITHANDAHALLI"	4	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"OTHERS, SPECIFY"	-333	2	1	2	"Industrialist"	11
+"ITHANDAHALLI"	4	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Government services (teacher, etc.)"	8
+"ITHANDAHALLI"	4	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	4	1	"Small business (shop, etc.)"	1
+"ITHANDAHALLI"	4	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	2	1	"OTHERS, SPECIFY"	-333
+"ITHANDAHALLI"	4	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Farm land-owner"	2
+"ITHANDAHALLI"	4	266	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	268	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	270	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"OTHERS, SPECIFY"	-333
+"ITHANDAHALLI"	4	271	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	272	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	274	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	275	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	276	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm land-owner"	2
+"ITHANDAHALLI"	4	277	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	278	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	279	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	280	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"ITHANDAHALLI"	4	281	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	282	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	283	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	284	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	285	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	286	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Industrialist"	11
+"ITHANDAHALLI"	4	287	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	288	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	289	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	290	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	291	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	292	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	293	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	294	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	295	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Industrialist"	11
+"ITHANDAHALLI"	4	296	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	297	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	298	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	2	"Farm land-owner"	2
+"ITHANDAHALLI"	4	299	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	4	2	"Industrialist"	11
+"ITHANDAHALLI"	4	300	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	301	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	1	2	"Farm labourer"	3
+"ITHANDAHALLI"	4	302	0	"OBC"	3	"Lingayat"	101	"Owned"	1	2	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	303	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	4	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	304	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	305	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	306	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	307	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	308	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm land-owner"	2
+"ITHANDAHALLI"	4	309	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"ITHANDAHALLI"	4	310	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"ITHANDAHALLI"	4	311	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3

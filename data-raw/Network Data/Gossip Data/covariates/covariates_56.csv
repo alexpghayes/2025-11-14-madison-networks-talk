@@ -1,0 +1,209 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"NAGAVARA"	56	102	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"NAGAVARA"	56	103	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Industrialist"	11
+"NAGAVARA"	56	104	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Farm labourer"	3
+"NAGAVARA"	56	105	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	106	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	7	1	"Farm land-owner"	2
+"NAGAVARA"	56	108	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	1	1	"Farm labourer"	3
+"NAGAVARA"	56	109	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	2	3	2	"Farm labourer"	3
+"NAGAVARA"	56	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	111	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	3	"Farm labourer"	3
+"NAGAVARA"	56	112	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Farm labourer"	3
+"NAGAVARA"	56	113	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	115	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm labourer"	3
+"NAGAVARA"	56	116	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"NAGAVARA"	56	117	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	5	1	"Dairy/cattle rearing"	5
+"NAGAVARA"	56	118	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	119	0	"SCHEDULED TRIBE"	2	"Holaya/Holer"	209	"Owned"	1	3	2	1	"Pensioner"	17
+"NAGAVARA"	56	120	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	121	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Industrialist"	11
+"NAGAVARA"	56	122	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	123	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	124	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	8	2	"Government services (teacher, etc.)"	8
+"NAGAVARA"	56	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"NAGAVARA"	56	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"NAGAVARA"	56	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NAGAVARA"	56	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NAGAVARA"	56	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NAGAVARA"	56	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"NAGAVARA"	56	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"NAGAVARA"	56	140	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	6	1	"Farm land-owner"	2
+"NAGAVARA"	56	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Artist"	14
+"NAGAVARA"	56	142	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	143	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NAGAVARA"	56	144	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NAGAVARA"	56	145	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	146	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	-333	1	3	"Farm labourer"	3
+"NAGAVARA"	56	147	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"NAGAVARA"	56	148	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"NAGAVARA"	56	149	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"NAGAVARA"	56	150	1		-666		-666		-666	-666	-666	-666		-666
+"NAGAVARA"	56	151	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"NAGAVARA"	56	153	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"NAGAVARA"	56	155	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	156	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"NAGAVARA"	56	157	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"NAGAVARA"	56	158	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"NAGAVARA"	56	159	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	5	1	"Domestic help/cook/casual"	15
+"NAGAVARA"	56	160	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"NAGAVARA"	56	161	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"NAGAVARA"	56	162	1	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	4	1	"Industrialist"	11
+"NAGAVARA"	56	163	0	"OBC"	3	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"NAGAVARA"	56	164	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	5	1	"Farm labourer"	3
+"NAGAVARA"	56	165	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	1	2	"Farm labourer"	3
+"NAGAVARA"	56	166	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	4	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"NAGAVARA"	56	168	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	169	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"NAGAVARA"	56	170	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"NAGAVARA"	56	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	172	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	173	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	5	2	2	"Farm labourer"	3
+"NAGAVARA"	56	174	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	175	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	176	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"NAGAVARA"	56	177	0	"GENERAL"	4	"Kuruba"	404	"Owned"	1	1	1	3	"Pensioner"	17
+"NAGAVARA"	56	179	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	180	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	3	"Farm labourer"	3
+"NAGAVARA"	56	181	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	2	"Farm labourer"	3
+"NAGAVARA"	56	182	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	183	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"NAGAVARA"	56	184	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"NAGAVARA"	56	185	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	186	1		-666		-666		-666	-666	-666	-666		-666
+"NAGAVARA"	56	187	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	3	4	1	"Farm labourer"	3
+"NAGAVARA"	56	188	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm labourer"	3
+"NAGAVARA"	56	189	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	190	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	191	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	192	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	8	1	"Farm land-owner"	2
+"NAGAVARA"	56	193	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	194	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"NAGAVARA"	56	195	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	196	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	198	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"OTHERS, SPECIFY"	-333	5	4	3	"Farm land-owner"	2
+"NAGAVARA"	56	199	0	"OBC"	3	"Gange Matastaru"	412	"Owned"	1	4	3	1	"Farm labourer"	3
+"NAGAVARA"	56	200	1	"OBC"	3	"Gange Matastaru"	412	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"NAGAVARA"	56	201	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	202	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	203	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	1	3	"Housewife"	16
+"NAGAVARA"	56	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Farm labourer"	3
+"NAGAVARA"	56	206	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Private services"	9
+"NAGAVARA"	56	208	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	209	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Farm labourer"	3
+"NAGAVARA"	56	210	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	2	"Farm land-owner"	2
+"NAGAVARA"	56	211	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	3	2	"Farm labourer"	3
+"NAGAVARA"	56	212	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	213	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	214	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Pensioner"	17
+"NAGAVARA"	56	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	216	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"NAGAVARA"	56	217	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Industrialist"	11
+"NAGAVARA"	56	218	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	1	3	"Pensioner"	17
+"NAGAVARA"	56	219	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	2	"Farm land-owner"	2
+"NAGAVARA"	56	220	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	221	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"NAGAVARA"	56	222	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	223	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	224	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Industrialist"	11
+"NAGAVARA"	56	225	0	"OBC"	3	"Lingayat"	101	"Owned"	1	5	3	1	"Farm labourer"	3
+"NAGAVARA"	56	226	0	"OBC"	3	"Lingayat"	101	"Owned"	1	5	3	1	"Farm labourer"	3
+"NAGAVARA"	56	227	0	"OBC"	3	"Lingayat"	101	"Owned"	1	4	3	1	"Farm labourer"	3
+"NAGAVARA"	56	228	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	1	1	"Dairy/cattle rearing"	5
+"NAGAVARA"	56	229	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"NAGAVARA"	56	230	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	231	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	232	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	5	1	"Farm labourer"	3
+"NAGAVARA"	56	236	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	237	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	3	1	"Small business (shop, etc.)"	1
+"NAGAVARA"	56	238	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	1	1	"OTHERS, SPECIFY"	-333
+"NAGAVARA"	56	239	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Housewife"	16
+"NAGAVARA"	56	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	241	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	242	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Private services"	9
+"NAGAVARA"	56	243	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	3	1	"Small business (shop, etc.)"	1
+"NAGAVARA"	56	244	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	245	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm labourer"	3
+"NAGAVARA"	56	246	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm labourer"	3
+"NAGAVARA"	56	247	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	1	"Farm labourer"	3
+"NAGAVARA"	56	248	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"NAGAVARA"	56	249	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	2	1	"Farm labourer"	3
+"NAGAVARA"	56	250	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Private services"	9
+"NAGAVARA"	56	252	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	253	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Industrialist"	11
+"NAGAVARA"	56	254	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	255	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	5	6	1	"Government services (teacher, etc.)"	8
+"NAGAVARA"	56	256	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	257	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	258	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	259	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	260	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	2	3	1	"Private services"	9
+"NAGAVARA"	56	261	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	262	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	263	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Housewife"	16
+"NAGAVARA"	56	264	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"NAGAVARA"	56	265	0	"GENERAL"	4	"Agasa/Madivala"	408	"Rented"	3	3	3	2	"Farm labourer"	3
+"NAGAVARA"	56	266	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Industry/factory worker(brick making etc)"	10
+"NAGAVARA"	56	267	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm land-owner"	2
+"NAGAVARA"	56	268	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	5	1	"Industrialist"	11
+"NAGAVARA"	56	269	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	4	1	"Farm labourer"	3
+"NAGAVARA"	56	270	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	271	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	272	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Housewife"	16
+"NAGAVARA"	56	273	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	274	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	275	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	276	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Farm land-owner"	2
+"NAGAVARA"	56	277	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"NAGAVARA"	56	278	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Private services"	9
+"NAGAVARA"	56	279	0	"OBC"	3	"Vaishya/Baniya"	104	"Owned"	1	5	3	1	"Farm land-owner"	2
+"NAGAVARA"	56	280	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	2	1	2	"Housewife"	16
+"NAGAVARA"	56	281	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm labourer"	3
+"NAGAVARA"	56	282	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	283	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	1	"Farm labourer"	3
+"NAGAVARA"	56	284	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"OTHERS, SPECIFY"	-333	3	1	3	"Pensioner"	17
+"NAGAVARA"	56	285	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	286	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Rented"	3	1	3	2	"Industrialist"	11
+"NAGAVARA"	56	287	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	2	2	1	"OTHERS, SPECIFY"	-333
+"NAGAVARA"	56	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"NAGAVARA"	56	289	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	5	3	1	"Farm labourer"	3
+"NAGAVARA"	56	290	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"NAGAVARA"	56	291	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	1	2	"Pensioner"	17
+"NAGAVARA"	56	292	0	"GENERAL"	4	"Shetty/Setty/Chetty"	410	"Owned"	1	5	6	1	"Industrialist"	11
+"NAGAVARA"	56	293	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"NAGAVARA"	56	294	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	1	1	"Pensioner"	17
+"NAGAVARA"	56	295	0	"GENERAL"	4	"Lingayat"	101	"Rented"	3	3	1	3	"Farm labourer"	3
+"NAGAVARA"	56	296	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm labourer"	3
+"NAGAVARA"	56	297	0	"GENERAL"	4	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	4	2	2	"Private services"	9
+"NAGAVARA"	56	298	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm land-owner"	2
+"NAGAVARA"	56	299	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"NAGAVARA"	56	300	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"NAGAVARA"	56	301	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Farm land-owner"	2
+"NAGAVARA"	56	302	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	303	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	304	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	4	1	"Farm land-owner"	2
+"NAGAVARA"	56	305	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Industrialist"	11
+"NAGAVARA"	56	306	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"NAGAVARA"	56	307	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"NAGAVARA"	56	308	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"NAGAVARA"	56	309	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	3	1	"Private services"	9
+"NAGAVARA"	56	310	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	5	3	1	"Farm labourer"	3
+"NAGAVARA"	56	311	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Dairy/cattle rearing"	5
+"NAGAVARA"	56	312	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm labourer"	3
+"NAGAVARA"	56	313	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Pensioner"	17
+"NAGAVARA"	56	314	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	1	1	"OTHERS, SPECIFY"	-333
+"NAGAVARA"	56	315	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Pensioner"	17
+"NAGAVARA"	56	316	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"NAGAVARA"	56	317	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	6	1	"Farm land-owner"	2

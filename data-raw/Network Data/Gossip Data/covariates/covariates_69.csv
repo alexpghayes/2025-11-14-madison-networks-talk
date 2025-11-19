@@ -1,0 +1,165 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"MOGILAHALLI"	69	101	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	103	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Pensioner"	17
+"MOGILAHALLI"	69	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	107	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"MOGILAHALLI"	69	108	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Private services"	9
+"MOGILAHALLI"	69	109	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	2	1	"Private services"	9
+"MOGILAHALLI"	69	110	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	3	"Dairy/cattle rearing"	5
+"MOGILAHALLI"	69	111	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	112	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	113	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	114	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"MOGILAHALLI"	69	115	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	1	1	"Farm labourer"	3
+"MOGILAHALLI"	69	116	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	117	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	118	1	"SCHEDULED CASTE"	1	"Yadava/Golla/Gopala"	405	"Owned"	1	3	6	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"MOGILAHALLI"	69	120	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	1	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	121	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	1	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	123	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	1	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned, but shared"	2	1	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	126	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	127	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	8	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	128	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOGILAHALLI"	69	129	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	3	"Farm labourer"	3
+"MOGILAHALLI"	69	130	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	1	1	"Farm labourer"	3
+"MOGILAHALLI"	69	131	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	132	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Pensioner"	17
+"MOGILAHALLI"	69	133	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	134	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOGILAHALLI"	69	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	138	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	139	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"MOGILAHALLI"	69	140	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	141	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	142	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm labourer"	3
+"MOGILAHALLI"	69	143	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	144	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	145	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	146	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	147	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	148	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	6	1	"Private services"	9
+"MOGILAHALLI"	69	149	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	150	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	151	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	152	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"MOGILAHALLI"	69	153	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	2	3	"Farm labourer"	3
+"MOGILAHALLI"	69	154	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm land-owner"	2
+"MOGILAHALLI"	69	155	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	156	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	157	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	158	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	159	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	160	0	"SCHEDULED CASTE"	1	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	162	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Dairy/cattle rearing"	5
+"MOGILAHALLI"	69	163	0	"OBC"	3	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"MOGILAHALLI"	69	164	0	"RELIGIOUS MINORITY"	5	"Koracha/Korachar/Korasa"	204	"Owned"	1	1	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	165	0	"SCHEDULED CASTE"	1	"Koracha/Korachar/Korasa"	204	"Rented"	3	3	2	1	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	166	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	167	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	168	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	169	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm land-owner"	2
+"MOGILAHALLI"	69	170	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	171	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	172	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	173	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	174	0	"GENERAL"	4	"Adi Dravida"	202	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	175	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	4	2	2	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	177	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	178	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	179	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	180	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	1	1	"Farm labourer"	3
+"MOGILAHALLI"	69	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"MOGILAHALLI"	69	182	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	183	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOGILAHALLI"	69	184	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	4	1	2	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	185	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	186	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Government services (teacher, etc.)"	8
+"MOGILAHALLI"	69	189	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	1	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	190	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Pensioner"	17
+"MOGILAHALLI"	69	191	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Private services"	9
+"MOGILAHALLI"	69	192	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"MOGILAHALLI"	69	195	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	196	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	198	0	"OBC"	3	"Kuruba"	404	"Owned"	1	3	5	1	"Farm labourer"	3
+"MOGILAHALLI"	69	199	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	202	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	203	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	204	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	205	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	206	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	207	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	208	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"MOGILAHALLI"	69	209	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	210	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	212	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	213	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	214	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	215	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	216	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"MOGILAHALLI"	69	218	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Industrialist"	11
+"MOGILAHALLI"	69	219	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	220	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	222	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"MOGILAHALLI"	69	223	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	2	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	224	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	225	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	2	"Farm land-owner"	2
+"MOGILAHALLI"	69	226	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	227	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	228	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	229	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	230	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	232	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	234	0	"OBC"	3	"Yadava/Golla/Gopala"	405	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	235	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	236	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	238	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	239	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	240	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	4	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	241	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	243	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	244	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	245	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	246	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	1	3	"Farm labourer"	3
+"MOGILAHALLI"	69	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"MOGILAHALLI"	69	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"MOGILAHALLI"	69	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Farm labourer"	3
+"MOGILAHALLI"	69	252	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	253	0	"SCHEDULED CASTE"	1	"Koracha/Korachar/Korasa"	204	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	254	0	"SCHEDULED CASTE"	1	"Koracha/Korachar/Korasa"	204	"Owned"	1	3	3	1	"Farm land-owner"	2
+"MOGILAHALLI"	69	255	0	"SCHEDULED CASTE"	1	"Koracha/Korachar/Korasa"	204	"Owned"	1	4	1	1	"Masonry/construction worker"	12
+"MOGILAHALLI"	69	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOGILAHALLI"	69	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"MOGILAHALLI"	69	258	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	259	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"MOGILAHALLI"	69	260	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	2	2	"Farm labourer"	3
+"MOGILAHALLI"	69	261	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	3	1	1	"Farm labourer"	3
+"MOGILAHALLI"	69	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"MOGILAHALLI"	69	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"MOGILAHALLI"	69	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3

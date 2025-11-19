@@ -1,0 +1,203 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"DIGURU"	11	101	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIGURU"	11	102	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned, but shared"	2	3	2	1	"Farm labourer"	3
+"DIGURU"	11	103	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Pensioner"	17
+"DIGURU"	11	104	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	105	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	106	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	107	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	108	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	110	0	"SCHEDULED TRIBE"	2	"Naidu/Baliga/Balajiga"	402	"Rented"	3	4	2	3	"Farm labourer"	3
+"DIGURU"	11	111	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	112	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	113	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	114	0	"OBC"	3	"Agasa/Madivala"	408	"Rented"	3	3	2	1	"Farm labourer"	3
+"DIGURU"	11	115	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	116	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	117	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	118	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	119	0	"SCHEDULED TRIBE"	2	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"DIGURU"	11	120	0	"SCHEDULED TRIBE"	2	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	121	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	122	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	123	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	124	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Industrialist"	11
+"DIGURU"	11	125	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	126	0	"OBC"	3	"Agasa/Madivala"	408	"Rented"	3	3	3	1	"Farm labourer"	3
+"DIGURU"	11	127	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	128	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	131	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	4	1	"Industrialist"	11
+"DIGURU"	11	132	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIGURU"	11	133	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	2	"Farm labourer"	3
+"DIGURU"	11	134	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	135	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	136	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	137	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	1	"Farm labourer"	3
+"DIGURU"	11	138	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Pensioner"	17
+"DIGURU"	11	139	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	1	"Pensioner"	17
+"DIGURU"	11	140	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	141	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"DIGURU"	11	142	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIGURU"	11	143	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"DIGURU"	11	144	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	145	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	1	"Industrialist"	11
+"DIGURU"	11	146	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	1	"Industrialist"	11
+"DIGURU"	11	147	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	6	1	"Industrialist"	11
+"DIGURU"	11	148	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	149	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"DIGURU"	11	150	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	151	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"DIGURU"	11	152	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	153	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	154	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	155	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIGURU"	11	156	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Industrialist"	11
+"DIGURU"	11	157	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	158	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	159	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	160	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Industrialist"	11
+"DIGURU"	11	161	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	162	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	163	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	164	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Farm land-owner"	2
+"DIGURU"	11	165	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	4	1	"Farm land-owner"	2
+"DIGURU"	11	166	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIGURU"	11	167	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Industrialist"	11
+"DIGURU"	11	168	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIGURU"	11	169	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	170	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIGURU"	11	171	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"DIGURU"	11	173	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"DIGURU"	11	174	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm labourer"	3
+"DIGURU"	11	175	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	5	1	"Farm land-owner"	2
+"DIGURU"	11	176	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	177	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	1	4	1	"Farm land-owner"	2
+"DIGURU"	11	178	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Industrialist"	11
+"DIGURU"	11	179	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm land-owner"	2
+"DIGURU"	11	180	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	182	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	6	1	"Farm land-owner"	2
+"DIGURU"	11	183	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Masonry/construction worker"	12
+"DIGURU"	11	184	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	185	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	1	"Farm labourer"	3
+"DIGURU"	11	186	1	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	6	1	"Farm land-owner"	2
+"DIGURU"	11	187	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	188	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	189	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	190	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	191	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	192	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	193	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	195	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	196	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"DIGURU"	11	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"DIGURU"	11	198	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"DIGURU"	11	199	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"DIGURU"	11	200	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"DIGURU"	11	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	217	2	"Farm labourer"	3
+"DIGURU"	11	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	221	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"DIGURU"	11	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm labourer"	3
+"DIGURU"	11	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"DIGURU"	11	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"DIGURU"	11	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"DIGURU"	11	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	2	"Pensioner"	17
+"DIGURU"	11	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"DIGURU"	11	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	236	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	237	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"DIGURU"	11	238	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"DIGURU"	11	239	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	240	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Government services (teacher, etc.)"	8
+"DIGURU"	11	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	243	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	244	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	245	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	246	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"DIGURU"	11	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	2	"Farm labourer"	3
+"DIGURU"	11	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned, but shared"	2	2	3	2	"Farm labourer"	3
+"DIGURU"	11	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	253	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	2	3	1	"Farm labourer"	3
+"DIGURU"	11	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	1	"Farm labourer"	3
+"DIGURU"	11	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	-999	1	-999	"Farm labourer"	3
+"DIGURU"	11	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"DIGURU"	11	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"DIGURU"	11	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	266	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	267	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"DIGURU"	11	268	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	-999	1	-999	"Farm labourer"	3
+"DIGURU"	11	269	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"DIGURU"	11	270	0	"Do Not Know"	-999		-666	"Do Not Know"	-999	-999	1	-999	"Do Not Know"	-999
+"DIGURU"	11	271	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"DIGURU"	11	272	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	273	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Industrialist"	11
+"DIGURU"	11	274	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	275	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Industrialist"	11
+"DIGURU"	11	276	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	277	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	-999	1	-999	"Farm labourer"	3
+"DIGURU"	11	278	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	-999	1	-999	"Farm labourer"	3
+"DIGURU"	11	279	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIGURU"	11	280	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"DIGURU"	11	281	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	2	"Farm labourer"	3
+"DIGURU"	11	282	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Rented"	3	3	2	2	"Farm labourer"	3
+"DIGURU"	11	283	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	284	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	285	0	"OBC"	3	"Agasa/Madivala"	408	"Rented"	3	3	3	1	"Farm labourer"	3
+"DIGURU"	11	286	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	287	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	289	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	290	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	291	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	292	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIGURU"	11	293	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Industrialist"	11
+"DIGURU"	11	294	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	3	1	"Farm land-owner"	2
+"DIGURU"	11	295	0	"OBC"	3	"Agasa/Madivala"	408	"Owned, but shared"	2	5	3	1	"Farm labourer"	3
+"DIGURU"	11	296	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	297	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Industrialist"	11
+"DIGURU"	11	298	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Industrialist"	11
+"DIGURU"	11	299	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"DIGURU"	11	300	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"DIGURU"	11	301	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"DIGURU"	11	302	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Sericulture owner"	6
+"DIGURU"	11	303	0	"Do Not Know"	-999		-666	"Do Not Know"	-999	-999	1	-999	"Do Not Know"	-999

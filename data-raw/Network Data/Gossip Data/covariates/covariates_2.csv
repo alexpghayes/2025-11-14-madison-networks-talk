@@ -1,0 +1,143 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"CHIKKAHOSAHALLI"	2	101	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	3	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	102	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	103	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	106	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	2	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	111	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	112	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"CHIKKAHOSAHALLI"	2	113	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	114	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Sericulture owner"	6
+"CHIKKAHOSAHALLI"	2	115	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	116	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Sericulture owner"	6
+"CHIKKAHOSAHALLI"	2	117	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	118	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	119	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	120	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	123	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	2	2	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	127	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	2	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	128	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Housewife"	16
+"CHIKKAHOSAHALLI"	2	129	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	130	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	131	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	140	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Sericulture owner"	6
+"CHIKKAHOSAHALLI"	2	141	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	142	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	144	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	146	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	148	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	149	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	150	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	151	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	152	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	153	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	154	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	155	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	156	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	157	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	158	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	159	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	160	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	161	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	162	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	165	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	166	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	167	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	169	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Private services"	9
+"CHIKKAHOSAHALLI"	2	170	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	171	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	172	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Private services"	9
+"CHIKKAHOSAHALLI"	2	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	175	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	176	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	1	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	177	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	178	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	179	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	180	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	181	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	182	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	183	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	184	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	185	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	186	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	187	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	188	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	189	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"CHIKKAHOSAHALLI"	2	191	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Masonry/construction worker"	12
+"CHIKKAHOSAHALLI"	2	192	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned, but shared"	2	4	2	1	"Private services"	9
+"CHIKKAHOSAHALLI"	2	193	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	194	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	196	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	197	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	198	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	199	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	200	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Rented"	3	1	2	2	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	201	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"CHIKKAHOSAHALLI"	2	202	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"CHIKKAHOSAHALLI"	2	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"CHIKKAHOSAHALLI"	2	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	207	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	208	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	209	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	211	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"CHIKKAHOSAHALLI"	2	212	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	213	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	214	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	217	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	224	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"CHIKKAHOSAHALLI"	2	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	226	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	229	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"CHIKKAHOSAHALLI"	2	230	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	231	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	232	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	5	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	233	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	234	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	237	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	3	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	238	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	239	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	240	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned, but shared"	2	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	241	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	242	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	243	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	244	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	245	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	246	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	1	1	"Farm labourer"	3
+"CHIKKAHOSAHALLI"	2	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"CHIKKAHOSAHALLI"	2	248	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2

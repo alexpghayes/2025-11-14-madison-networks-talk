@@ -1,0 +1,253 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KOTAGAL"	18	101	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	102	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Pensioner"	17
+"KOTAGAL"	18	103	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	104	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	1	2	"Farm labourer"	3
+"KOTAGAL"	18	105	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	106	0	"SCHEDULED CASTE"	1	"Sholigaru"	305	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	107	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	108	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	109	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	4	2	"Farm labourer"	3
+"KOTAGAL"	18	110	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	111	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	112	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	113	1	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	114	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	115	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	116	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	117	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	118	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	119	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	120	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	1	1	"Pensioner"	17
+"KOTAGAL"	18	121	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	122	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"KOTAGAL"	18	123	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	124	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	125	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	3	"Pensioner"	17
+"KOTAGAL"	18	126	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	127	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Rented"	3	3	1	1	"Farm labourer"	3
+"KOTAGAL"	18	128	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOTAGAL"	18	129	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Domestic help/cook/casual"	15
+"KOTAGAL"	18	130	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	131	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	132	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	133	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	134	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	135	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	4	1	"Farm labourer"	3
+"KOTAGAL"	18	136	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	1	1	"Pensioner"	17
+"KOTAGAL"	18	137	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOTAGAL"	18	138	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	139	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	140	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	141	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	142	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	143	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	144	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	145	1	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	4	1	"Sericulture owner"	6
+"KOTAGAL"	18	146	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	147	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	148	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	149	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	150	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	151	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	152	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	153	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	154	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	155	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	156	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	1	2	"Pensioner"	17
+"KOTAGAL"	18	157	1	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	158	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOTAGAL"	18	159	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	160	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	161	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	162	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KOTAGAL"	18	163	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KOTAGAL"	18	164	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	165	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	166	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	167	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	168	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	170	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"KOTAGAL"	18	171	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	172	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	1	1	"Farm land-owner"	2
+"KOTAGAL"	18	173	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOTAGAL"	18	174	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	175	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	176	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KOTAGAL"	18	177	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"KOTAGAL"	18	178	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	179	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	180	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	1	"Farm labourer"	3
+"KOTAGAL"	18	181	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	182	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	3	"Farm labourer"	3
+"KOTAGAL"	18	183	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	184	1	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	2	"Private services"	9
+"KOTAGAL"	18	185	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"KOTAGAL"	18	186	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	187	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	188	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"KOTAGAL"	18	189	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	190	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KOTAGAL"	18	191	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	192	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Pensioner"	17
+"KOTAGAL"	18	193	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	194	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	195	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	196	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	197	1	"OBC"	3	"Lingayat"	101	"Rented"	3	3	2	1	"Government services (teacher, etc.)"	8
+"KOTAGAL"	18	198	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Industrialist"	11
+"KOTAGAL"	18	199	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	1	1	"Masonry/construction worker"	12
+"KOTAGAL"	18	200	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	201	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	202	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	1	1	"Pensioner"	17
+"KOTAGAL"	18	203	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	1	2	"Farm labourer"	3
+"KOTAGAL"	18	204	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KOTAGAL"	18	205	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	206	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	207	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	208	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	209	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	210	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"KOTAGAL"	18	211	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	212	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	213	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	214	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Pensioner"	17
+"KOTAGAL"	18	216	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	217	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KOTAGAL"	18	218	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	219	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	220	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	221	0	"OBC"	3	"Agasa/Madivala"	408	"Rented"	3	3	2	1	"Government services (teacher, etc.)"	8
+"KOTAGAL"	18	222	0	"OBC"	3	"Kumbara"	409	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	223	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	224	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOTAGAL"	18	225	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	226	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	227	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	228	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	229	0	"GENERAL"	4	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	230	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	231	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	232	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Private services"	9
+"KOTAGAL"	18	233	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	2	"Farm labourer"	3
+"KOTAGAL"	18	234	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	3	1	"Pensioner"	17
+"KOTAGAL"	18	235	1	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"KOTAGAL"	18	236	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Industrialist"	11
+"KOTAGAL"	18	237	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"KOTAGAL"	18	238	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	239	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	240	0	"OBC"	3	"Brahmin"	102	"Owned"	1	3	2	1	"Private services"	9
+"KOTAGAL"	18	241	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Private services"	9
+"KOTAGAL"	18	242	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	2	"Dairy/cattle rearing"	5
+"KOTAGAL"	18	243	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	244	0	"OBC"	3	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	245	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	246	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	247	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KOTAGAL"	18	248	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KOTAGAL"	18	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	251	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	252	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KOTAGAL"	18	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Pensioner"	17
+"KOTAGAL"	18	256	0	"SCHEDULED TRIBE"	2	"Madiga/Madar"	207	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	257	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	2	"Sericulture owner"	6
+"KOTAGAL"	18	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOTAGAL"	18	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Domestic help/cook/casual"	15
+"KOTAGAL"	18	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KOTAGAL"	18	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	264	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	266	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	4	1	"Farm labourer"	3
+"KOTAGAL"	18	267	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	4	2	"Dairy/cattle rearing"	5
+"KOTAGAL"	18	268	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	3	"Farm labourer"	3
+"KOTAGAL"	18	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	270	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	1	2	2	"Farm labourer"	3
+"KOTAGAL"	18	271	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	3	44	2	"Domestic help/cook/casual"	15
+"KOTAGAL"	18	272	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	273	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	274	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	275	0	"OBC"	3	"Shetty/Setty/Chetty"	410	"Owned"	1	3	4	1	"Industrialist"	11
+"KOTAGAL"	18	276	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	277	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	278	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	279	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	280	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	281	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	282	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	283	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	284	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	2	"Farm land-owner"	2
+"KOTAGAL"	18	285	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	286	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KOTAGAL"	18	287	1	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	288	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	289	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	290	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	291	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	292	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	2	2	1	"Farm labourer"	3
+"KOTAGAL"	18	293	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	294	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	295	0	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	1	2	2	"Farm labourer"	3
+"KOTAGAL"	18	296	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	297	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Industrialist"	11
+"KOTAGAL"	18	298	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	299	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	300	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	301	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	302	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	303	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	304	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"KOTAGAL"	18	305	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	306	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	307	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	308	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	309	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	310	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	311	0	"GENERAL"	4	"Shetty/Setty/Chetty"	410	"Owned"	1	3	3	1	"Industrialist"	11
+"KOTAGAL"	18	312	1	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	313	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	314	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Industrialist"	11
+"KOTAGAL"	18	315	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	316	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	317	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	318	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	319	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"KOTAGAL"	18	320	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	5	1	"Farm land-owner"	2
+"KOTAGAL"	18	321	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	322	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	323	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	324	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	325	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	326	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	2	"Farm land-owner"	2
+"KOTAGAL"	18	327	0	"GENERAL"	4	"Christian (SC Converts)"	414	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	328	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	329	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	330	1	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	4	2	"Private services"	9
+"KOTAGAL"	18	331	0	"OBC"	3	"Gange Matastaru"	412	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	332	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	333	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	334	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	335	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	336	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	337	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	2	-888	"Industry/factory worker(brick making etc)"	10
+"KOTAGAL"	18	338	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	339	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KOTAGAL"	18	340	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	1	3	1	"Farm labourer"	3
+"KOTAGAL"	18	341	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	342	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Industrialist"	11
+"KOTAGAL"	18	343	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Street vendor/hawker"	13
+"KOTAGAL"	18	344	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	345	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	2	2	"Farm labourer"	3
+"KOTAGAL"	18	346	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	347	1	"SCHEDULED TRIBE"	2	"Adi Dravida"	202	"Owned"	1	3	3	2	"Farm land-owner"	2
+"KOTAGAL"	18	348	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	349	0	"RELIGIOUS MINORITY"	5	"Sheikh/Memon/Bohra/Pathan/Mughal/Sayyid/Navayat (Muslim)"	501	"Owned"	1	3	3	2	"Farm labourer"	3
+"KOTAGAL"	18	350	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	351	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm land-owner"	2
+"KOTAGAL"	18	352	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	2	1	"Farm labourer"	3
+"KOTAGAL"	18	353	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3
+"KOTAGAL"	18	354	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Farm labourer"	3

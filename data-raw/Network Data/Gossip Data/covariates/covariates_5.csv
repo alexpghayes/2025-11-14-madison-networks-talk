@@ -1,0 +1,139 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"KALAVANCHI"	5	101	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"KALAVANCHI"	5	102	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Industrialist"	11
+"KALAVANCHI"	5	103	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Industry/factory worker(brick making etc)"	10
+"KALAVANCHI"	5	104	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	5	5	1	"Industrialist"	11
+"KALAVANCHI"	5	105	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"OTHERS, SPECIFY"	-333
+"KALAVANCHI"	5	106	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"KALAVANCHI"	5	107	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	108	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	2	2	"Industrialist"	11
+"KALAVANCHI"	5	109	0	"RELIGIOUS MINORITY"	5	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Rented"	3	3	3	1	"Industrialist"	11
+"KALAVANCHI"	5	110	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	2	1	1	"Farm labourer"	3
+"KALAVANCHI"	5	111	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	2	2	1	"Government services (teacher, etc.)"	8
+"KALAVANCHI"	5	112	0	"OBC"	3	"Kuruba"	404	"Rented"	3	2	1	1	"Farm labourer"	3
+"KALAVANCHI"	5	113	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Private services"	9
+"KALAVANCHI"	5	114	1	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Rented"	3	3	2	1	"Industrialist"	11
+"KALAVANCHI"	5	115	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Industrialist"	11
+"KALAVANCHI"	5	116	0	"OBC"	3	"Kammara"	304	"Owned"	1	2	2	1	"Industrialist"	11
+"KALAVANCHI"	5	117	0	"GENERAL"	4	"Koracha/Korachar/Korasa"	204	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"KALAVANCHI"	5	118	1	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	5	1	"Industrialist"	11
+"KALAVANCHI"	5	119	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	5	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	120	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	3	"Farm labourer"	3
+"KALAVANCHI"	5	121	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	2	1	3	"Farm labourer"	3
+"KALAVANCHI"	5	122	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"KALAVANCHI"	5	123	0	"GENERAL"	4	"Kuruba"	404	"Rented"	3	4	1	1	"Industrialist"	11
+"KALAVANCHI"	5	124	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"Domestic help/cook/casual"	15
+"KALAVANCHI"	5	125	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm land-owner"	2
+"KALAVANCHI"	5	126	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KALAVANCHI"	5	127	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	128	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KALAVANCHI"	5	129	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	130	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KALAVANCHI"	5	131	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"KALAVANCHI"	5	132	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	4	2	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	133	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Industry/factory worker(brick making etc)"	10
+"KALAVANCHI"	5	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Industrialist"	11
+"KALAVANCHI"	5	135	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	135	1	"Pensioner"	17
+"KALAVANCHI"	5	136	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Masonry/construction worker"	12
+"KALAVANCHI"	5	137	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Private services"	9
+"KALAVANCHI"	5	138	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Farm labourer"	3
+"KALAVANCHI"	5	139	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	3	1	1	"Industrialist"	11
+"KALAVANCHI"	5	140	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	2	"Industrialist"	11
+"KALAVANCHI"	5	141	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	3	"Farm labourer"	3
+"KALAVANCHI"	5	142	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	143	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	6	2	"Farm labourer"	3
+"KALAVANCHI"	5	144	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"KALAVANCHI"	5	145	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	146	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	147	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	4	2	2	"Industrialist"	11
+"KALAVANCHI"	5	148	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	4	3	2	"Industrialist"	11
+"KALAVANCHI"	5	149	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	4	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	150	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KALAVANCHI"	5	151	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Industrialist"	11
+"KALAVANCHI"	5	152	1	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Small business (shop, etc.)"	1
+"KALAVANCHI"	5	153	1	"RELIGIOUS MINORITY"	5	"Marata/Rajput/Kshatriya"	103	"Rented"	3	4	2	1	"Small business (shop, etc.)"	1
+"KALAVANCHI"	5	154	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Industrialist"	11
+"KALAVANCHI"	5	155	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	4	4	1	"OTHERS, SPECIFY"	-333
+"KALAVANCHI"	5	156	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	3	2	1	"Private services"	9
+"KALAVANCHI"	5	157	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	3	3	1	"OTHERS, SPECIFY"	-333
+"KALAVANCHI"	5	158	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	159	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	160	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	161	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	4	1	"Private services"	9
+"KALAVANCHI"	5	162	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	163	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Private services"	9
+"KALAVANCHI"	5	164	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	2	2	"Farm labourer"	3
+"KALAVANCHI"	5	165	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	1	"Farm labourer"	3
+"KALAVANCHI"	5	166	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	2	"Private services"	9
+"KALAVANCHI"	5	167	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	168	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm land-owner"	2
+"KALAVANCHI"	5	169	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	170	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	6	2	"Farm land-owner"	2
+"KALAVANCHI"	5	171	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	172	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	173	0	"OBC"	3	"Koracha/Korachar/Korasa"	204	"Owned"	1	4	1	1	"Industrialist"	11
+"KALAVANCHI"	5	174	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	175	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	2	1	"Farm land-owner"	2
+"KALAVANCHI"	5	176	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	1	"Farm land-owner"	2
+"KALAVANCHI"	5	177	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	2	"Housewife"	16
+"KALAVANCHI"	5	178	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	179	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm land-owner"	2
+"KALAVANCHI"	5	180	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"KALAVANCHI"	5	181	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Farm labourer"	3
+"KALAVANCHI"	5	182	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"KALAVANCHI"	5	183	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"OTHERS, SPECIFY"	-333	3	2	1	"Farm labourer"	3
+"KALAVANCHI"	5	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Private services"	9
+"KALAVANCHI"	5	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"KALAVANCHI"	5	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Industry/factory worker(brick making etc)"	10
+"KALAVANCHI"	5	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Private services"	9
+"KALAVANCHI"	5	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Government services (teacher, etc.)"	8
+"KALAVANCHI"	5	189	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm land-owner"	2
+"KALAVANCHI"	5	190	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	4	1	1	"Farm labourer"	3
+"KALAVANCHI"	5	191	0	"SCHEDULED CASTE"	1	"Chalavadi/Chalvadi/Channayya"	210	"Owned"	1	5	3	3	"Farm labourer"	3
+"KALAVANCHI"	5	192	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm land-owner"	2
+"KALAVANCHI"	5	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Private services"	9
+"KALAVANCHI"	5	199	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"OTHERS, SPECIFY"	-333	4	2	2	"Private services"	9
+"KALAVANCHI"	5	200	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"KALAVANCHI"	5	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KALAVANCHI"	5	204	0	"SCHEDULED CASTE"	1	"Madiga/Madar"	207	"Owned"	1	4	5	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	205	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Rented"	3	2	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	2	1	3	"Farm labourer"	3
+"KALAVANCHI"	5	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Private services"	9
+"KALAVANCHI"	5	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"KALAVANCHI"	5	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Masonry/construction worker"	12
+"KALAVANCHI"	5	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	4	2	"Farm land-owner"	2
+"KALAVANCHI"	5	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"KALAVANCHI"	5	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"KALAVANCHI"	5	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Farm labourer"	3
+"KALAVANCHI"	5	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KALAVANCHI"	5	221	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Small business (shop, etc.)"	1
+"KALAVANCHI"	5	222	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Small business (shop, etc.)"	1
+"KALAVANCHI"	5	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"KALAVANCHI"	5	224	0	"GENERAL"	4	"Muslim/Chapper Band (Excluding Sheikh,Memon,Bohra,Pathan, Mughal,Sayyid, Navayat"	413	"Owned"	1	3	3	1	"Private services"	9
+"KALAVANCHI"	5	225	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	4	4	1	"OTHERS, SPECIFY"	-333
+"KALAVANCHI"	5	226	1	"OBC"	3	"Kammara"	304	"Rented"	3	2	2	1	"Government services (teacher, etc.)"	8
+"KALAVANCHI"	5	227	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm land-owner"	2
+"KALAVANCHI"	5	228	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"KALAVANCHI"	5	229	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"KALAVANCHI"	5	230	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	9	1	"Farm land-owner"	2
+"KALAVANCHI"	5	231	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"KALAVANCHI"	5	232	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	4	1	"Farm land-owner"	2
+"KALAVANCHI"	5	233	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"KALAVANCHI"	5	234	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"KALAVANCHI"	5	235	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"KALAVANCHI"	5	236	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Housewife"	16
+"KALAVANCHI"	5	237	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"KALAVANCHI"	5	238	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"OTHERS, SPECIFY"	-333
+"KALAVANCHI"	5	239	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	1	"Farm labourer"	3

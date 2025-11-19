@@ -1,0 +1,6 @@
+Prerequisite: run Hyderabad/I/urban_sample_cluster.R to get
+latent.pos.allsamples_fix3.RData
+out.list_urban_fix3.RData
+
+Run latent_plot.R to reproduce Figure 1.
+

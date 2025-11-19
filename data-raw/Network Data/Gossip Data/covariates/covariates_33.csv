@@ -1,0 +1,212 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"HARTI"	33	101	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	1	1	"Farm land-owner"	2
+"HARTI"	33	102	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	1	"Government services (teacher, etc.)"	8
+"HARTI"	33	103	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	3	1	"Artist"	14
+"HARTI"	33	104	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	105	0	"OBC"	3	"Kumbara"	409	"Rented"	3	4	1	2	"Farm labourer"	3
+"HARTI"	33	106	0	"SCHEDULED CASTE"	1	"Kumbara"	409	"Owned"	1	4	1	2	"Farm land-owner"	2
+"HARTI"	33	107	0	"OBC"	3	"Kumbara"	409	"Owned"	1	4	1	2	"Farm labourer"	3
+"HARTI"	33	108	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HARTI"	33	109	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HARTI"	33	110	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HARTI"	33	111	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	1	1	"Farm labourer"	3
+"HARTI"	33	112	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	2	3	"Farm labourer"	3
+"HARTI"	33	113	1	"OBC"	3	"Nayaka"	309	"Owned"	1	2	3	2	"Farm labourer"	3
+"HARTI"	33	114	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	2	1	"Farm labourer"	3
+"HARTI"	33	115	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	2	4	1	"Industrialist"	11
+"HARTI"	33	116	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	117	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	1	1	"Farm land-owner"	2
+"HARTI"	33	118	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	3	1	"Farm land-owner"	2
+"HARTI"	33	119	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"HARTI"	33	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"HARTI"	33	121	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"HARTI"	33	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	2	2	1	"Farm land-owner"	2
+"HARTI"	33	123	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	4	1	"Small business (shop, etc.)"	1
+"HARTI"	33	124	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	5	4	1	"Private services"	9
+"HARTI"	33	125	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	4	1	"Private services"	9
+"HARTI"	33	126	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"HARTI"	33	127	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"HARTI"	33	128	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	1	"Domestic help/cook/casual"	15
+"HARTI"	33	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	2	"Farm land-owner"	2
+"HARTI"	33	130	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	2	3	"Farm labourer"	3
+"HARTI"	33	131	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HARTI"	33	132	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HARTI"	33	133	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	134	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	4	1	"Private services"	9
+"HARTI"	33	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	2	"Farm land-owner"	2
+"HARTI"	33	136	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	7	1	"Government services (teacher, etc.)"	8
+"HARTI"	33	137	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Masonry/construction worker"	12
+"HARTI"	33	138	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm labourer"	3
+"HARTI"	33	139	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	2	1	"Private services"	9
+"HARTI"	33	140	1	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	1	1	"Industrialist"	11
+"HARTI"	33	141	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	142	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Industrialist"	11
+"HARTI"	33	143	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	6	1	"Government services (teacher, etc.)"	8
+"HARTI"	33	144	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	1	"Farm labourer"	3
+"HARTI"	33	145	0	"GENERAL"	4	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	146	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	1	"Domestic help/cook/casual"	15
+"HARTI"	33	147	1	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	4	1	1	"Industrialist"	11
+"HARTI"	33	148	1	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Industrialist"	11
+"HARTI"	33	149	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Small business (shop, etc.)"	1
+"HARTI"	33	150	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HARTI"	33	151	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	2	4	1	"Farm land-owner"	2
+"HARTI"	33	152	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Rented"	3	2	3	1	"Industry/factory worker(brick making etc)"	10
+"HARTI"	33	153	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HARTI"	33	154	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"HARTI"	33	155	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	2	"Private services"	9
+"HARTI"	33	156	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"HARTI"	33	157	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm labourer"	3
+"HARTI"	33	158	0	"GENERAL"	4	"Vishwakarma/Aksali/Achari"	407	"Owned"	1	3	3	1	"Domestic help/cook/casual"	15
+"HARTI"	33	159	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	5	1	"Small business (shop, etc.)"	1
+"HARTI"	33	160	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	3	1	"Government services (teacher, etc.)"	8
+"HARTI"	33	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"HARTI"	33	163	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Rented"	3	3	1	1	"Pensioner"	17
+"HARTI"	33	164	0	"GENERAL"	4	"Naik/Lambani/Banjara"	205	"Owned"	1	4	2	2	"Pensioner"	17
+"HARTI"	33	165	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Industrialist"	11
+"HARTI"	33	166	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	4	3	1	"Farm labourer"	3
+"HARTI"	33	167	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"HARTI"	33	168	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Pensioner"	17
+"HARTI"	33	169	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	2	1	1	"Masonry/construction worker"	12
+"HARTI"	33	170	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Dairy/cattle rearing"	5
+"HARTI"	33	171	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	3	1	"Farm labourer"	3
+"HARTI"	33	172	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"HARTI"	33	174	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm labourer"	3
+"HARTI"	33	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Given by government"	5	5	2	1	"Farm labourer"	3
+"HARTI"	33	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"OTHERS, SPECIFY"	-333
+"HARTI"	33	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"HARTI"	33	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"OTHERS, SPECIFY"	-333
+"HARTI"	33	179	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HARTI"	33	180	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HARTI"	33	181	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HARTI"	33	182	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"HARTI"	33	183	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Farm labourer"	3
+"HARTI"	33	184	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	3	"Farm labourer"	3
+"HARTI"	33	185	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	186	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"HARTI"	33	187	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"OTHERS, SPECIFY"	-333
+"HARTI"	33	188	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HARTI"	33	189	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"HARTI"	33	190	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"HARTI"	33	191	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm land-owner"	2
+"HARTI"	33	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Domestic help/cook/casual"	15
+"HARTI"	33	193	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HARTI"	33	194	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Dairy/cattle rearing"	5
+"HARTI"	33	195	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	196	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	2	"Private services"	9
+"HARTI"	33	197	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HARTI"	33	198	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	199	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Pensioner"	17
+"HARTI"	33	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	-999	"Farm land-owner"	2
+"HARTI"	33	201	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm land-owner"	2
+"HARTI"	33	202	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm land-owner"	2
+"HARTI"	33	203	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"HARTI"	33	204	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"HARTI"	33	205	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	2	"Farm labourer"	3
+"HARTI"	33	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	2	"Farm labourer"	3
+"HARTI"	33	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"HARTI"	33	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	3	"Housewife"	16
+"HARTI"	33	210	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	4	1	"Dairy/cattle rearing"	5
+"HARTI"	33	211	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm land-owner"	2
+"HARTI"	33	212	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"HARTI"	33	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	2	1	2	"Farm labourer"	3
+"HARTI"	33	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	216	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"HARTI"	33	217	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	218	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	3	"Farm labourer"	3
+"HARTI"	33	219	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	220	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Private services"	9
+"HARTI"	33	221	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"HARTI"	33	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Private services"	9
+"HARTI"	33	223	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"HARTI"	33	224	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	2	2	1	"Farm labourer"	3
+"HARTI"	33	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"HARTI"	33	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	227	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"HARTI"	33	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	3	"Farm labourer"	3
+"HARTI"	33	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Farm labourer"	3
+"HARTI"	33	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"HARTI"	33	232	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Industrialist"	11
+"HARTI"	33	234	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Artist"	14
+"HARTI"	33	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Industrialist"	11
+"HARTI"	33	236	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HARTI"	33	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm land-owner"	2
+"HARTI"	33	238	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HARTI"	33	239	0	"GENERAL"	4	"Chalavadi/Chalvadi/Channayya"	210	"Rented"	3	4	2	1	"Farm labourer"	3
+"HARTI"	33	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	241	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	3	"Farm labourer"	3
+"HARTI"	33	242	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	243	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	245	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	246	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm labourer"	3
+"HARTI"	33	247	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"HARTI"	33	248	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	249	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"HARTI"	33	250	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	251	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	4	1	3	"Masonry/construction worker"	12
+"HARTI"	33	252	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	253	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	1	"Farm labourer"	3
+"HARTI"	33	254	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	3	"Farm labourer"	3
+"HARTI"	33	255	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	256	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HARTI"	33	257	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm labourer"	3
+"HARTI"	33	258	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	3	"Government services (teacher, etc.)"	8
+"HARTI"	33	259	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"HARTI"	33	260	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	261	1		-666		-666		-666	-666	-666	-666		-666
+"HARTI"	33	262	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	263	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	3	1	1	"Farm labourer"	3
+"HARTI"	33	264	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HARTI"	33	265	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HARTI"	33	266	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Domestic help/cook/casual"	15
+"HARTI"	33	267	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	268	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HARTI"	33	269	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HARTI"	33	270	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	2	3	1	"Small business (shop, etc.)"	1
+"HARTI"	33	271	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HARTI"	33	272	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	273	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HARTI"	33	274	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HARTI"	33	275	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"HARTI"	33	276	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	1	"Private services"	9
+"HARTI"	33	277	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	3	4	3	"Farm labourer"	3
+"HARTI"	33	278	0	"SCHEDULED TRIBE"	2	"Nayaka"	309	"Owned"	1	2	2	1	"Farm labourer"	3
+"HARTI"	33	279	1	"SCHEDULED CASTE"	1	"Nayaka"	309	"Owned"	1	4	2	2	"Farm labourer"	3
+"HARTI"	33	280	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm land-owner"	2
+"HARTI"	33	281	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm land-owner"	2
+"HARTI"	33	282	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	3	2	"Farm labourer"	3
+"HARTI"	33	283	0	"SCHEDULED CASTE"	1	"Adi Dravida"	202	"Owned"	1	5	3	2	"Farm labourer"	3
+"HARTI"	33	284	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	1	2	3	"Farm labourer"	3
+"HARTI"	33	285	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	2	3	"Farm labourer"	3
+"HARTI"	33	286	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	3	"Farm labourer"	3
+"HARTI"	33	287	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	288	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	289	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	2	1	"Farm labourer"	3
+"HARTI"	33	290	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm labourer"	3
+"HARTI"	33	291	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	1	2	"Farm labourer"	3
+"HARTI"	33	292	0	"SCHEDULED CASTE"	1	"Naidu/Baliga/Balajiga"	402	"Owned"	1	2	2	2	"Farm labourer"	3
+"HARTI"	33	293	0	"SCHEDULED CASTE"	1	"Kuruba"	404	"Rented"	3	4	1	1	"Farm labourer"	3
+"HARTI"	33	294	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HARTI"	33	295	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"HARTI"	33	296	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"HARTI"	33	297	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	5	2	"Farm land-owner"	2
+"HARTI"	33	298	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"HARTI"	33	299	0	"SCHEDULED CASTE"	1	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"HARTI"	33	300	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	4	1	"Farm land-owner"	2
+"HARTI"	33	301	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"HARTI"	33	302	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Industry/factory worker(brick making etc)"	10
+"HARTI"	33	303	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"HARTI"	33	304	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	2	"Farm labourer"	3
+"HARTI"	33	305	0	"OBC"	3	"Kumbara"	409	"Owned"	1	5	2	1	"Farm labourer"	3
+"HARTI"	33	306	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HARTI"	33	307	0	"SCHEDULED TRIBE"	2	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	1	"Domestic help/cook/casual"	15
+"HARTI"	33	308	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	5	2	1	"Domestic help/cook/casual"	15
+"HARTI"	33	309	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	310	0	"GENERAL"	4	"Naidu/Baliga/Balajiga"	402	"Owned"	1	3	4	1	"Farm labourer"	3
+"HARTI"	33	311	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm land-owner"	2

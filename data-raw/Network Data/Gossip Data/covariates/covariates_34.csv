@@ -1,0 +1,261 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"HOLLAMBALLI"	34	101	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	102	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	103	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	104	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	105	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	106	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	107	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	108	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	109	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"HOLLAMBALLI"	34	110	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	111	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	112	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	113	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	114	0	"SCHEDULED CASTE"	1	"Holaya/Holer"	209	"Owned"	1	4	1	3	"Farm labourer"	3
+"HOLLAMBALLI"	34	115	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	116	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	117	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	118	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	119	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	120	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	121	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	122	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	123	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	124	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	125	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	7	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	131	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	132	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	133	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	134	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	135	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	136	0	"SCHEDULED CASTE"	1	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Industrialist"	11
+"HOLLAMBALLI"	34	137	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	138	0	"RELIGIOUS MINORITY"	5	"Ganiga/Ganigaru"	411	"Owned"	1	2	3	1	"Housewife"	16
+"HOLLAMBALLI"	34	139	0	"RELIGIOUS MINORITY"	5	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	140	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	141	1	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	142	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	143	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	144	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	145	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	146	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	147	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Pensioner"	17
+"HOLLAMBALLI"	34	148	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	2	"Pensioner"	17
+"HOLLAMBALLI"	34	149	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	3	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	150	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	151	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	3	1	"Pensioner"	17
+"HOLLAMBALLI"	34	152	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	153	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	154	0	"RELIGIOUS MINORITY"	5	"OTHERS, SPECIFY"	-333	"Owned"	1	5	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	155	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Small business (shop, etc.)"	1
+"HOLLAMBALLI"	34	156	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	160	0	"SCHEDULED CASTE"	1	"Agasa/Madivala"	408	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	161	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	162	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Rented"	3	4	2	2	"Private services"	9
+"HOLLAMBALLI"	34	163	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	164	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	165	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"HOLLAMBALLI"	34	166	0	"GENERAL"	4	"Agasa/Madivala"	408	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"HOLLAMBALLI"	34	167	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	168	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	6	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	169	0	"GENERAL"	4	"Shetty/Setty/Chetty"	410	"Owned"	1	3	1	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	170	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Dairy/cattle rearing"	5
+"HOLLAMBALLI"	34	171	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	5	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	172	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Rented"	3	3	2	1	"Pensioner"	17
+"HOLLAMBALLI"	34	173	0	"SCHEDULED CASTE"	1	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	174	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	2	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	175	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	2	2	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	176	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Rented"	3	3	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	177	1	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	178	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Rented"	3	3	2	1	"Domestic help/cook/casual"	15
+"HOLLAMBALLI"	34	180	1	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	181	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	2	3	1	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	182	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	2	2	1	"Housewife"	16
+"HOLLAMBALLI"	34	183	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	4	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	184	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	2	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	185	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	2	1	"Industrialist"	11
+"HOLLAMBALLI"	34	186	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	2	2	1	"Industrialist"	11
+"HOLLAMBALLI"	34	187	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	2	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	188	1	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	189	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	190	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	2	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	191	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	2	3	1	"Private services"	9
+"HOLLAMBALLI"	34	192	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	193	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Pensioner"	17
+"HOLLAMBALLI"	34	194	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	195	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	196	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	197	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	198	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	199	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	202	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	203	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	204	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	206	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Industrialist"	11
+"HOLLAMBALLI"	34	207	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Industry/factory worker(brick making etc)"	10
+"HOLLAMBALLI"	34	208	0	"SCHEDULED TRIBE"	2	"Agasa/Madivala"	408	"Owned"	1	3	2	1	"Industrialist"	11
+"HOLLAMBALLI"	34	209	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Rented"	3	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	210	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	211	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	212	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	-999	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	213	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	3	"Farm labourer"	3
+"HOLLAMBALLI"	34	214	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	3	3	"Farm labourer"	3
+"HOLLAMBALLI"	34	215	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	216	1	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	4	2	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	217	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	218	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	219	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	220	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	4	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	221	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	222	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	223	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	224	1	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	225	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"HOLLAMBALLI"	34	227	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	228	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Pensioner"	17
+"HOLLAMBALLI"	34	229	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Pensioner"	17
+"HOLLAMBALLI"	34	230	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	6	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	232	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"HOLLAMBALLI"	34	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	235	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	236	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	237	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	238	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	239	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	240	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	241	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned, but shared"	2	2	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	242	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	243	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	244	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Dairy/cattle rearing"	5
+"HOLLAMBALLI"	34	245	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	4	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	246	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	247	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	2	"Private services"	9
+"HOLLAMBALLI"	34	248	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Industrialist"	11
+"HOLLAMBALLI"	34	249	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	251	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	252	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	2	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	253	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"HOLLAMBALLI"	34	254	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	256	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	1	1	"Dairy/cattle rearing"	5
+"HOLLAMBALLI"	34	257	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	258	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	260	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	261	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	262	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Domestic help/cook/casual"	15
+"HOLLAMBALLI"	34	263	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Domestic help/cook/casual"	15
+"HOLLAMBALLI"	34	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"HOLLAMBALLI"	34	266	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	3	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	267	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	268	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	270	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	3	"Farm labourer"	3
+"HOLLAMBALLI"	34	271	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Industry/factory worker(brick making etc)"	10
+"HOLLAMBALLI"	34	272	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	273	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	3	"Farm labourer"	3
+"HOLLAMBALLI"	34	274	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	275	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Domestic help/cook/casual"	15
+"HOLLAMBALLI"	34	276	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	1	3	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	277	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	1	1	1	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	278	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	279	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	280	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Private services"	9
+"HOLLAMBALLI"	34	281	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	282	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	283	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	284	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	285	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	286	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	1	1	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	287	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	288	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	289	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	2	3	"Farm land-owner"	2
+"HOLLAMBALLI"	34	290	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	291	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Rented"	3	5	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	292	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	293	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	294	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	1	"Industrialist"	11
+"HOLLAMBALLI"	34	295	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Pensioner"	17
+"HOLLAMBALLI"	34	298	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	299	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	1	2	"Pensioner"	17
+"HOLLAMBALLI"	34	300	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"HOLLAMBALLI"	34	301	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Private services"	9
+"HOLLAMBALLI"	34	302	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	304	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	305	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"HOLLAMBALLI"	34	306	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	307	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	308	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Dairy/cattle rearing"	5
+"HOLLAMBALLI"	34	309	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farming(tenancy)"	4
+"HOLLAMBALLI"	34	310	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"HOLLAMBALLI"	34	311	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	312	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	313	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farming(tenancy)"	4
+"HOLLAMBALLI"	34	314	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	315	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Pensioner"	17
+"HOLLAMBALLI"	34	316	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	317	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	318	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Dairy/cattle rearing"	5
+"HOLLAMBALLI"	34	319	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	320	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	321	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	322	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	324	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	325	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	4	3	1	"OTHERS, SPECIFY"	-333
+"HOLLAMBALLI"	34	326	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	327	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	328	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Industry/factory worker(brick making etc)"	10
+"HOLLAMBALLI"	34	329	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	2	"Farm land-owner"	2
+"HOLLAMBALLI"	34	330	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	331	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	4	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	332	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	333	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	3	1	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	334	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	2	"Government services (teacher, etc.)"	8
+"HOLLAMBALLI"	34	335	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	4	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	336	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	337	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	4	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	338	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	1	2	"Masonry/construction worker"	12
+"HOLLAMBALLI"	34	339	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	340	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	341	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	342	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	343	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"HOLLAMBALLI"	34	344	1	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	7	1	"Private services"	9
+"HOLLAMBALLI"	34	345	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	7	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	346	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	3	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	347	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	348	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	8	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	349	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"HOLLAMBALLI"	34	350	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	351	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	352	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	353	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	354	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	8	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	355	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	6	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	356	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	357	0	"GENERAL"	4	"Brahmin"	102	"Owned"	1	3	2	1	"Small business (shop, etc.)"	1
+"HOLLAMBALLI"	34	358	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	3	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	359	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	360	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	361	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	362	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	363	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"HOLLAMBALLI"	34	364	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	365	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"HOLLAMBALLI"	34	366	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3

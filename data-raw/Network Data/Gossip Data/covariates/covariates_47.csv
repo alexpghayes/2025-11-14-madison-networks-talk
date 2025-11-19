@@ -1,0 +1,195 @@
+vill_name	villageid	hh_id	leader	caste_category_label	caste_category	subcaste_label	subcaste	hh_owned_label	hh_owned	roof_type	num_rooms	electricity	occupation_label	occupation
+"SHITTIGANAHALLI"	47	101	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	3	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	102	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	103	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	3	4	1	"Private services"	9
+"SHITTIGANAHALLI"	47	104	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	5	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	105	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	5	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	106	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	107	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	108	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	109	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	110	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	111	1	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	112	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	113	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	114	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	115	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	116	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Private services"	9
+"SHITTIGANAHALLI"	47	117	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Pensioner"	17
+"SHITTIGANAHALLI"	47	118	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	119	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Rented"	3	2	1	3	"Industry/factory worker(brick making etc)"	10
+"SHITTIGANAHALLI"	47	120	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	121	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	2	1	"OTHERS, SPECIFY"	-333
+"SHITTIGANAHALLI"	47	122	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"OTHERS, SPECIFY"	-333
+"SHITTIGANAHALLI"	47	123	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	124	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	125	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	2	3	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	126	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	127	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	128	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	129	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	130	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	131	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Private services"	9
+"SHITTIGANAHALLI"	47	132	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	133	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	1	3	"Pensioner"	17
+"SHITTIGANAHALLI"	47	134	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	135	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	136	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	137	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	1	1	"Housewife"	16
+"SHITTIGANAHALLI"	47	138	1	"OBC"	3	"Lingayat"	101	"Owned"	1	3	6	1	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	139	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	140	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	141	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	2	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	142	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	143	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	5	4	2	"Private services"	9
+"SHITTIGANAHALLI"	47	144	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	145	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	146	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	147	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	148	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	149	1	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	150	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	151	0	"OBC"	3	"Naidu/Baliga/Balajiga"	402	"Owned"	1	5	5	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	152	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	11	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	153	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	1	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	154	0	"RELIGIOUS MINORITY"	5	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	4	1	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	155	1	"GENERAL"	4	"Beda/Budga Jangam"	211	"Rented"	3	3	2	1	"Small business (shop, etc.)"	1
+"SHITTIGANAHALLI"	47	156	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	5	4	2	"Pensioner"	17
+"SHITTIGANAHALLI"	47	157	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	158	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	159	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	160	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"SHITTIGANAHALLI"	47	161	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	162	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	163	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	164	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Pensioner"	17
+"SHITTIGANAHALLI"	47	165	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	4	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	166	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	167	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	168	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	169	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	170	0	"GENERAL"	4	"Agasa/Madivala"	408	"Rented"	3	2	2	1	"Housewife"	16
+"SHITTIGANAHALLI"	47	171	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	172	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	8	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	173	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	174	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	3	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	175	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	176	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Rented"	3	3	2	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	177	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	178	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Private services"	9
+"SHITTIGANAHALLI"	47	179	0	"RELIGIOUS MINORITY"	5	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	180	1	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"SHITTIGANAHALLI"	47	181	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	182	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	183	0	"SCHEDULED TRIBE"	2	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	184	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	185	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	186	0	"SCHEDULED CASTE"	1	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	187	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	188	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	189	0	"OBC"	3	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	190	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	191	0	"OBC"	3	"Agasa/Madivala"	408	"Owned"	1	5	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	192	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	193	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	194	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	2	"Domestic help/cook/casual"	15
+"SHITTIGANAHALLI"	47	195	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	196	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	197	0	"GENERAL"	4	"Ganiga/Ganigaru"	411	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"SHITTIGANAHALLI"	47	198	0	"OBC"	3	"Ganiga/Ganigaru"	411	"Owned"	1	5	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	199	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	200	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	201	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	202	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	5	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	203	0	"OBC"	3	"Lingayat"	101	"Owned"	1	3	3	1	"Industry/factory worker(brick making etc)"	10
+"SHITTIGANAHALLI"	47	204	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	205	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	5	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	206	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	207	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	208	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	209	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	210	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	2	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	211	0	"GENERAL"	4	"Marata/Rajput/Kshatriya"	103	"Owned"	1	5	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	212	0	"OBC"	3	"Marata/Rajput/Kshatriya"	103	"Owned"	1	4	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	213	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	214	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	215	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	3	"Pensioner"	17
+"SHITTIGANAHALLI"	47	216	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	217	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	218	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	-333	2	1	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	219	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	220	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	221	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	4	5	1	"Pensioner"	17
+"SHITTIGANAHALLI"	47	222	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	5	3	1	"Private services"	9
+"SHITTIGANAHALLI"	47	223	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	2	3	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	224	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	2	"Domestic help/cook/casual"	15
+"SHITTIGANAHALLI"	47	225	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	226	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	227	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	228	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	5	2	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	229	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	230	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	231	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	232	1		-666		-666		-666	-666	-666	-666		-666
+"SHITTIGANAHALLI"	47	233	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	234	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	1	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	235	0	"OBC"	3	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	2	2	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	236	0	"SCHEDULED TRIBE"	2	"Bhovi/Odda/Vaddar"	206	"Owned"	1	2	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	237	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	5	5	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	238	1	"GENERAL"	4	"Lingayat"	101	"Owned"	1	4	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	239	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"OTHERS, SPECIFY"	-333
+"SHITTIGANAHALLI"	47	240	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"OTHERS, SPECIFY"	-333
+"SHITTIGANAHALLI"	47	241	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	3	2	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	242	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	1	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	243	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	2	3	1	"Private services"	9
+"SHITTIGANAHALLI"	47	244	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	5	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	245	0	"GENERAL"	4	"OTHERS, SPECIFY"	-333	"Owned"	1	3	4	2	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	246	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	247	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	248	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	249	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	250	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	2	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	251	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	2	"Industrialist"	11
+"SHITTIGANAHALLI"	47	252	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	3	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	253	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Rented"	3	4	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	254	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	4	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	255	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	5	4	3	"Industrialist"	11
+"SHITTIGANAHALLI"	47	256	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	3	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	257	0	"GENERAL"	4	"Vaishya/Baniya"	104	"Owned"	1	3	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	258	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	259	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	2	"Industrialist"	11
+"SHITTIGANAHALLI"	47	260	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	5	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	261	0	"SCHEDULED CASTE"	1	"Bhovi/Odda/Vaddar"	206	"Owned"	1	5	2	3	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	262	0	"OBC"	3	"OTHERS, SPECIFY"	-333	"Owned"	1	4	2	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	263	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	264	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	265	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	4	2	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	266	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	2	1	"Masonry/construction worker"	12
+"SHITTIGANAHALLI"	47	267	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	268	0	"SCHEDULED CASTE"	1	"OTHERS, SPECIFY"	-333	"Owned"	1	2	1	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	269	0	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	4	1	"Industrialist"	11
+"SHITTIGANAHALLI"	47	270	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Dairy/cattle rearing"	5
+"SHITTIGANAHALLI"	47	271	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	272	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	2	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	273	1	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	274	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	5	2	1	"OTHERS, SPECIFY"	-333
+"SHITTIGANAHALLI"	47	275	0	"GENERAL"	4	"Lingayat"	101	"Rented"	3	2	3	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	276	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	4	1	"Pensioner"	17
+"SHITTIGANAHALLI"	47	277	0	"GENERAL"	4	"Lingayat"	101	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	278	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	279	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	280	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	281	1		-666		-666		-666	-666	-666	-666		-666
+"SHITTIGANAHALLI"	47	282	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	283	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	284	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	5	4	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	285	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	2	1	"Farm labourer"	3
+"SHITTIGANAHALLI"	47	286	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	287	1	"SCHEDULED CASTE"	1	"Adi Karnataka"	201	"Owned"	1	3	6	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	288	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	289	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	1	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	290	0	"OBC"	3	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	291	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Government services (teacher, etc.)"	8
+"SHITTIGANAHALLI"	47	292	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	2	2	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	293	0	"GENERAL"	4	"Vannikula/Vanniyar/Thigala"	403	"Owned"	1	3	3	1	"Farm land-owner"	2
+"SHITTIGANAHALLI"	47	294	0	"GENERAL"	4	"Vokkaliga/Gowda/Reddy"	401	"Owned"	1	3	4	1	"Farm land-owner"	2

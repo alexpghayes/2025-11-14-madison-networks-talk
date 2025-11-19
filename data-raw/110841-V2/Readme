@@ -1,0 +1,105 @@
+#Readme
+
+This folder contains all data and code with the paper 
+E. Breza, A. Chandrasekhar, T. McCormick, and M. Pan
+``Using aggregated relational data to feasibly identify network structure without network data.”
+
+Please email Tyler McCormick (tyler.h.mccormick@gmail.com) with any questions.
+
+
+##Data Description
+We use Aggregated Relational Data (ARD) to recover parameters of a network formation model, which permits sampling from a distribution over node- or graph-level statistics.
+
+
+This paper uses two data sets. One is rural Karnataka social reputation data from Breza and Chandrasekhar (2019), and another is micro-finance in Hyderabad from Banerjee et al. (2019b)
+
+
+##Data Availability
+This paper uses two data sets. One is rural Karnataka social reputation data from Breza and Chandrasekhar (2019), and another is micro-finance in Hyderabad from Banerjee et al. (2019b)
+
+Data files required to replicate the analysis in this paper are included in the openICPSR repository associated with this paper.  
+
+
+##Contents
++ Folder Karnataka contains all results using the Karnataka dataset (Tables 1&2 and Figure 3). 
++ Folder Karnataka/I contains the code to get posterior distributions of model formation parameters and networks.
++ Folder Karnataka/II contains the code to get the estimated coefficients and their standard errors (Tables 1&2 in the paper)
++ Folder Karnataka/III contains the code to get the latent space plots (Figure 3)
++ Folder Hyderabad contains all results using the Hyderabad dataset (Table 3 and Figure 1). 
++ Folder Hyderabad/data contains all requisite data files
++ Folder Hyderabad/I contains the code to get posterior distributions of model formation parameters and networks.
++ Folder Hyderabad/II contains the code to get the estimated coefficients and their standard errors (Table 3 in the paper)
++ Folder Hyderabad/III contains the code to get the latent space plot (Figure 1)
++ Folder CostSavings contains R file to reproduce Figure 4.
+
+
+##Computing:
++ We used R version 3.5.2.  We expect that this version or higher will be compatible but cannot guarantee compatibility with all dependent packages. 
+
++ R package dependencies:
+	
+	+ Rfast 1.9.3
+	+ igraph 1.2.4
+	+ R.matlab 3.6.2
+	+ expm 0.999-4 
+	+ readstata13 0.9.2
+	+ movMF 0.2-4
+	+ edfun 0.2.0
+	+ MASS 7.3-51.1
+
++ For Hyderabad results, we used a standard laptop (Macbook Pro, 2016) along with a computing cluster using a Slurm management system.  For Karnataka, we used a standard laptop.  For all computations, using a machine with less than 4Gb RAM may encounter issues with manipulating large objects (e.g. each MCMC draw for each parameter).  The cluster we used has approximately 800 cores and was under moderate utilization when we submitted the job.  It runs Debian 8 and the Slurm Management System.
+
+
+##Instructions for replicating Figure 1 and Table 3 (Hyderabad)
+Replicating the results requires two computationally intensive steps.  
+
+First, the MCMC required to estimate formation model parameters takes several hours for each graph on a standard laptop.  
+
+Second, once the formation model parameters are estimated we generate multiple graphs to incorporate uncertainty over the graph statistics.  We performed this using a computing cluster using a Slurm Management System.  To replicate the results, a user may either replicate all computations using a Slurm cluster (Alternative A below) or using intermediate files generated from when the authors ran the code on the cluster (Alternative B below).  
+
+**Hyderabad Alternative A:**
+
++ Run setup.R to install all necessary dependencies on your local machine
++ Run the Hyderabad_replicate_cluster_mcmc.R file to generate posterior parameter draws.  Expected time to run is likely a few days.
++ Copy the entire Hyderabad/II and Hyderabad/data folders to the cluster
++ Run setup.R to install all necessary dependencies on the cluster
++ Submit the job using the hbad.sbatch file.  Expected (wall) time is a couple of days depending on cluster set up and number of processors available. 
++ Copy the data/support_vlgXX.RData (where XX is the village number) files to the Hyderabad/data folder on your local machine.  There should be 61 files total.    
++ Run the Hyderabad_replicate_cluster_results.R file.  
++ All output (tables and figures) will be written to Hyderabad main folder (table3.csv and figure1.pdf)
+
+
+**Hyderabad Alternative B (no cluster)**
+
++ Run setup.R to install all necessary dependencies on your local machine
++ Run the Hyderabad_replicate_nocluster.R file.  If the run.MCMC option is set to true, this will perform the MCMC on your local machine and will take a few days.  If run.MCMC is false saved output from MCMC run by the authors will be used to replicate the results and will take about 10 minutes. 
++ All output (tables and figures) will be written to Hyderabad/III (table3.csv and figure1.pdf)
+
+
+**Generating simulated networks without a cluster**
+
+To generate simulated graphs on your local machine, the files in the Hyderabad/II directory will need to be modified.  Specifically, the simulate_graphs_from_params_hyderabad_v2.R needs to be modified.  The file is currently set up to simulate graphs for a single village (allowing all villages to be run in parallel on the cluster).  To run without a cluster, the command (line 122) `vv=as.numeric(Sys.getenv('SLURM_ARRAY_TASK_ID'))` needs to be replaced.  To do this, the user would need to write a loop over all villages in the `vlg.indices` object and replace vv in the above mentioned line with the iteration indicator.  The user would then replace the fifth step in Alternative A with running simulate_graphs_from_params_hyderabad_v2.R on the local machine. We expect this will likely take a week or more and produce about 15GB of output files. 
+
+
+
+##Instructions for replicating Tables 1 & 2 and Figure 3 (Karnataka)
++ Run the Karnataka_replicate.R file in the Karnataka/ directory.
+
+Note that replicating the results requires two computationally intensive steps.  
+
+First, the MCMC required to estimate formation model parameters takes several hours for each graph.  
+
+Second, once the formation model parameters are estimated we generate multiple graphs to incorporate uncertainty over the graph statistics.  This takes several hours on a standard laptop setup.
+
+Options are included to skip the computationally intensive steps and instead use intermediate files.
+
+	 run.MCMC (default: FALSE) Set to TRUE if regenerating the MCMC files. 
+	 run.regsim (default: FALSE) Set to TRUE to take draws of graphs with the estimated formation parameters.
+
+Seeds have not been set for the two steps above, so there may be small numerical discrepancies between runs based on these steps.
+
+Figure 3 is saved as a pdf in the Karnataka/III directory and Tables 1 & 2 output is saved to the main Karnataka folder labels in the comments for the Karnataka_replicate.R file.
+
+
+
+
