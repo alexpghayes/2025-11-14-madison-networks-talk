@@ -8,10 +8,8 @@ _targets
 *.log
 *.out
 *.synctex.gz
-*.pdf
 
 *.RData
 !*znets.RData
 !*zdata.RData
 !*hh.features.new.RData
-!slides/slides.pdf
